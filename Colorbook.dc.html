@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>KOVAH Color Book</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Cormorant+Garamond:wght@500;600&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#141414;background:#ffffff}
+a{color:#141414;text-decoration:none}a:hover{color:#555555}
+button{font-family:inherit;cursor:pointer}
+.kv-search{display:flex}
+.kv-dd{position:relative}
+.kv-dd-menu{display:none;position:absolute;top:100%;left:-16px;padding-top:14px;z-index:40}
+.kv-dd:hover .kv-dd-menu,.kv-dd:focus-within .kv-dd-menu{display:block}
+.kv-dd-menu a{display:block;padding:10px 20px;font-size:14px;font-weight:500;color:#111111;white-space:nowrap}
+.kv-dd-menu a:hover{background:#F6F6F6;color:#111111}
+.kv-dd-caret{transition:transform .15s}
+.kv-dd:hover .kv-dd-caret{transform:rotate(180deg)}
+.kv-nav-link{font-size:14px;font-weight:600;color:#111111}
+.kv-foot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+.k-wrap{max-width:1240px;margin:0 auto;padding:0 40px}
+.k-eyebrow{font-size:11px;font-weight:700;letter-spacing:.18em;color:#6B6B6B;text-transform:uppercase}
+.k-h1{margin:0;font-family:Oswald,'Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:64px;line-height:1.0;letter-spacing:.01em}
+.k-h2{margin:0;font-family:Oswald,'Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:32px;line-height:1.05;letter-spacing:.01em}
+.k-h3{margin:0;font-family:Oswald,'Arial Narrow',sans-serif;font-weight:600;text-transform:uppercase;font-size:20px;line-height:1.15;letter-spacing:.02em}
+.k-p{margin:0;font-size:15px;line-height:1.7;color:#4A4A4A}
+.k-lead{margin:0;font-size:18px;line-height:1.6;color:#333333;max-width:60ch}
+.k-sec{padding:64px 0;border-top:1px solid #EEEEEE}
+.k-btn{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 30px;border-radius:5px;background:#141414;color:#ffffff;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border:1px solid #141414}
+.k-btn:hover{background:#333333;color:#ffffff}
+.k-btn2{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 30px;border-radius:5px;background:#ffffff;color:#141414;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;border:1px solid #141414}
+.k-btn2:hover{background:#F3F3F3;color:#141414}
+.k-g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.k-g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.k-g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.k-g5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.k-card{border:1px solid #E6E6E6;border-radius:6px;padding:24px;background:#ffffff}
+.k-ph{display:block;width:100%;background:#F4F4F4;overflow:hidden;border-radius:4px}
+.k-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.k-chip{display:inline-flex;align-items:center;height:34px;padding:0 14px;border:1px solid #D6D6D6;border-radius:999px;font-size:13px;font-weight:500;color:#141414;background:#ffffff}
+.k-num{font-family:Oswald,sans-serif;font-weight:700;font-size:44px;line-height:1;color:#D6D6D6}
+.k-row{display:flex;gap:16px;align-items:flex-start}
+.k-q{border-top:1px solid #E6E6E6;padding:0}
+.k-q summary{cursor:pointer;list-style:none;padding:20px 0;font-size:16px;font-weight:600;display:flex;justify-content:space-between;gap:16px}
+.k-q summary::-webkit-details-marker{display:none}
+.k-q summary::after{content:'+';font-size:22px;font-weight:400;color:#6B6B6B;line-height:1}
+.k-q[open] summary::after{content:'\2212'}
+.k-q .k-p{padding:0 0 22px;max-width:70ch}
+.k-tbl{width:100%;border-collapse:collapse;font-size:14px}
+.k-tbl th{text-align:left;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6B6B6B;padding:12px 16px;border-bottom:2px solid #141414}
+.k-tbl td{padding:14px 16px;border-bottom:1px solid #EEEEEE;color:#333333}
+.k-tbl td:first-child{font-weight:700;color:#141414}
+.k-in{width:100%;box-sizing:border-box;height:48px;border:1px solid #D6D6D6;border-radius:4px;padding:0 14px;font-family:inherit;font-size:14px;background:#ffffff}
+textarea.k-in{height:140px;padding:12px 14px;resize:vertical}
+.k-lab{display:flex;flex-direction:column;gap:8px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#4A4A4A}
+.k-dark{background:#141414;color:#ffffff}
+.k-dark .k-p,.k-dark .k-lead{color:#D6D6D6}
+.k-dark a{color:#ffffff}
+@media (max-width:900px){.kv-search{display:none}.kv-navlinks{display:none !important}.kv-foot{grid-template-columns:repeat(2,minmax(0,1fr))}.k-g3,.k-g4{grid-template-columns:repeat(2,minmax(0,1fr))}.k-g5{grid-template-columns:repeat(3,minmax(0,1fr))}.k-h1{font-size:44px}.k-wrap{padding:0 20px}}
+@media (max-width:560px){.k-g2,.k-g3{grid-template-columns:minmax(0,1fr)}.kv-foot{grid-template-columns:minmax(0,1fr)}}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 100vh; background: #ffffff">
+
+<div style="background: #141414; color: #ffffff; text-align: center; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; padding: 9px 16px">{{ announce }}</div>
+
+<header style="position: sticky; top: 0; z-index: 30; border-bottom: 1px solid #EEEEEE; background: #ffffff">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 20px; height: 72px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center">
+<nav class="kv-navlinks" aria-label="Main" style="display: flex; align-items: center; gap: 28px">
+<div class="kv-dd">
+<a class="kv-nav-link" href="Categories.dc.html" aria-haspopup="true" style="display: inline-flex; align-items: center; gap: 6px; padding: 24px 0">Shop<svg class="kv-dd-caret" aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="3"><path d="M5 9l7 7 7-7"></path></svg></a>
+<div class="kv-dd-menu"><div style="background: #ffffff; border: 1px solid #EEEEEE; box-shadow: 0 8px 24px rgba(0,0,0,0.08); min-width: 190px; padding: 8px 0">
+<a href="Landing.dc.html">New In</a>
+<a href="Categories.dc.html">Categories</a>
+<a href="Looks.dc.html">Bestsellers</a>
+<a href="Accessories.dc.html">Accessories</a>
+</div></div>
+</div>
+<a class="kv-nav-link" href="About.dc.html">About</a>
+<a class="kv-nav-link" href="Ambassador.dc.html">Ambassadors</a>
+</nav>
+<a href="Landing.dc.html" style="justify-self: center; font-family: Oswald, 'Arial Narrow', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: 0.06em; color: #111111">KOVAH</a>
+<div style="justify-self: end; display: flex; gap: 14px; align-items: center">
+<div class="kv-search" style="align-items: center; gap: 10px; width: 300px; height: 36px; padding: 0 12px; border-radius: 4px; background: #F3F3F3; box-sizing: border-box"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666666" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span style="font-size: 14px; color: #777777">What are you looking for today?</span></div>
+<button onClick="{{ openCart }}" aria-label="{{ cartLabel }}" style="position: relative; width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="1.8"><path d="M6 7h12l-1 14H7L6 7z"></path><path d="M9 7a3 3 0 016 0"></path></svg><span style="position: absolute; top: 6px; right: 6px; min-width: 16px; height: 16px; border-radius: 8px; background: #141414; color: #ffffff; font-size: 10px; font-weight: 700; display: flex; align-items: center; justify-content: center">{{ cartCount }}</span></button>
+</div>
+</div>
+</header>
+
+<section style="background:#ffffff"><div class="k-wrap" style="padding-top:88px;padding-bottom:80px;display:flex;flex-direction:column;gap:20px"><span class="k-eyebrow">Kovah · Brand Color Book</span><h1 class="k-h1">KOVAH Color Book</h1><p class="k-lead">Every product with its colourways. Curate and swap the photos in Shopify; the colour lists here follow the catalog.</p></div></section><section class="k-sec" style="padding:40px 0"><div class="k-wrap"><div class="k-g2" style="grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px;align-items:start"><div style="display:flex;flex-direction:column;gap:6px"><h2 class="k-h3" style="font-size:22px">Everyday Seamless Long Sleeve Top</h2><span class="k-eyebrow">7 colors</span></div><div class="k-g4" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Black</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Badge Blue</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Chestnut</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Green</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Light Ivory</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Sakura Pink</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Sky Blue</span></div></div></div></div></section><section class="k-sec" style="padding:40px 0"><div class="k-wrap"><div class="k-g2" style="grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px;align-items:start"><div style="display:flex;flex-direction:column;gap:6px"><h2 class="k-h3" style="font-size:22px">Everyday Seamless Baggy Leggings</h2><span class="k-eyebrow">6 colors</span></div><div class="k-g4" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Badge Blue</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Chestnut</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Green</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Black</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Sakura Pink</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Sky Blue</span></div></div></div></div></section><section class="k-sec" style="padding:40px 0"><div class="k-wrap"><div class="k-g2" style="grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px;align-items:start"><div style="display:flex;flex-direction:column;gap:6px"><h2 class="k-h3" style="font-size:22px">Everyday Seamless Leggings</h2><span class="k-eyebrow">10 colors</span></div><div class="k-g4" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Chestnut</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Black</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Badge Blue</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Green</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Light Ivory</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Graphite Gray</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Frost Gray</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Sky Blue</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Rouge Red</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Sakura Pink</span></div></div></div></div></section><section class="k-sec" style="padding:40px 0"><div class="k-wrap"><div class="k-g2" style="grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px;align-items:start"><div style="display:flex;flex-direction:column;gap:6px"><h2 class="k-h3" style="font-size:22px">Everyday Slim-Fit Shorts</h2><span class="k-eyebrow">10 colors</span></div><div class="k-g4" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Chestnut</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Black</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Badge Blue</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Green</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Light Ivory</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Graphite Gray</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Frost Gray</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Sky Blue</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Rouge Red</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Sakura Pink</span></div></div></div></div></section><section class="k-sec" style="padding:40px 0"><div class="k-wrap"><div class="k-g2" style="grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px;align-items:start"><div style="display:flex;flex-direction:column;gap:6px"><h2 class="k-h3" style="font-size:22px">Everyday Seamless Long Top</h2><span class="k-eyebrow">4 colors</span></div><div class="k-g4" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Chestnut</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Black</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Badge Blue</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Green</span></div></div></div></div></section><section class="k-sec" style="padding:40px 0"><div class="k-wrap"><div class="k-g2" style="grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px;align-items:start"><div style="display:flex;flex-direction:column;gap:6px"><h2 class="k-h3" style="font-size:22px">Everyday Seamless Set</h2><span class="k-eyebrow">3 colors</span></div><div class="k-g4" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Black</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Badge Blue</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Chestnut</span></div></div></div></div></section><section class="k-sec" style="padding:40px 0"><div class="k-wrap"><div class="k-g2" style="grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:32px;align-items:start"><div style="display:flex;flex-direction:column;gap:6px"><h2 class="k-h3" style="font-size:22px">Everyday Seamless Crop Top</h2><span class="k-eyebrow">5 colors</span></div><div class="k-g4" style="grid-template-columns:repeat(4,minmax(0,1fr))"><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Black</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Sky Blue</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Green</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Sakura Pink</span></div><div style="display:flex;flex-direction:column;gap:8px"><span class="k-ph" style="aspect-ratio:3 / 4"></span><span style="font-size:13px;font-weight:600">Ivory</span></div></div></div></div></section><section class="k-sec" style="padding:24px 0"><div class="k-wrap"><p class="k-p" style="font-size:13px">Photo tiles are empty here on purpose — colourway photos are read from each Shopify variant.</p></div></section>
+
+<footer style="border-top: 1px solid #E6E6E6; padding: 44px 20px 28px; margin-top: 0">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div class="kv-foot">
+<div style="display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 600; letter-spacing: 0.32em">KOVAH</span><p style="margin: 0; font-size: 13px; line-height: 1.55; color: #5C5C5C">Seamless activewear made for the Kovah Girl.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 13px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #4A4A4A">SHOP</span><a href="Landing.dc.html" style="color: #333333">New In</a><a href="Looks.dc.html" style="color: #333333">Bestsellers</a><a href="Categories.dc.html" style="color: #333333">Categories</a><a href="Collections.dc.html" style="color: #333333">Collections</a><a href="Accessories.dc.html" style="color: #333333">Accessories</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 13px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #4A4A4A">HELP</span><a href="Contact.dc.html" style="color: #333333">Contact Us</a><a href="Shipping.dc.html" style="color: #333333">Shipping &amp; Delivery</a><a href="Returns.dc.html" style="color: #333333">Returns &amp; Exchanges</a><a href="SizeGuide.dc.html" style="color: #333333">Size Guide</a><a href="FAQ.dc.html" style="color: #333333">FAQ</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 13px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #4A4A4A">COMPANY</span><a href="About.dc.html" style="color: #333333">About Kovah</a><a href="Sustainability.dc.html" style="color: #333333">Sustainability</a><a href="Ambassador.dc.html" style="color: #333333">Kovah Girl Program</a><a href="EmailSignup.dc.html" style="color: #333333">Email Sign Up</a><a href="Rewards.dc.html" style="color: #333333">Rewards</a></div>
+</div>
+<div style="border-top: 1px solid #E6E6E6; padding-top: 18px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center">
+<span style="font-size: 12px; color: #5C5C5C">© 2026 Kovah Active</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-size: 10px; font-weight: 600; color: #4A4A4A"><span style="border: 1px solid #E0E0E0; border-radius: 3px; padding: 4px 7px">PayPal</span><span style="border: 1px solid #E0E0E0; border-radius: 3px; padding: 4px 7px">VISA</span><span style="border: 1px solid #E0E0E0; border-radius: 3px; padding: 4px 7px">MC</span><span style="border: 1px solid #E0E0E0; border-radius: 3px; padding: 4px 7px">AMEX</span></div>
+</div>
+</div>
+</footer>
+
+<sc-if value="{{ cartOpen }}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; inset: 0; z-index: 50">
+<button onClick="{{ closeCart }}" aria-label="Close cart overlay" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; background: rgba(20,20,20,0.45); cursor: default"></button>
+<aside aria-label="Cart" style="position: absolute; top: 0; right: 0; bottom: 0; width: 100%; max-width: 380px; background: #ffffff; display: flex; flex-direction: column; box-shadow: -8px 0 30px rgba(0,0,0,0.12)">
+<div style="display: flex; align-items: center; gap: 10px; padding: 10px 14px 10px 16px; border-bottom: 1px solid #EBEBEB"><span style="flex: 1; font-size: 12px; color: #4A4A4A">Your cart</span>
+<button onClick="{{ closeCart }}" aria-label="Close cart" style="width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<div style="flex: 1; overflow-y: auto; padding: 14px 16px; display: flex; flex-direction: column; gap: 16px">
+<div style="text-align: center; padding: 24px 0; font-size: 14px; color: #5C5C5C">Your cart is empty.</div>
+<div style="display: flex; flex-direction: column; gap: 8px"><div style="font-size: 12px; color: #141414">Free standard shipping on US orders over $55.</div><div style="height: 6px; border-radius: 3px; background: #EBEBEB; overflow: hidden"><div style="height: 100%; width: 0%; background: #141414"></div></div></div>
+</div>
+<div style="border-top: 1px solid #EBEBEB; padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 12px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; color: #4A4A4A">Discount code<span style="display: flex; gap: 8px"><input type="text" placeholder="Discount code" style="flex: 1; min-width: 0; height: 40px; border: 1px solid #D6D6D6; border-radius: 4px; padding: 0 10px; font-family: inherit; font-size: 13px"><button style="height: 40px; padding: 0 16px; border: 0; border-radius: 4px; background: #141414; color: #ffffff; font-size: 12px; font-weight: 700">APPLY</button></span></label>
+<div style="display: flex; justify-content: space-between; font-size: 14px"><span>Subtotal</span><strong>$0.00</strong></div>
+<button style="width: 100%; height: 48px; border: 0; border-radius: 5px; background: #141414; color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">CHECKOUT</button>
+<div style="text-align: center; font-size: 11px; color: #6B6B6B">Shipping and taxes calculated at checkout.</div>
+</div></aside></div></sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"showCart":{"editor":"boolean","default":false},"$preview":{"width":1440,"height":4700}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { cartOpen: null }; }
+  renderVals() {
+    const cartOpen = this.state.cartOpen === null ? (this.props.showCart ?? false) : this.state.cartOpen;
+    return {
+      cartOpen,
+      openCart: () => this.setState({ cartOpen: true }),
+      closeCart: () => this.setState({ cartOpen: false }),
+      cartCount: '0',
+      cartLabel: 'Cart, 0 items',
+      announce: 'FREE SHIPPING ON US ORDERS OVER $55 — 10% OFF YOUR FIRST ORDER, CODE [WELCOME10]'
+    };
+  }
+}
+</script>
+</body>
+</html>

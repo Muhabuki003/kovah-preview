@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Entry Popup — Join the Club</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+html, body { margin: 0; height: 100%; }
+body { font-family: system-ui, sans-serif; }
+a{color:#666}a:hover{color:#333}
+.kv-email::placeholder { color: rgba(240, 236, 210, 0.7); }
+</style>
+</helmet>
+<div style="width: 1280px; height: 800px; box-sizing: border-box; position: relative; overflow: hidden; background: #2a2d24; display: flex; align-items: center; justify-content: center">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(8, 10, 6, {{dim}})"></div>
+<div role="dialog" aria-modal="true" aria-label="Join the Kovah club — 10% off your first order" style="position: relative; width: 880px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55)">
+<img src="/_blob/f97995a0105d0ab61c612cec13a8752b" alt="Kovah — #WeAreKovah. Join the Club. Enter your email for 10% off your first order." style="display: block; width: 100%; height: auto">
+<form style="position: absolute; left: 47%; top: 65.8%; width: 47.7%; height: 8.8%; margin: 0; display: flex; align-items: center; box-sizing: border-box; padding: 0 8px 0 24px; gap: 8px; border-radius: 999px">
+<label for="kv-popup-email" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Email address</label>
+<input id="kv-popup-email" class="kv-email" type="email" name="email" placeholder="you@email.com" autocomplete="email" style="flex: 1; min-width: 0; height: 100%; border: 0; outline: none; background: transparent; color: #F0ECD2; font-size: 18px; letter-spacing: 0.04em">
+<button type="submit" aria-label="Join and get 10% off" style="flex: none; width: 46px; height: 46px; border-radius: 999px; border: 0; background: #EDE9C8; color: #2f3a1f; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg>
+</button>
+</form>
+<button type="button" aria-label="Close" style="position: absolute; top: 14px; right: 14px; width: 44px; height: 44px; border-radius: 999px; border: 0; background: rgba(0, 0, 0, 0.35); color: #F0ECD2; display: flex; align-items: center; justify-content: center; cursor: pointer">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg>
+</button>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"dim":{"editor":"number","default":0.6},"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+renderVals() {
+return { dim: this.props.dim ?? 0.6 };
+}
+}
+</script>
+</body>
+</html>

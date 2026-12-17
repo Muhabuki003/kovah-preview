@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kovah Colour Block Halter Cami</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Cormorant+Garamond:wght@500;600&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#141414;background:#ffffff}
+a{color:#141414;text-decoration:none}a:hover{color:#555555}
+button{font-family:inherit;cursor:pointer}
+.kv-main{display:flex;flex-wrap:wrap;gap:48px;align-items:flex-start}
+.kv-gallery{flex:1.6 1 480px;min-width:0}
+.kv-buy{flex:1 1 340px;min-width:0;position:sticky;align-self:flex-start}
+.kv-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+.kv-carousel{display:none}
+@media (max-width:900px){.kv-grid{display:none}.kv-carousel{display:flex;flex-direction:column;gap:8px}}
+@media (max-width:900px){.kv-also{grid-template-columns:repeat(2,minmax(0,1fr))}.kv-buy{position:static}}
+.kv-reviews{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kv-also{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.kv-foot{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px}
+@media (max-width:900px){.kv-reviews{grid-template-columns:repeat(2,minmax(0,1fr))}.kv-foot{grid-template-columns:repeat(2,minmax(0,1fr))}.kv-navlinks{display:none}}
+@media (max-width:520px){.kv-reviews,.kv-foot{grid-template-columns:minmax(0,1fr)}}
+.kv-search{display:flex}
+.kv-dd{position:relative}
+.kv-dd-menu{display:none;position:absolute;top:100%;left:-16px;padding-top:14px;z-index:40}
+.kv-dd:hover .kv-dd-menu,.kv-dd:focus-within .kv-dd-menu{display:block}
+.kv-dd-menu a{display:block;padding:10px 20px;font-size:14px;font-weight:500;color:#111111;white-space:nowrap}
+.kv-dd-menu a:hover{background:#F6F6F6;color:#111111}
+.kv-dd-caret{transition:transform .15s}
+.kv-dd:hover .kv-dd-caret{transform:rotate(180deg)}
+.kv-nav-link{font-size:14px;font-weight:600;color:#111111}
+@media (max-width:900px){.kv-search{display:none}.kv-navlinks{display:none !important}}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 100vh; background: #ffffff">
+
+<div style="background: #141414; color: #ffffff; text-align: center; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; padding: 9px 16px">10% OFF YOUR FIRST ORDER — CODE [WELCOME10]</div>
+
+<header style="position: sticky; top: 0; z-index: 30; border-bottom: 1px solid #EEEEEE; background: #ffffff">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 20px; height: 72px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center">
+<nav class="kv-navlinks" aria-label="Main" style="display: flex; align-items: center; gap: 28px">
+<div class="kv-dd">
+<a class="kv-nav-link" href="Categories.dc.html" aria-haspopup="true" style="display: inline-flex; align-items: center; gap: 6px; padding: 24px 0">Shop<svg class="kv-dd-caret" aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="3"><path d="M5 9l7 7 7-7"></path></svg></a>
+<div class="kv-dd-menu"><div style="background: #ffffff; border: 1px solid #EEEEEE; box-shadow: 0 8px 24px rgba(0,0,0,0.08); min-width: 190px; padding: 8px 0">
+<a href="Landing.dc.html">New In</a>
+<a href="Categories.dc.html">Categories</a>
+<a href="Looks.dc.html">Bestsellers</a>
+<a href="Accessories.dc.html">Accessories</a>
+</div></div>
+</div>
+<a class="kv-nav-link" href="About.dc.html">About</a>
+<a class="kv-nav-link" href="Ambassador.dc.html">Ambassadors</a>
+</nav>
+<a href="Landing.dc.html" style="justify-self: center; font-family: Oswald, 'Arial Narrow', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: 0.06em; color: #111111">KOVAH</a>
+<div style="justify-self: end; display: flex; gap: 14px; align-items: center">
+<div class="kv-search" style="align-items: center; gap: 10px; width: 300px; height: 36px; padding: 0 12px; border-radius: 4px; background: #F3F3F3; box-sizing: border-box"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#666666" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span style="font-size: 14px; color: #777777">What are you looking for today?</span></div>
+<button onClick="{{ openCart }}" aria-label="{{ cartLabel }}" style="position: relative; width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="1.8"><path d="M6 7h12l-1 14H7L6 7z"></path><path d="M9 7a3 3 0 016 0"></path></svg><span style="position: absolute; top: 6px; right: 6px; min-width: 16px; height: 16px; border-radius: 8px; background: #141414; color: #ffffff; font-size: 10px; font-weight: 700; display: flex; align-items: center; justify-content: center">{{ cartCount }}</span></button>
+</div>
+</div>
+</header>
+
+<main style="max-width: 1240px; margin: 0 auto; padding: 28px 20px 56px">
+<div class="kv-main">
+
+<div class="kv-gallery">
+<div class="kv-carousel">
+<div style="position: relative; width: 100%; aspect-ratio: 76 / 125; overflow: hidden; background: #F4F4F4">
+<button onClick="{{ mobileZoom }}" aria-label="Enlarge photo" style="display: block; width: 100%; height: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in"><img src="{{ mainSrc }}" alt="{{ mainAlt }}" data-shopify-image="{{ mainPos }}" style="width: 100%; height: 100%; object-fit: cover; display: block"></button>
+<button onClick="{{ prev }}" aria-label="Previous photo" style="position: absolute; left: 10px; top: 50%; margin-top: -22px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.9); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<button onClick="{{ next }}" aria-label="Next photo" style="position: absolute; right: 10px; top: 50%; margin-top: -22px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.9); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2"><path d="M9 6l6 6-6 6"></path></svg></button>
+<span style="position: absolute; bottom: 10px; right: 10px; background: rgba(20,20,20,0.72); color: #ffffff; font-size: 11px; font-weight: 600; letter-spacing: 0.06em; padding: 4px 8px; border-radius: 999px">{{ counter }}</span>
+</div>
+<div style="display: flex; gap: 6px; overflow-x: auto; padding: 0 2px 2px">
+<sc-for list="{{ thumbs }}" as="t" hint-placeholder-count="4">
+<button onClick="{{ t.pick }}" aria-label="{{ t.label }}" aria-pressed="{{ t.pressed }}" data-shopify-image="{{ t.pos }}" style="{{ t.style }}"><img src="{{ t.src }}" alt="" style="width: 100%; height: 100%; object-fit: cover; display: block"></button>
+</sc-for>
+</div>
+</div>
+<div class="kv-grid">
+<sc-for list="{{ gallery }}" as="p" hint-placeholder-count="4">
+<button onClick="{{ p.open }}" aria-label="{{ p.label }}" data-shopify-image="{{ p.pos }}" style="{{ p.box }}"><img src="{{ p.src }}" alt="{{ p.alt }}" style="width: 100%; height: 100%; object-fit: cover; display: block"></button>
+</sc-for>
+</div>
+</div>
+
+<div class="kv-buy" ref="{{ buyRef }}" style="display: flex; flex-direction: column; gap: 18px; top: {{ buyTop }}">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h1 style="margin: 0; font-size: 30px; line-height: 1.15; font-weight: 600; letter-spacing: -0.01em">{{ productTitle }}</h1>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #555555; max-width: 340px">{{ productDesc }}</p>
+</div>
+<div style="display: flex; align-items: center; gap: 10px">
+<sc-if value="{{ hasCompare }}" hint-placeholder-val="{{ true }}"><span style="font-size: 14px; color: #6B6B6B; text-decoration: line-through">{{ priceWas }}</span></sc-if>
+<span style="font-size: 20px; font-weight: 600">{{ priceNow }}</span>
+<span style="font-size: 12px; color: #6B6B6B">USD</span>
+<sc-if value="{{ hasCompare }}" hint-placeholder-val="{{ true }}"><span style="font-size: 10px; font-weight: 700; letter-spacing: 0.1em; color: #141414; background: #F2F2F2; border: 1px solid #D9D9D9; border-radius: 999px; padding: 3px 9px">SALE</span></sc-if>
+</div>
+
+<div style="border: 1px dashed #CFCFCF; background: #FAFAFA; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: #141414"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2"><path d="M3 12l9-9h9v9l-9 9-9-9z"></path><circle cx="16" cy="8" r="1.5"></circle></svg>10% off your first Kovah</div>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #4A4A4A">New to Kovah? Use the code at checkout on this set and the rest of the holiday drop.</p>
+<button aria-label="Copy discount code" style="align-self: flex-start; display: flex; align-items: center; gap: 8px; min-height: 32px; padding: 0 10px; border: 1px solid #D6D6D6; border-radius: 4px; background: #ffffff; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; color: #141414"><span>[WELCOME10]</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#6B6B6B" stroke-width="2"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V5a1 1 0 00-1-1H5a1 1 0 00-1 1v10a1 1 0 001 1h3"></path></svg></button>
+</div>
+
+<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; font-size: 14px">
+<li style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#141414"></circle><path d="M7 12.5l3.2 3L17 9" fill="none" stroke="#ffffff" stroke-width="2.4"></path></svg>Built-in halter layer under a scoop-neck cami</li>
+<li style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#141414"></circle><path d="M7 12.5l3.2 3L17 9" fill="none" stroke="#ffffff" stroke-width="2.4"></path></svg>Smooth second-skin stretch that stays put</li>
+<li style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#141414"></circle><path d="M7 12.5l3.2 3L17 9" fill="none" stroke="#ffffff" stroke-width="2.4"></path></svg>Pairs with the matching fold-over waistband pant</li>
+</ul>
+
+<div style="border: 1px solid #E6E6E6; border-radius: 6px; padding: 12px; display: flex; gap: 12px; align-items: center">
+<div style="flex: 1; min-width: 0">
+<div style="font-size: 13px; font-weight: 600">[First name] <span style="letter-spacing: 1px; color: rgb(255, 225, 0)">★★★★★</span></div>
+<div style="font-size: 13px; line-height: 1.45; color: #4A4A4A">[Paste a real customer quote about this set here — first name only, no photo.]</div>
+</div>
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8A8A8A" stroke-width="2"><path d="M9 6l6 6-6 6"></path></svg>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 12px; letter-spacing: 0.12em; color: #4A4A4A">COLOUR — <span style="color: #141414; font-weight: 600">{{colourName}}</span></div>
+<div style="display: flex; gap: 8px; flex-wrap: wrap">
+<sc-for list="{{colours}}" as="c" hint-placeholder-count="4">
+<button onClick="{{ c.pick }}" aria-pressed="{{ c.pressed }}" style="{{ c.style }}"><span style="width: 14px; height: 14px; border-radius: 50%; background: {{ c.swatch }}; border: 1px solid rgba(0,0,0,0.18)"></span>{{ c.name }}</button>
+</sc-for>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; font-size: 12px; letter-spacing: 0.12em; color: #4A4A4A"><span>SIZE — <span style="color: #141414; font-weight: 600">{{sizeName}}</span></span><a href="#" style="letter-spacing: 0; text-decoration: underline">Size guide</a></div>
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px">
+<sc-for list="{{sizes}}" as="s" hint-placeholder-count="6">
+<button onClick="{{ s.pick }}" aria-pressed="{{ s.pressed }}" style="{{ s.style }}">{{ s.name }}</button>
+</sc-for>
+</div>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #4A4A4A"><span style="flex: 1; height: 1px; background: #E6E6E6"></span>MATCH YOUR GIRLS AND SAVE<span style="flex: 1; height: 1px; background: #E6E6E6"></span></div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<sc-for list="{{bundles}}" as="b" hint-placeholder-count="3">
+<button onClick="{{ b.pick }}" aria-pressed="{{ b.pressed }}" style="{{ b.style }}">
+<sc-if value="{{ b.badge }}" hint-placeholder-val="{{ false }}"><span style="position: absolute; top: -10px; right: 10px; background: #141414; color: #ffffff; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; padding: 3px 7px; border-radius: 3px">BEST VALUE</span></sc-if>
+<img src="{{ b.thumb }}" alt="" data-shopify-image="1" style="width: 36px; height: 48px; flex: none; border-radius: 3px; object-fit: cover">
+<span style="flex: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 2px"><span style="font-size: 14px; font-weight: 500; color: #141414">{{ b.name }}</span><span style="font-size: 12px; color: #5C5C5C">{{ b.note }}</span></span>
+<span style="display: flex; flex-direction: column; align-items: flex-end; gap: 2px"><span style="font-size: 14px; font-weight: 600; color: #141414">{{ b.price }}</span><span style="font-size: 11px; color: #6B6B6B; text-decoration: line-through">{{ b.was }}</span></span>
+</button>
+</sc-for>
+</div>
+
+<div style="display: flex; align-items: center; gap: 8px; font-size: 12px; color: #141414"><span style="width: 6px; height: 6px; border-radius: 50%; background: #141414"></span>Almost out of stock</div>
+
+<button onClick="{{ addToCart }}" style="width: 100%; height: 48px; border: 0; border-radius: 5px; background: #141414; color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">ADD TO CART — {{total}}</button>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="font-size: 12px; letter-spacing: 0.12em; color: #4A4A4A">COMPLETE THE LOOK</div>
+<label style="border: 1px solid #E6E6E6; border-radius: 6px; padding: 10px 12px; display: flex; align-items: center; gap: 12px; cursor: pointer">
+<input type="checkbox" checked="{{ socksOn }}" onChange="{{ toggleSocks }}" style="width: 16px; height: 16px; accent-color: #141414; margin: 0">
+<img src="{{ addonImg }}" alt="Eight pairs of grip socks in black, grey, brown, lilac, pink, green, cream and white" style="width: 48px; height: 48px; flex: none; border-radius: 4px; object-fit: cover">
+<span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 500">{{ addonName }}</span><span style="font-size: 12px; color: #5C5C5C">{{ addonDesc }}</span></span>
+<span style="font-size: 14px; font-weight: 500">{{ addonPrice }}</span>
+</label>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 6px 0; text-align: center; position: relative">
+<div style="position: absolute; top: 20px; left: 16%; right: 16%; border-top: 1px dashed #D6D6D6"></div>
+<div style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px"><span style="width: 28px; height: 28px; border-radius: 50%; border: 1px solid #D6D6D6; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#4A4A4A" stroke-width="2"><path d="M6 7h12l-1 14H7L6 7z"></path><path d="M9 7a3 3 0 016 0"></path></svg></span><span style="font-size: 12px; font-weight: 600; margin-top: 4px">Ordered</span><span style="font-size: 11px; color: #5C5C5C">Today</span></div>
+<div style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px"><span style="width: 28px; height: 28px; border-radius: 50%; border: 1px solid #D6D6D6; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#4A4A4A" stroke-width="2"><path d="M3 7h11v9H3z"></path><path d="M14 10h4l3 3v3h-7"></path><circle cx="7" cy="18" r="1.6"></circle><circle cx="17" cy="18" r="1.6"></circle></svg></span><span style="font-size: 12px; font-weight: 600; margin-top: 4px">Shipped</span><span style="font-size: 11px; color: #5C5C5C">[Ship window]</span></div>
+<div style="position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px"><span style="width: 28px; height: 28px; border-radius: 50%; border: 1px solid #D6D6D6; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#4A4A4A" stroke-width="2"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"></path><path d="M4 7.5l8 4.5 8-4.5M12 12v9"></path></svg></span><span style="font-size: 12px; font-weight: 600; margin-top: 4px">Delivered</span><span style="font-size: 11px; color: #5C5C5C">[Delivery window]</span></div>
+</div>
+
+<sc-if value="{{ hasClips }}" hint-placeholder-val="true">
+<div style="{{ clipGrid }}">
+<sc-for list="{{ clips }}" as="v" hint-placeholder-count="3">
+<video src="{{ v.src }}" poster="{{ v.poster }}" aria-label="{{ v.label }}" autoplay muted loop playsinline preload="metadata" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 6px; object-fit: cover; display: block; background: #F4F4F4"></video>
+</sc-for>
+</div>
+</sc-if>
+</div>
+
+</div>
+</main>
+
+<section aria-labelledby="kv-also" style="border-top: 1px solid #EBEBEB; padding: 56px 20px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap">
+<h2 id="kv-also" style="margin: 0; font-size: 28px; font-weight: 500; letter-spacing: -0.01em">You might also like</h2>
+<a href="#" style="font-size: 13px; text-decoration: underline">Shop all</a>
+</div>
+<div class="kv-also">
+<sc-for list="{{ related }}" as="r" hint-placeholder-count="4">
+<a href="{{ r.href }}" style="display: flex; flex-direction: column; gap: 10px; color: #141414">
+<img src="{{ r.img }}" alt="{{ r.alt }}" data-shopify-image="1" style="width: 100%; aspect-ratio: 76 / 125; object-fit: cover; display: block; background: #F4F4F4">
+<div style="display: flex; flex-direction: column; gap: 4px"><span data-shopify-field="title" style="font-size: 14px; font-weight: 500">{{ r.title }}</span><span style="font-size: 12px; color: #6B6B6B">{{ r.colourLabel }}</span><span style="display: flex; gap: 8px; align-items: baseline"><span data-shopify-field="price" style="font-size: 14px; font-weight: 600">{{ r.price }}</span><span data-shopify-field="compare_at_price" style="font-size: 12px; color: #6B6B6B; text-decoration: line-through">{{ r.was }}</span></span></div>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="background: #F7F7F7; border-top: 1px solid #EBEBEB; padding: 56px 20px 64px">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px">
+<div style="text-align: center; display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-size: 32px; font-weight: 500; letter-spacing: -0.01em">Hear from the Kovah Girls</h2>
+<p style="margin: 0; font-size: 13px; color: #5C5C5C">Product reviews</p>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; background: #ffffff; border: 1px solid #E6E6E6; border-radius: 8px; padding: 20px 24px">
+<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 32px; font-weight: 600">[4.9]</span><span style="letter-spacing: 2px; color: rgb(255, 225, 0)">★★★★★</span><span style="font-size: 12px; color: #5C5C5C">Based on [N] reviews</span></div>
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 6px; font-size: 12px; color: #4A4A4A">
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 24px">5★</span><span style="flex: 1; height: 6px; border-radius: 3px; background: #EBEBEB"></span><span style="width: 24px; text-align: right">–</span></div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 24px">4★</span><span style="flex: 1; height: 6px; border-radius: 3px; background: #EBEBEB"></span><span style="width: 24px; text-align: right">–</span></div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 24px">3★</span><span style="flex: 1; height: 6px; border-radius: 3px; background: #EBEBEB"></span><span style="width: 24px; text-align: right">–</span></div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 24px">2★</span><span style="flex: 1; height: 6px; border-radius: 3px; background: #EBEBEB"></span><span style="width: 24px; text-align: right">–</span></div>
+<div style="display: flex; align-items: center; gap: 10px"><span style="width: 24px">1★</span><span style="flex: 1; height: 6px; border-radius: 3px; background: #EBEBEB"></span><span style="width: 24px; text-align: right">–</span></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<button style="height: 44px; padding: 0 20px; border: 0; border-radius: 5px; background: #141414; color: #ffffff; font-size: 13px; font-weight: 600">Write a review</button>
+<label style="font-size: 12px; color: #4A4A4A; display: flex; flex-direction: column; gap: 4px">Sort by<select style="height: 36px; border: 1px solid #D6D6D6; border-radius: 4px; padding: 0 8px; font-family: inherit; font-size: 13px; background: #ffffff"><option>Most recent</option><option>Highest rating</option><option>Lowest rating</option></select></label>
+</div>
+</div>
+<div class="kv-reviews">
+<sc-for list="{{reviewSlots}}" as="r" hint-placeholder-count="4">
+<article style="background: #ffffff; border: 1px solid #E6E6E6; border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 11px; letter-spacing: 1px; color: rgb(255, 225, 0)">★★★★★</span>
+<h3 style="margin: 0; font-size: 14px; font-weight: 600">[Review title]</h3>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #4A4A4A">[A real customer review goes here once the set starts selling.]</p>
+<div style="font-size: 12px; font-weight: 600">[Name]</div>
+<div style="font-size: 11px; color: #6B6B6B">[Date]</div>
+</article>
+</sc-for>
+</div>
+<a href="Reviews.dc.html" style="align-self: center; height: 40px; padding: 0 18px; border-radius: 5px; background: #141414; color: #ffffff; font-size: 13px; font-weight: 600; display: flex; align-items: center">See all reviews</a>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #E6E6E6; padding: 44px 20px 28px; margin-top: 0">
+<div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 32px">
+<div class="kv-foot">
+<div style="display: flex; flex-direction: column; gap: 12px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 600; letter-spacing: 0.32em">KOVAH</span><p style="margin: 0; font-size: 13px; line-height: 1.55; color: #5C5C5C">Seamless activewear made for the Kovah Girl.</p></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 13px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #4A4A4A">SHOP</span><a href="Landing.dc.html" style="color: #333333">New In</a><a href="Looks.dc.html" style="color: #333333">Bestsellers</a><a href="Categories.dc.html" style="color: #333333">Categories</a><a href="Collections.dc.html" style="color: #333333">Collections</a><a href="Accessories.dc.html" style="color: #333333">Accessories</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 13px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #4A4A4A">HELP</span><a href="Contact.dc.html" style="color: #333333">Contact Us</a><a href="Shipping.dc.html" style="color: #333333">Shipping &amp; Delivery</a><a href="Returns.dc.html" style="color: #333333">Returns &amp; Exchanges</a><a href="SizeGuide.dc.html" style="color: #333333">Size Guide</a><a href="FAQ.dc.html" style="color: #333333">FAQ</a></div>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 13px"><span style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; color: #4A4A4A">COMPANY</span><a href="About.dc.html" style="color: #333333">About Kovah</a><a href="Sustainability.dc.html" style="color: #333333">Sustainability</a><a href="Ambassador.dc.html" style="color: #333333">Kovah Girl Program</a><a href="EmailSignup.dc.html" style="color: #333333">Email Sign Up</a><a href="Rewards.dc.html" style="color: #333333">Rewards</a></div>
+</div>
+<div style="border-top: 1px solid #E6E6E6; padding-top: 18px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center">
+<span style="font-size: 12px; color: #5C5C5C">© 2026 Kovah Active</span>
+<div style="display: flex; flex-wrap: wrap; gap: 6px; font-size: 10px; font-weight: 600; color: #4A4A4A"><span style="border: 1px solid #E0E0E0; border-radius: 3px; padding: 4px 7px">PayPal</span><span style="border: 1px solid #E0E0E0; border-radius: 3px; padding: 4px 7px">VISA</span><span style="border: 1px solid #E0E0E0; border-radius: 3px; padding: 4px 7px">MC</span><span style="border: 1px solid #E0E0E0; border-radius: 3px; padding: 4px 7px">AMEX</span></div>
+</div>
+</div>
+</footer>
+
+<sc-if value="{{ zoomOpen }}" hint-placeholder-val="{{ false }}">
+<div role="dialog" aria-label="Enlarged photo" style="position: fixed; inset: 0; z-index: 60; background: rgba(255,255,255,0.97); display: flex; align-items: center; justify-content: center">
+<button onClick="{{ zoomClose }}" aria-label="Close enlarged photo" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; background: transparent; cursor: zoom-out"></button>
+<img src="{{ zoomSrc }}" alt="{{ zoomAlt }}" data-shopify-image="{{ zoomPos }}" style="position: relative; max-width: calc(100% - 140px); max-height: calc(100vh - 80px); object-fit: contain; display: block; pointer-events: none">
+<button onClick="{{ zoomClose }}" aria-label="Close" style="position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #E0E0E0; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+<button onClick="{{ zoomPrev }}" aria-label="Previous photo" style="position: absolute; left: 16px; top: 50%; margin-top: -22px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #E0E0E0; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<button onClick="{{ zoomNext }}" aria-label="Next photo" style="position: absolute; right: 16px; top: 50%; margin-top: -22px; width: 44px; height: 44px; border-radius: 50%; border: 1px solid #E0E0E0; background: #ffffff; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2"><path d="M9 6l6 6-6 6"></path></svg></button>
+<span style="position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); font-size: 12px; font-weight: 600; letter-spacing: 0.08em; color: #141414">{{ zoomCount }}</span>
+</div>
+</sc-if>
+
+<sc-if value="{{ cartOpen }}" hint-placeholder-val="{{ false }}">
+<div style="position: fixed; inset: 0; z-index: 50">
+<button onClick="{{ closeCart }}" aria-label="Close cart overlay" style="position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; background: rgba(20,20,20,0.45); cursor: default"></button>
+<aside aria-label="Cart" style="position: absolute; top: 0; right: 0; bottom: 0; width: 100%; max-width: 380px; background: #ffffff; display: flex; flex-direction: column; box-shadow: -8px 0 30px rgba(0,0,0,0.12)">
+<div style="display: flex; align-items: center; gap: 10px; padding: 10px 14px 10px 16px; border-bottom: 1px solid #EBEBEB">
+<span style="display: flex"><img src="https://cdn.shopify.com/s/files/1/0886/2561/0945/files/1a3452c9bc28db48796fcb8ab5291a90.jpg?v=1797119848" alt="Plaid Olive Colour Block Set" style="width: 22px; height: 22px; border-radius: 50%; object-fit: cover; object-position: 50% 18%; border: 2px solid #ffffff;"><img src="https://cdn.shopify.com/s/files/1/0886/2561/0945/files/5c4671347206d2ad600d3e0f3333e5a4.jpg?v=1797119855" alt="Plaid Cherry Colour Block Set" style="width: 22px; height: 22px; border-radius: 50%; object-fit: cover; object-position: 50% 18%; border: 2px solid #ffffff; margin-left: -6px;"><img src="https://cdn.shopify.com/s/files/1/0886/2561/0945/files/261_f4650012-b5a0-4528-92ef-f31501a60028.jpg?v=1797114698" alt="Long Sleeve Halter Set" style="width: 22px; height: 22px; border-radius: 50%; object-fit: cover; object-position: 50% 18%; border: 2px solid #ffffff; margin-left: -6px;"></span>
+<span style="flex: 1; font-size: 12px; color: #4A4A4A">The Kovah holiday drop — shop the sets</span>
+<button onClick="{{ closeCart }}" aria-label="Close cart" style="width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+</div>
+<sc-if value="{{ anyItem }}" hint-placeholder-val="{{ true }}">
+<div style="background: #141414; color: #ffffff; text-align: center; font-size: 12px; padding: 9px 12px">{{ timerLead }} <strong style="font-variant-numeric: tabular-nums">{{ timer }}</strong> {{ timerTail }}</div>
+</sc-if>
+<div style="flex: 1; overflow-y: auto; padding: 14px 16px; display: flex; flex-direction: column; gap: 16px">
+<img src="{{ heroImg }}" alt="Model lying on a green sofa in the olive plaid set" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; object-fit: cover; display: block; height: 143px; object-position: 50% 0.0984%">
+<sc-if value="{{ hasItem }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid #EBEBEB">
+<img src="{{ cartThumb }}" alt="" data-shopify-image="1" style="width: 56px; height: 74px; border-radius: 4px; object-fit: cover; flex: none">
+<div style="flex: 1; display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 14px; font-weight: 500">{{ productTitle }}</div>
+<div style="font-size: 12px; color: #5C5C5C">{{ cartVariant }}</div>
+<div style="display: flex; gap: 6px; align-items: baseline"><span style="font-size: 13px; font-weight: 600">{{ cartPrice }}</span><span style="font-size: 11px; color: #6B6B6B; text-decoration: line-through">{{ cartWas }}</span></div>
+<div style="display: flex; align-items: center; justify-content: space-between; margin-top: 4px">
+<div style="display: flex; align-items: center; border: 1px solid #D6D6D6; border-radius: 999px">
+<button onClick="{{ dec }}" aria-label="Decrease quantity" style="width: 32px; height: 32px; border: 0; background: transparent; font-size: 16px">−</button>
+<span style="min-width: 20px; text-align: center; font-size: 13px">{{ qty }}</span>
+<button onClick="{{ inc }}" aria-label="Increase quantity" style="width: 32px; height: 32px; border: 0; background: transparent; font-size: 16px">+</button>
+</div>
+<button onClick="{{ removeItem }}" aria-label="Remove item" style="width: 36px; height: 36px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6B6B6B" stroke-width="1.8"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg></button>
+</div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ socksOn }}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid #EBEBEB">
+<img src="{{ addonImg }}" alt="" style="width: 56px; height: 56px; border-radius: 4px; object-fit: cover; flex: none">
+<div style="flex: 1; display: flex; flex-direction: column; gap: 4px">
+<div style="font-size: 14px; font-weight: 500">{{ addonName }}</div>
+<div style="font-size: 13px; font-weight: 600">{{ addonPrice }}</div>
+<div style="display: flex; align-items: center; justify-content: space-between; margin-top: 4px">
+<div style="display: flex; align-items: center; border: 1px solid #D6D6D6; border-radius: 999px">
+<button onClick="{{ socksDec }}" aria-label="Decrease socks quantity" style="width: 32px; height: 32px; border: 0; background: transparent; font-size: 16px">−</button>
+<span style="min-width: 20px; text-align: center; font-size: 13px">{{ socksQty }}</span>
+<button onClick="{{ socksInc }}" aria-label="Increase socks quantity" style="width: 32px; height: 32px; border: 0; background: transparent; font-size: 16px">+</button>
+</div>
+<button onClick="{{ socksRemove }}" aria-label="Remove socks" style="width: 36px; height: 36px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6B6B6B" stroke-width="1.8"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg></button>
+</div>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ isEmpty }}" hint-placeholder-val="{{ false }}">
+<div style="text-align: center; padding: 24px 0; font-size: 14px; color: #5C5C5C">Your cart is empty.</div>
+</sc-if>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="font-size: 12px; color: #141414">{{ shipNote }}</div>
+<div style="height: 6px; border-radius: 3px; background: #EBEBEB; overflow: hidden"><div style="height: 100%; width: {{ shipPct }}; background: #141414"></div></div>
+<div style="display: flex; justify-content: space-between; font-size: 10px; letter-spacing: 0.1em; color: #6B6B6B"><span>FREE SHIPPING AT {{ shipAt }}</span><span>FREE SHIPPING</span></div>
+</div>
+</div>
+<div style="border-top: 1px solid #EBEBEB; padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 12px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; color: #4A4A4A">Discount code
+<span style="display: flex; gap: 8px"><input type="text" placeholder="Discount code" style="flex: 1; min-width: 0; height: 40px; border: 1px solid #D6D6D6; border-radius: 4px; padding: 0 10px; font-family: inherit; font-size: 13px"><button style="height: 40px; padding: 0 16px; border: 0; border-radius: 4px; background: #141414; color: #ffffff; font-size: 13px; font-weight: 600">Apply</button></span>
+</label>
+<div style="display: flex; justify-content: space-between; font-size: 14px"><span>Subtotal</span><strong>{{ subtotal }}</strong></div>
+<button style="width: 100%; height: 48px; border: 0; border-radius: 5px; background: #141414; color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">CHECKOUT</button>
+<div style="text-align: center; font-size: 11px; color: #6B6B6B">Shipping and taxes calculated at checkout.</div>
+</div>
+</aside>
+</div>
+</sc-if>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"showCart":{"editor":"boolean","default":false},"freeShipAt":{"editor":"int","default":100,"min":0,"max":500,"unit":"$"},"$preview":{"width":1440,"height":3500}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.buyRef = (el) => { this.buyEl = el; };
+    this.fitBuy = () => {
+      if (typeof window === 'undefined') return;
+      const el = this.buyEl || document.querySelector('.kv-buy');
+      if (!el) return;
+      const h = el.offsetHeight;
+      const vh = window.innerHeight;
+      const top = h + 80 + 16 <= vh ? 80 : Math.round(vh - h - 24);
+      if (top !== this.state.buyTop) this.setState({ buyTop: top });
+    };
+    this.state = { colour: 'cherryice', size: 'M', bundle: 'one', cartOpen: null, qty: 1, line: null, buyTop: 80, zoom: null, endAt: Date.now() + 300000, now: Date.now(), socks: 0, photo: 0 };
+  }
+  componentDidMount() {
+    try {
+      window.addEventListener('resize', this.fitBuy);
+      const el = this.buyEl || document.querySelector('.kv-buy');
+      if (window.ResizeObserver && el) { this.ro = new ResizeObserver(this.fitBuy); this.ro.observe(el); }
+      this.fitBuy();
+    } catch (e) {}
+    this.tick = setInterval(() => { if (this.state.endAt && (this.state.qty > 0 || this.state.socks > 0)) this.setState({ now: Date.now() }); }, 1000);
+  }
+  componentWillUnmount() {
+    clearInterval(this.tick);
+    try { window.removeEventListener('resize', this.fitBuy); if (this.ro) this.ro.disconnect(); } catch (e) {}
+  }
+  renderVals() {
+    const st = this.state;
+    const colourList = [
+      { id: 'cherryice', name: 'Cherry Ice', swatch: 'linear-gradient(135deg, #8E2029 50%, #AFDDE9 50%)' },
+      { id: 'blackbutter', name: 'Black Butter', swatch: 'linear-gradient(135deg, #141414 50%, #F0E5A8 50%)' },
+      { id: 'navycherry', name: 'Navy Cherry', swatch: 'linear-gradient(135deg, #32465A 50%, #8E2029 50%)' },
+      { id: 'navybutter', name: 'Navy Butter', swatch: 'linear-gradient(135deg, #32465A 50%, #F0E5A8 50%)' }
+    ];
+    const B = (id) => '/_blob/' + id;
+    /* ===== HERMES / SHOPIFY HAND-OFF: PRODUCT IMAGES =====
+       This page = Shopify product "Colour Block Halter Cami". Do not change the layout; only bind the data.
+       ONE Shopify product with FOUR colour variants. Image slots per colour:
+         Cherry Ice 4, Black Butter 4, Navy Cherry 4, Navy Butter 6.
+       The order of each colour's list below IS that variant's Shopify media order:
+         shopify: 1 -> that colour's 1st image in Shopify (featured for the variant), 2 -> 2nd, and so on.
+       Variant keys here -> Shopify colour option value:
+         cherryice -> "Cherry Ice"      blackbutter -> "Black Butter"
+         navycherry -> "Navy Cherry"    navybutter  -> "Navy Butter"
+       Where each slot shows on this page:
+         Desktop grid: 1 = full-width hero, then the rest pair up left/right in order;
+                       if the count after the hero is odd, the last one runs full width.
+         Mobile carousel: main photo starts on 1; thumbnails run left to right in slot order.
+         Enlarged view: steps through the slots in order.
+         Image 1 of the selected colour is also reused as: the bundle-option thumbnails
+         and the cart line photo.
+       Every rendered photo carries data-shopify-image="N" so it can be matched to slot N.
+       Swap src/alt for Shopify values (e.g. media.src / media.alt); editing image N of a
+       colour in Shopify should change slot N here for that colour.
+       Slot counts differ per product: plaid sets 7, Long Sleeve Halter Set 4, this one 4 or 6.
+       ===== END HAND-OFF NOTE ===== */
+    const photos = {
+      cherryice: [
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/211_affd73ef-71ea-4f45-ac13-05b00c388bef.png?v=1797114672', alt: 'Cherry Ice Colour Block Halter Cami, front view', shopify: 1 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/212_ed9bea19-275a-452f-8e25-898b2aa14779.jpg?v=1797114672', alt: 'Cherry Ice Colour Block Halter Cami, front view, alternate', shopify: 2 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/214_7d4389e6-0a2b-4268-b371-b3b01a99588e.jpg?v=1797114672', alt: 'Cherry Ice Colour Block Halter Cami, side view', shopify: 3 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/213_2fef967c-e190-49a9-bfad-06117e90e3fc.jpg?v=1797114672', alt: 'Cherry Ice Colour Block Halter Cami, back view', shopify: 4 }
+
+      ],
+      blackbutter: [
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/225_43f9e21a-17cc-42c5-88b1-59f0dd1c5b72.jpg?v=1797114672', alt: 'Black Butter Colour Block Halter Cami, front view', shopify: 1 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/226_87034ddb-c53d-4d95-b283-668148bded9e.jpg?v=1797114672', alt: 'Black Butter Colour Block Halter Cami, front view, alternate', shopify: 2 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/227_58e35970-6a12-4d3b-be32-d88c9afb3536.jpg?v=1797114672', alt: 'Black Butter Colour Block Halter Cami, side view', shopify: 3 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/228_7a58f241-77ad-4264-9759-121ec186f67e.jpg?v=1797114672', alt: 'Black Butter Colour Block Halter Cami, back view', shopify: 4 }
+
+      ],
+      navycherry: [
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/221_e3afdc23-3776-4737-86d2-86f95f80ef27.jpg?v=1797114672', alt: 'Navy Cherry Colour Block Halter Cami, front view', shopify: 1 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/222_36c77272-dce9-4fcb-9f81-acfa4818cc44.jpg?v=1797114672', alt: 'Navy Cherry Colour Block Halter Cami, front view, alternate', shopify: 2 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/224_03d1dbdd-cf1d-4ab2-b18a-801790c21bd0.jpg?v=1797114672', alt: 'Navy Cherry Colour Block Halter Cami, side view', shopify: 3 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/223_4fab9669-f26c-4f8f-a113-dad28a3395d7.jpg?v=1797114672', alt: 'Navy Cherry Colour Block Halter Cami, back view', shopify: 4 }
+
+      ],
+      navybutter: [
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/215_6bfec54a-5c0e-4d87-9eda-0ba42943d856.jpg?v=1797114672', alt: 'Navy Butter Colour Block Halter Cami, front view', shopify: 1 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/216_2ab7da8a-9748-4b3e-92d0-1f64bf90bec9.jpg?v=1797114672', alt: 'Navy Butter Colour Block Halter Cami, front view, alternate', shopify: 2 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/217_a953f3f9-9177-4dc3-b22b-ae8454ccdc6a.jpg?v=1797114672', alt: 'Navy Butter Colour Block Halter Cami, side view', shopify: 3 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/218_03c94a7d-c2fe-4eee-bbd7-1c9e6b412101.jpg?v=1797114672', alt: 'Navy Butter Colour Block Halter Cami, back view', shopify: 4 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/219_0faeda5e-fdb3-4397-8624-0642b224d325.jpg?v=1797114672', alt: 'Navy Butter Colour Block Halter Cami, neckline and halter detail', shopify: 5 },
+
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/220_1828a546-7ac6-4e85-a92d-16a23ba4bce0.jpg?v=1797114672', alt: 'Navy Butter Colour Block Halter Cami, waistband detail', shopify: 6 }
+
+      ]
+    };
+    const addonImgs = {"_default": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f0fcfc64-ccc8-4f14-a642-0a3608109eb3.jpg?v=1797151587", "cherryice": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f0fcfc64-ccc8-4f14-a642-0a3608109eb3.jpg?v=1797151587", "blackbutter": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/34ca6ba0-4109-4c60-8434-14e347b5d0db.jpg?v=1797151587", "navycherry": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f0fcfc64-ccc8-4f14-a642-0a3608109eb3.jpg?v=1797151587", "navybutter": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f0fcfc64-ccc8-4f14-a642-0a3608109eb3.jpg?v=1797151587"};
+
+    /* Customer clips, swapped with the selected colour (same keys as `photos`).
+       Colours with no clips yet show the three empty video slots instead.
+       Hermes: UGC videos, not Shopify product media. If they move to Shopify,
+       map them per colour variant in this same order. */
+    const clipsByColour = {
+      cherryice: [
+        { v: 'Vccf13d5632c06645e52527e6f9198129', p: 'Pf6e4ccea0d041e52da85e5c1c8e30f26', label: 'Try-on of the Cherry Ice colour block halter cami set' },
+        { v: 'Vb95a0d02935146d8360adaf5f1375a68', p: 'P8eeebb16a4b0b472379a0ab0ff4d5d03', label: 'Outdoor try-on of the Cherry Ice colour block halter cami set' }
+      ]
+    };
+    const clipList = []; /* UGC clips: canvas videos not available from Shopify */
+    const list = photos[st.colour] || photos.cherryice;
+    const gallery = list.map((p, i) => ({ src: p.src, alt: p.alt, pos: String(p.shopify), label: 'Enlarge photo ' + (i + 1), open: () => this.setState({ zoom: i }), box: 'display: block; width: 100%; padding: 0; border: 0; cursor: zoom-in; background: #F4F4F4; overflow: hidden; aspect-ratio: 76 / 125; ' + (i === 0 || (i === list.length - 1 && (list.length - 1) % 2 === 1) ? 'grid-column: 1 / -1' : '') }));
+    const pi = Math.min(st.photo || 0, list.length - 1);
+    const thumbs = list.map((p, i) => ({ src: p.src, pos: String(p.shopify), label: 'Show photo ' + (i + 1), pressed: i === pi ? 'true' : 'false', style: 'flex: none; width: 56px; padding: 0; aspect-ratio: 76 / 125; border-radius: 4px; overflow: hidden; background: #F4F4F4; ' + (i === pi ? 'border: 2px solid #141414' : 'border: 1px solid #E2E2E2; opacity: 0.8'), pick: () => this.setState({ photo: i }) }));
+    const zi = st.zoom === null || st.zoom === undefined ? -1 : Math.min(st.zoom, list.length - 1);
+    const pill = (on) => 'display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; border-radius: 999px; font-size: 13px; ' + (on ? 'background: #141414; color: #ffffff; border: 1px solid #141414' : 'background: #ffffff; color: #141414; border: 1px solid #D6D6D6');
+    const colours = colourList.map((c) => ({ ...c, pressed: st.colour === c.id ? 'true' : 'false', style: pill(st.colour === c.id), pick: () => this.setState({ colour: c.id, photo: 0 }) }));
+    const sizes = ['XS', 'S', 'M', 'L', 'XL', 'XXL'].map((s) => ({ name: s, pressed: st.size === s ? 'true' : 'false', style: 'height: 44px; border-radius: 5px; font-size: 13px; font-weight: 500; ' + (st.size === s ? 'background: #141414; color: #ffffff; border: 1px solid #141414' : 'background: #ffffff; color: #141414; border: 1px solid #D6D6D6'), pick: () => this.setState({ size: s }) }));
+    /* ===== HERMES / SHOPIFY HAND-OFF: PRODUCT DATA =====
+       Nothing on this page is a hard-coded title, description or price.
+       Bind this one object to Shopify and the whole page follows.
+         title       -> product.title
+         description -> product.description (or a short metafield)
+         price       -> variant.price            (number, null until Shopify supplies it)
+         compare     -> variant.compare_at_price (number or null; null hides the
+                        struck-through price and the SALE tag)
+         currency / locale -> how every amount on the page is formatted
+         addon.*     -> the "Complete the look" product (its own Shopify product/variant)
+       Every amount shown is derived from these numbers at render time:
+         the price block, the three bundle rows, the ADD TO CART button,
+         the cart lines, the subtotal and the free-shipping bar.
+       While price is null the page shows [PRICE] / [WAS] placeholders instead.
+       Bundle rows are CALCULATED from price by bundleRules below — never typed in.
+       The "You might also like" cards are other products: their title and price
+       spans are marked data-shopify-field in the markup, bind them per product.
+       ===== END HAND-OFF NOTE ===== */
+    const shopify = {
+      title: "Colour Block Halter Cami",
+      description: "Sleeveless scoop cami with a built-in contrast halter, shown with the matching fold-over waistband pant.",
+      price: 109.0,
+      compare: null,
+      currency: 'USD',
+      locale: 'en-US',
+      addon: { title: "Pilates Grip Socks", blurb: "Non-slip grip for pilates, yoga and barre", price: 24.99 }
+    };
+    const bundleRules = [
+      { id: 'one', name: 'One Set', qty: 1, off: 0, badge: false },
+      { id: 'duo', name: 'Bestie Duo', qty: 2, off: 0.15, badge: false },
+      { id: 'trio', name: 'Squad Trio', qty: 3, off: 0.25, badge: true }
+    ];
+    const fmt = (v) => new Intl.NumberFormat(shopify.locale, { style: 'currency', currency: shopify.currency }).format(v);
+    const money = (v) => (v === null || v === undefined ? '[PRICE]' : fmt(v));
+    const moneyWas = (v) => (v === null || v === undefined ? '[WAS]' : fmt(v));
+    const hasCompare = shopify.compare !== null && shopify.compare !== undefined;
+    const bundleList = bundleRules.map((r) => {
+      const n = shopify.price === null ? null : Math.round(shopify.price * r.qty * (1 - r.off) * 100) / 100;
+      const w = hasCompare ? Math.round(shopify.compare * r.qty * 100) / 100 : null;
+      return { id: r.id, name: r.name, badge: r.badge, n, w, price: money(n), was: moneyWas(w),
+        note: r.off === 0 ? 'Standard price' : 'Save ' + Math.round(r.off * 100) + '% on ' + r.qty };
+    });
+    /* ===== HERMES / SHOPIFY HAND-OFF: "YOU MIGHT ALSO LIKE" =====
+       This row shows OTHER products in the colourway the shopper has selected, so
+       they can match pieces. Change the colour above and the row re-renders.
+       Each entry is another Shopify product: bind title, handle/href, price and
+       compare_at_price, plus one image per shared colour option value.
+       `colours` keys are the colour option values shared across products
+       (cherryice, blackbutter, navycherry, navybutter, olive, bone, espresso,
+       black, slate, navy, plum, wine, pink). `def` is the image to fall back to
+       when that product is not made in the selected colour — those cards still
+       show, labelled with their own colour, after the matching ones.
+       ===== END HAND-OFF NOTE ===== */
+    const catalog = [
+      { title: "Long Sleeve Halter Set", href: 'Halter.dc.html', price: 124, compare: null, def: 'cherryice', colours: { cherryice: { name: "Cherry Ice", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/261_f4650012-b5a0-4528-92ef-f31501a60028.jpg?v=1797114698' }, blackbutter: { name: "Black Butter", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/273_08e11e64-768b-4061-bcfc-cd6ddf0ec3b2.jpg?v=1797114698' }, navycherry: { name: "Navy Cherry", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/269_587bddd5-9f83-4eec-8633-a106e36aee22.jpg?v=1797114698' }, navybutter: { name: "Navy Butter", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/265_f9b9ddab-4c8f-405a-8360-6cf6f2d96125.jpg?v=1797114698' } } },
+      { title: "Colour Block Halter Bra Set", href: 'BraSet.dc.html', price: 104, compare: null, def: 'cherryice', colours: { cherryice: { name: "Cherry Ice", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/81_bedaa28a-5164-44f0-b19a-987c1229074c.jpg?v=1797114684' }, navycherry: { name: "Navy Cherry", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/77_292c954f-452e-4750-b33c-20c41e819df7.jpg?v=1797114684' }, navybutter: { name: "Navy Butter", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/85_4af11007-6070-4a8f-87ef-22e2c9efbf38.jpg?v=1797114684' } } },
+      { title: "Plaid Olive Colour Block Set", href: 'Main.dc.html', price: 64, compare: 89, def: 'oliveplaid', colours: { oliveplaid: { name: "Olive Plaid", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/1a3452c9bc28db48796fcb8ab5291a90.jpg?v=1797119848' } } },
+      { title: "Plaid Cherry Colour Block Set", href: 'Red.dc.html', price: 64, compare: 89, def: 'cherryplaid', colours: { cherryplaid: { name: "Cherry Plaid", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/5c4671347206d2ad600d3e0f3333e5a4.jpg?v=1797119855' } } }
+    ];
+    const relatedCard = (p, key) => {
+      const c = p.colours[key];
+      return { title: p.title, href: p.href, img: c.img, alt: p.title + ' in ' + c.name,
+        colourLabel: c.name, price: money(p.price), was: moneyWas(p.compare) };
+    };
+    const related = catalog.filter((p) => p.colours[st.colour]).map((p) => relatedCard(p, st.colour))
+      .concat(catalog.filter((p) => !p.colours[st.colour]).map((p) => relatedCard(p, p.def))).slice(0, 4);
+    const bundles = bundleList.map((b) => ({ ...b, thumb: list[0].src, pressed: st.bundle === b.id ? 'true' : 'false', style: 'position: relative; width: 100%; display: flex; align-items: center; gap: 12px; padding: 10px 12px; text-align: left; background: #ffffff; border-radius: 6px; ' + (st.bundle === b.id ? 'border: 2px solid #141414' : 'border: 1px solid #E0E0E0; margin: 1px 0'), pick: () => this.setState({ bundle: b.id }) }));
+    const cur = bundleList.find((b) => b.id === st.bundle) || bundleList[0];
+    const cartOpen = st.cartOpen === null ? (this.props.showCart ?? false) : st.cartOpen;
+    const colourName = (colourList.find((c) => c.id === st.colour) || colourList[0]).name;
+    const line = st.line || { colour: st.colour, colourName, size: st.size, bundle: cur.name, n: cur.n, w: cur.w, thumb: list[0].src };
+    const qty = st.line || st.cartOpen === null ? st.qty : st.qty;
+    const hasItem = qty > 0;
+    const socks = st.socks || 0;
+    const anyItem = hasItem || socks > 0;
+    const addonN = shopify.addon.price === null ? 0 : shopify.addon.price;
+    const sub = (hasItem ? (line.n === null ? 0 : line.n) * qty : 0) + socks * addonN;
+    const count = qty + socks;
+    const restart = () => (st.endAt ? {} : { endAt: Date.now() + 300000, now: Date.now() });
+    const shipAt = this.props.freeShipAt ?? 100;
+    const left = Math.max(0, shipAt - sub);
+    return {
+      buyRef: this.buyRef,
+      hasClips: clipList.length > 0,
+      noClips: clipList.length === 0,
+      clips: clipList.map((c) => ({ src: B(c.v.slice(1)), poster: B(c.p.slice(1)), label: c.label })),
+      clipGrid: 'display: grid; grid-template-columns: repeat(' + Math.min(3, Math.max(1, clipList.length)) + ', minmax(0, 1fr)); gap: 8px; padding: 0 ' + (clipList.length < 3 ? '110px' : '30px'),
+      related,
+      productTitle: shopify.title,
+      productDesc: shopify.description,
+      priceNow: money(shopify.price),
+      priceWas: moneyWas(shopify.compare),
+      hasCompare,
+      addonName: shopify.addon.title,
+      addonDesc: shopify.addon.blurb,
+      addonPrice: money(shopify.addon.price),
+      timer: (() => { const ms = st.endAt ? Math.max(0, st.endAt - st.now) : 0; const t = Math.ceil(ms / 1000); if (t === 0) return ''; return String(Math.floor(t / 60)).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0'); })(),
+      timerLead: st.endAt && st.endAt - st.now > 0 ? 'Your cart is reserved for' : 'Your cart reservation has expired',
+      timerTail: st.endAt && st.endAt - st.now > 0 ? 'minutes' : '',
+      buyTop: (st.buyTop ?? 80) + 'px',
+      cartOpen,
+      openCart: () => this.setState({ cartOpen: true }),
+      closeCart: () => this.setState({ cartOpen: false }),
+      addToCart: () => this.setState({ cartOpen: true, qty: 1, endAt: Date.now() + 300000, now: Date.now(), line: { colour: st.colour, colourName, size: st.size, bundle: cur.name, n: cur.n, w: cur.w, thumb: list[0].src } }),
+      cartCount: String(count),
+      cartLabel: 'Cart, ' + count + (count === 1 ? ' item' : ' items'),
+      hasItem,
+      anyItem,
+      isEmpty: !anyItem,
+      socksOn: socks > 0,
+      socksQty: String(socks),
+      toggleSocks: () => this.setState(socks > 0 ? { socks: 0, ...(hasItem ? {} : { endAt: null }) } : { socks: 1, ...restart() }),
+      socksInc: () => this.setState({ socks: socks + 1 }),
+      socksDec: () => this.setState({ socks: Math.max(1, socks - 1) }),
+      socksRemove: () => this.setState({ socks: 0, ...(hasItem ? {} : { endAt: null }) }),
+      cartThumb: line.thumb,
+      cartVariant: line.colourName + ' / ' + line.size + ' / ' + line.bundle,
+      cartPrice: money(line.n),
+      cartWas: money(line.w),
+      qty: String(qty),
+      inc: () => this.setState({ qty: qty + 1 }),
+      dec: () => this.setState({ qty: Math.max(1, qty - 1) }),
+      removeItem: () => this.setState({ qty: 0, ...(socks > 0 ? {} : { endAt: null }) }),
+      subtotal: money(sub),
+      shipAt: '$' + shipAt,
+      shipPct: Math.min(100, shipAt > 0 ? (sub / shipAt) * 100 : 100) + '%',
+      shipNote: left > 0 ? 'Add ' + money(left) + ' to unlock free shipping' : 'You unlocked free shipping',
+      gallery,
+      addonImg: addonImgs[st.colour] || addonImgs._default,
+      heroImg: (list[0] || {}).src || '',
+      mainSrc: list[pi].src,
+      mainPos: String(list[pi].shopify),
+      mainAlt: list[pi].alt,
+      counter: (pi + 1) + ' / ' + list.length,
+      thumbs,
+      prev: () => this.setState({ photo: (pi - 1 + list.length) % list.length }),
+      next: () => this.setState({ photo: (pi + 1) % list.length }),
+      mobileZoom: () => this.setState({ zoom: pi }),
+      zoomOpen: zi >= 0,
+      zoomSrc: zi >= 0 ? list[zi].src : '',
+      zoomPos: zi >= 0 ? String(list[zi].shopify) : '',
+      zoomAlt: zi >= 0 ? list[zi].alt : '',
+      zoomCount: zi >= 0 ? (zi + 1) + ' / ' + list.length : '',
+      zoomClose: () => this.setState({ zoom: null }),
+      zoomPrev: () => this.setState({ zoom: (zi - 1 + list.length) % list.length }),
+      zoomNext: () => this.setState({ zoom: (zi + 1) % list.length }),
+      colours,
+      colourName,
+      sizes,
+      sizeName: st.size,
+      bundles,
+      total: cur.price,
+      reviewSlots: [{ k: 1 }, { k: 2 }, { k: 3 }, { k: 4 }]
+    };
+  }
+}
+</script>
+</body>
+</html>
