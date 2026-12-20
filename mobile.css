@@ -43,7 +43,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .k-tbl th{letter-spacing:.08em}
 
   /* Sign-up popup: its own portrait layout on phones */
-  .kv-pop-card{max-width:min(360px,calc((100dvh - 32px) * 1000 / 1679)) !important}
+  .kv-pop-card{max-width:min(360px,calc((100dvh - 32px) * 1000 / 1276)) !important}
   .kv-pop-clip{display:none}
   .kv-pop-m{display:block}
 }
