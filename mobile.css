@@ -1,6 +1,7 @@
 /* Phone and tablet layout for every Kovah page. Desktop (over 900px) is untouched apart from the first rules. */
 .kv-menu{display:none}
 .kv-pop-strip{display:none}
+.kv-pop-m{display:none;position:relative;container-type:inline-size}
 .kv-pop-art{position:relative;container-type:inline-size}
 .k-dark a.k-btn2{color:#141414}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
@@ -41,10 +42,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .k-tbl th,.k-tbl td{padding-left:8px !important;padding-right:8px !important}
   .k-tbl th{letter-spacing:.08em}
 
-  /* Sign-up popup: model on top, the offer at a readable size underneath */
-  .kv-pop-card{max-width:340px !important}
-  .kv-pop-strip{display:block;width:100%;height:170px;background-image:url(assets/f97995a0105d0ab61c612cec13a8752b.webp);background-size:230.4% auto;background-position:0 2%;background-repeat:no-repeat}
-  .kv-pop-clip{overflow:hidden}
-  .kv-pop-art{width:176.68%;margin-left:-76.68%}
+  /* Sign-up popup: its own portrait layout on phones */
+  .kv-pop-card{max-width:min(360px,calc((100dvh - 32px) * 1000 / 1679)) !important}
+  .kv-pop-clip{display:none}
+  .kv-pop-m{display:block}
 }
-@media (max-width:560px) and (max-height:660px){.kv-pop-strip{display:none}}
