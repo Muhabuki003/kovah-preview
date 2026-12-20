@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kovah Boat Neck Culotte Set</title>
 <link rel="stylesheet" href="./mobile.css">
+<script src="./checkout.js" defer></script>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -550,6 +551,7 @@ class Component extends DCLogic {
     const restart = () => (st.endAt ? {} : { endAt: Date.now() + 300000, now: Date.now() });
     const shipAt = this.props.freeShipAt ?? 100;
     const left = Math.max(0, shipAt - sub);
+    try { window.kvCart = { hasItem, qty, socks, line }; } catch (e) {}
     return {
       buyRef: this.buyRef,
       hasClips: clipList.length > 0,
