@@ -1,0 +1,1880 @@
+{
+ "Main": {
+  "olive": [
+   {
+    "slot": 1,
+    "alt": "Model wearing the olive plaid set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/1a3452c9bc28db48796fcb8ab5291a90.jpg?v=1797119848",
+    "design_id": "bce9c6bec090684be2a6a51357f62f35",
+    "shopify_product": "plaid-olive-colour-block-set",
+    "shopify_media_position": 1
+   },
+   {
+    "slot": 2,
+    "alt": "Model kneeling in the olive plaid set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/e39913efbd736a26a4b99cc0470d4682.jpg?v=1797119848",
+    "design_id": "4023a0f150920d0db8ca5aa61e0b49ca",
+    "shopify_product": "plaid-olive-colour-block-set",
+    "shopify_media_position": 2
+   },
+   {
+    "slot": 3,
+    "alt": "Back view of the olive plaid set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/3d4c6d752ecbdc29677b19033e1d1579.jpg?v=1797119848",
+    "design_id": "5e5c30a5fe1d13b88d25dbbbf78e58d3",
+    "shopify_product": "plaid-olive-colour-block-set",
+    "shopify_media_position": 3
+   },
+   {
+    "slot": 4,
+    "alt": "Built-in olive plaid halter bra",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/048c854254fcd163583be1a0781d054a.jpg?v=1797119848",
+    "design_id": "d9d1c0b8fee0f5eead4b45b8249ec6e7",
+    "shopify_product": "plaid-olive-colour-block-set",
+    "shopify_media_position": 4
+   },
+   {
+    "slot": 5,
+    "alt": "Olive plaid fold-over waistband",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/3f2e8b72b5073a6206a628d613b50d14.jpg?v=1797119848",
+    "design_id": "e86b9a8b969f08a4f55e20837ffaf5c0",
+    "shopify_product": "plaid-olive-colour-block-set",
+    "shopify_media_position": 5
+   },
+   {
+    "slot": 6,
+    "alt": "Scoop neckline with plaid halter straps",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/5bc212e6fb343a2b98953e1b242406f7.jpg?v=1797119848",
+    "design_id": "d7b9201038705748dd48a9251d9d273f",
+    "shopify_product": "plaid-olive-colour-block-set",
+    "shopify_media_position": 6
+   },
+   {
+    "slot": 7,
+    "alt": "Olive sleeve and hem detail",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/2e8a95bcd12009d02d27e5a9201ba5b6.jpg?v=1797119848",
+    "design_id": "5974086f6dd3f8b3aa864db85536ebed",
+    "shopify_product": "plaid-olive-colour-block-set",
+    "shopify_media_position": 7
+   }
+  ],
+  "red": [
+   {
+    "slot": 1,
+    "alt": "Model wearing the cherry plaid set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/5c4671347206d2ad600d3e0f3333e5a4.jpg?v=1797119855",
+    "design_id": "989b7ebda7098b8007f8a641df0687d0",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Side-back view of the cherry plaid set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/e80b853409c7f3cebd632af79e9c38b2.jpg?v=1797119855",
+    "design_id": "47ddafadbcdf55e5444d14d0c1d499d0",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Back view of the cherry plaid set, stretching",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/7e6275f0006f6cb0c7cb35203b4a1bdc.jpg?v=1797119855",
+    "design_id": "225982b75214e0806801928c72d33292",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Built-in cherry plaid halter bra",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/a6dc42a3feef51958b6639b5f0ce595e.jpg?v=1797119855",
+    "design_id": "1e48ce7ad23f1c4b937f031c6f2f1cf9",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Cherry plaid fold-over waistband",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/00cdaeb58c67372ce1fe906dc85489b5.jpg?v=1797121326",
+    "design_id": "7283e82c579b0c59a74e6c4cffe5afff",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 6,
+    "alt": "Scoop neckline with cherry plaid halter straps",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/546d872171d41b9553683d12fe7cfd3a.jpg?v=1797119855",
+    "design_id": "e669e842eb5017dd98bc579042dc2110",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 7,
+    "alt": "Cherry sleeve and hem detail",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/6e778f23a705ef91a3fa1fd0c12bbc74.jpg?v=1797119855",
+    "design_id": "addeb8bddaac2dd5d325e9ede7a5ea84",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ]
+ },
+ "Red": {
+  "olive": [
+   {
+    "slot": 1,
+    "alt": "Model wearing the olive plaid set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/1a3452c9bc28db48796fcb8ab5291a90.jpg?v=1797119848",
+    "design_id": "bce9c6bec090684be2a6a51357f62f35",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Model kneeling in the olive plaid set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/e39913efbd736a26a4b99cc0470d4682.jpg?v=1797119848",
+    "design_id": "4023a0f150920d0db8ca5aa61e0b49ca",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Back view of the olive plaid set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/3d4c6d752ecbdc29677b19033e1d1579.jpg?v=1797119848",
+    "design_id": "5e5c30a5fe1d13b88d25dbbbf78e58d3",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Built-in olive plaid halter bra",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/048c854254fcd163583be1a0781d054a.jpg?v=1797119848",
+    "design_id": "d9d1c0b8fee0f5eead4b45b8249ec6e7",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Olive plaid fold-over waistband",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/3f2e8b72b5073a6206a628d613b50d14.jpg?v=1797119848",
+    "design_id": "e86b9a8b969f08a4f55e20837ffaf5c0",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 6,
+    "alt": "Scoop neckline with plaid halter straps",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/5bc212e6fb343a2b98953e1b242406f7.jpg?v=1797119848",
+    "design_id": "d7b9201038705748dd48a9251d9d273f",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 7,
+    "alt": "Olive sleeve and hem detail",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/2e8a95bcd12009d02d27e5a9201ba5b6.jpg?v=1797119848",
+    "design_id": "5974086f6dd3f8b3aa864db85536ebed",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "red": [
+   {
+    "slot": 1,
+    "alt": "Model wearing the cherry plaid set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/5c4671347206d2ad600d3e0f3333e5a4.jpg?v=1797119855",
+    "design_id": "989b7ebda7098b8007f8a641df0687d0",
+    "shopify_product": "plaid-cherry-colour-block-set",
+    "shopify_media_position": 1
+   },
+   {
+    "slot": 2,
+    "alt": "Side-back view of the cherry plaid set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/e80b853409c7f3cebd632af79e9c38b2.jpg?v=1797119855",
+    "design_id": "47ddafadbcdf55e5444d14d0c1d499d0",
+    "shopify_product": "plaid-cherry-colour-block-set",
+    "shopify_media_position": 2
+   },
+   {
+    "slot": 3,
+    "alt": "Back view of the cherry plaid set, stretching",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/7e6275f0006f6cb0c7cb35203b4a1bdc.jpg?v=1797119855",
+    "design_id": "225982b75214e0806801928c72d33292",
+    "shopify_product": "plaid-cherry-colour-block-set",
+    "shopify_media_position": 3
+   },
+   {
+    "slot": 4,
+    "alt": "Built-in cherry plaid halter bra",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/a6dc42a3feef51958b6639b5f0ce595e.jpg?v=1797119855",
+    "design_id": "1e48ce7ad23f1c4b937f031c6f2f1cf9",
+    "shopify_product": "plaid-cherry-colour-block-set",
+    "shopify_media_position": 4
+   },
+   {
+    "slot": 5,
+    "alt": "Cherry plaid fold-over waistband",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/00cdaeb58c67372ce1fe906dc85489b5.jpg?v=1797121326",
+    "design_id": "7283e82c579b0c59a74e6c4cffe5afff",
+    "shopify_product": "plaid-cherry-colour-block-set",
+    "shopify_media_position": 5
+   },
+   {
+    "slot": 6,
+    "alt": "Scoop neckline with cherry plaid halter straps",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/546d872171d41b9553683d12fe7cfd3a.jpg?v=1797119855",
+    "design_id": "e669e842eb5017dd98bc579042dc2110",
+    "shopify_product": "plaid-cherry-colour-block-set",
+    "shopify_media_position": 6
+   },
+   {
+    "slot": 7,
+    "alt": "Cherry sleeve and hem detail",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/6e778f23a705ef91a3fa1fd0c12bbc74.jpg?v=1797119855",
+    "design_id": "addeb8bddaac2dd5d325e9ede7a5ea84",
+    "shopify_product": "plaid-cherry-colour-block-set",
+    "shopify_media_position": 7
+   }
+  ]
+ },
+ "Halter": {
+  "cherryice": [
+   {
+    "slot": 1,
+    "alt": "Model wearing the Cherry Ice halter set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/261_f4650012-b5a0-4528-92ef-f31501a60028.jpg?v=1797114698",
+    "design_id": "1ba14a169d591a84b690f0d34866cbc8",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 1
+   },
+   {
+    "slot": 2,
+    "alt": "Front view of the Cherry Ice halter set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/262_7a5437ed-2035-465f-98b1-5ec684d99939.jpg?v=1797114698",
+    "design_id": "339e46d7f7ee281bdda8b37845e65211",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 2
+   },
+   {
+    "slot": 3,
+    "alt": "Side view of the Cherry Ice halter set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/263_b86b77c2-7b29-4bd1-9a6b-5349ed3481d6.jpg?v=1797114698",
+    "design_id": "51c089010411647d2b2e3f600bfe00b1",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 3
+   },
+   {
+    "slot": 4,
+    "alt": "Back view of the Cherry Ice halter set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/264_414c8364-496d-4291-b96f-0a48b191c9c5.jpg?v=1797114698",
+    "design_id": "6c21017b4a8c16e660197f22d8ea0559",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 4
+   }
+  ],
+  "blackbutter": [
+   {
+    "slot": 1,
+    "alt": "Model wearing the Black Butter halter set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/273_08e11e64-768b-4061-bcfc-cd6ddf0ec3b2.jpg?v=1797114698",
+    "design_id": "7f1abe5d0b2f8385af0e4348df99b28d",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 19
+   },
+   {
+    "slot": 2,
+    "alt": "Front view of the Black Butter halter set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/274_fbb63379-2e02-4e71-bae8-6fcb265473c6.jpg?v=1797114698",
+    "design_id": "35cf9a244c6c9625b987f39f5952f9ce",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 20
+   },
+   {
+    "slot": 3,
+    "alt": "Side view of the Black Butter halter set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/275_bb65a229-b5cd-4e01-9901-a45d44d4841a.jpg?v=1797114698",
+    "design_id": "86f6c1bdcc2bed7f6be464dac7fb9fba",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 21
+   },
+   {
+    "slot": 4,
+    "alt": "Back view of the Black Butter halter set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/276_15adb7ff-ccc8-4ece-886b-d857895a2a50.jpg?v=1797114699",
+    "design_id": "6055821e9885d9c59e8cc60c9012bf4b",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 22
+   }
+  ],
+  "navycherry": [
+   {
+    "slot": 1,
+    "alt": "Model wearing the Navy Cherry halter set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/269_587bddd5-9f83-4eec-8633-a106e36aee22.jpg?v=1797114698",
+    "design_id": "64bb5884d7cb6b21fc2107639c74c2e4",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 15
+   },
+   {
+    "slot": 2,
+    "alt": "Front view of the Navy Cherry halter set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/270_76150a46-dd69-4ee3-a48c-36a13029e0e9.jpg?v=1797114698",
+    "design_id": "69deb04e8c86aec985dd9563f02d08eb",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 16
+   },
+   {
+    "slot": 3,
+    "alt": "Side view of the Navy Cherry halter set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/271_f34f3077-9045-4d38-ab77-d2728a713d1f.jpg?v=1797114698",
+    "design_id": "b2e91de9c1c8d0a3632d71a1c70337db",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 17
+   },
+   {
+    "slot": 4,
+    "alt": "Back view of the Navy Cherry halter set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/272_1bc24fae-742c-4f46-ae3f-675339d3a0b1.jpg?v=1797114698",
+    "design_id": "ea2198170cf9caf0d7cc0c8d86908e21",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 18
+   }
+  ],
+  "navybutter": [
+   {
+    "slot": 1,
+    "alt": "Model wearing the Navy Butter halter set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/265_f9b9ddab-4c8f-405a-8360-6cf6f2d96125.jpg?v=1797114698",
+    "design_id": "288067ffe3639f6216ab1b62e7b6d718",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 11
+   },
+   {
+    "slot": 2,
+    "alt": "Front view of the Navy Butter halter set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/266_c7fa0b42-5ea6-42d4-9bfa-36415ded661e.jpg?v=1797114698",
+    "design_id": "1f270040269be3883c20409f7f8f6e49",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 12
+   },
+   {
+    "slot": 3,
+    "alt": "Side view of the Navy Butter halter set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/267_9590cc1f-0984-4139-8b97-4c1086b1dec8.jpg?v=1797114698",
+    "design_id": "51824214084ec60da484b09856dc859b",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 13
+   },
+   {
+    "slot": 4,
+    "alt": "Back view of the Navy Butter halter set",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/268_e4fe3768-bbfe-446c-a8b1-53da2c963625.jpg?v=1797114698",
+    "design_id": "238c5c4c975b4c6c4079f24707185cb4",
+    "shopify_product": "tessa-long-sleeve-wide-leg-workout-set",
+    "shopify_media_position": 14
+   }
+  ]
+ },
+ "Cami": {
+  "cherryice": [
+   {
+    "slot": 1,
+    "alt": "Cherry Ice Colour Block Halter Cami, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/211_affd73ef-71ea-4f45-ac13-05b00c388bef.png?v=1797114672",
+    "design_id": "c0e1e91a9b2c69a42cf2b8cf2faf120a",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 1
+   },
+   {
+    "slot": 2,
+    "alt": "Cherry Ice Colour Block Halter Cami, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/212_ed9bea19-275a-452f-8e25-898b2aa14779.jpg?v=1797114672",
+    "design_id": "38e4aec43c8d6a33539a4f6d8d502037",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 2
+   },
+   {
+    "slot": 3,
+    "alt": "Cherry Ice Colour Block Halter Cami, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/214_7d4389e6-0a2b-4268-b371-b3b01a99588e.jpg?v=1797114672",
+    "design_id": "a134be1212e562d7eab9a455a04b09dc",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 3
+   },
+   {
+    "slot": 4,
+    "alt": "Cherry Ice Colour Block Halter Cami, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/213_2fef967c-e190-49a9-bfad-06117e90e3fc.jpg?v=1797114672",
+    "design_id": "0a3765419e3183f1b89e7f13b8616e0f",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 4
+   }
+  ],
+  "blackbutter": [
+   {
+    "slot": 1,
+    "alt": "Black Butter Colour Block Halter Cami, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/225_43f9e21a-17cc-42c5-88b1-59f0dd1c5b72.jpg?v=1797114672",
+    "design_id": "2aebfaa798cf117b8eb9772d229ea746",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 21
+   },
+   {
+    "slot": 2,
+    "alt": "Black Butter Colour Block Halter Cami, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/226_87034ddb-c53d-4d95-b283-668148bded9e.jpg?v=1797114672",
+    "design_id": "a3dcf3a97bee15388a629954954adf95",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 22
+   },
+   {
+    "slot": 3,
+    "alt": "Black Butter Colour Block Halter Cami, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/227_58e35970-6a12-4d3b-be32-d88c9afb3536.jpg?v=1797114672",
+    "design_id": "92a83e1af76e9b7bad0e00fa31c57d96",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 23
+   },
+   {
+    "slot": 4,
+    "alt": "Black Butter Colour Block Halter Cami, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/228_7a58f241-77ad-4264-9759-121ec186f67e.jpg?v=1797114672",
+    "design_id": "0e49c4b022a58c7f85057ee6224e59f5",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 24
+   }
+  ],
+  "navycherry": [
+   {
+    "slot": 1,
+    "alt": "Navy Cherry Colour Block Halter Cami, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/221_e3afdc23-3776-4737-86d2-86f95f80ef27.jpg?v=1797114672",
+    "design_id": "29b023529698b34deb106366a5e36016",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 17
+   },
+   {
+    "slot": 2,
+    "alt": "Navy Cherry Colour Block Halter Cami, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/222_36c77272-dce9-4fcb-9f81-acfa4818cc44.jpg?v=1797114672",
+    "design_id": "e450dbc558b0bcb3ca11011781e5b477",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 18
+   },
+   {
+    "slot": 3,
+    "alt": "Navy Cherry Colour Block Halter Cami, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/224_03d1dbdd-cf1d-4ab2-b18a-801790c21bd0.jpg?v=1797114672",
+    "design_id": "d39f51e6cc3b4e49216d4157877c8e3e",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 19
+   },
+   {
+    "slot": 4,
+    "alt": "Navy Cherry Colour Block Halter Cami, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/223_4fab9669-f26c-4f8f-a113-dad28a3395d7.jpg?v=1797114672",
+    "design_id": "11e0eeef533cb36f06f6629514597e1b",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 20
+   }
+  ],
+  "navybutter": [
+   {
+    "slot": 1,
+    "alt": "Navy Butter Colour Block Halter Cami, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/215_6bfec54a-5c0e-4d87-9eda-0ba42943d856.jpg?v=1797114672",
+    "design_id": "28f8f361951a5e2520b0699e900c7341",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 11
+   },
+   {
+    "slot": 2,
+    "alt": "Navy Butter Colour Block Halter Cami, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/216_2ab7da8a-9748-4b3e-92d0-1f64bf90bec9.jpg?v=1797114672",
+    "design_id": "672a6314160fb6d77216896452490f3a",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 12
+   },
+   {
+    "slot": 3,
+    "alt": "Navy Butter Colour Block Halter Cami, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/217_a953f3f9-9177-4dc3-b22b-ae8454ccdc6a.jpg?v=1797114672",
+    "design_id": "e09a6a39474a11dc4c4cedc42532f15d",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 13
+   },
+   {
+    "slot": 4,
+    "alt": "Navy Butter Colour Block Halter Cami, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/218_03c94a7d-c2fe-4eee-bbd7-1c9e6b412101.jpg?v=1797114672",
+    "design_id": "9c58279fd65e824317b2a58109c0b5d9",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 14
+   },
+   {
+    "slot": 5,
+    "alt": "Navy Butter Colour Block Halter Cami, neckline and halter detail",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/219_0faeda5e-fdb3-4397-8624-0642b224d325.jpg?v=1797114672",
+    "design_id": "33b88453ed8d8e51ef12727d0c7cb735",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 15
+   },
+   {
+    "slot": 6,
+    "alt": "Navy Butter Colour Block Halter Cami, waistband detail",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/220_1828a546-7ac6-4e85-a92d-16a23ba4bce0.jpg?v=1797114672",
+    "design_id": "1d094b4d3c6adc8af409e87b8a98bdf9",
+    "shopify_product": "tessa-contrast-foldover-wide-leg-workout-set",
+    "shopify_media_position": 16
+   }
+  ]
+ },
+ "BraSet": {
+  "cherryice": [
+   {
+    "slot": 1,
+    "alt": "Cherry Ice Colour Block Halter Bra Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/81_bedaa28a-5164-44f0-b19a-987c1229074c.jpg?v=1797114684",
+    "design_id": "37164d549b728a040bcff2ae654737a8",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 7
+   },
+   {
+    "slot": 2,
+    "alt": "Cherry Ice Colour Block Halter Bra Set, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/82_8e059f21-6eaf-4c4d-9e80-35d53c81a7e2.jpg?v=1797114684",
+    "design_id": "bd19b2abe1a720bf7522dad38b43b975",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 8
+   },
+   {
+    "slot": 3,
+    "alt": "Cherry Ice Colour Block Halter Bra Set, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/83_f73ac7ac-f8c8-4ec3-90c8-08f6940a485c.jpg?v=1797114684",
+    "design_id": "39d9a16eea68afba0746cd980e434f8d",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 9
+   },
+   {
+    "slot": 4,
+    "alt": "Cherry Ice Colour Block Halter Bra Set, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/84_22c9513c-80db-4204-ba53-6cedf7223a2e.jpg?v=1797114684",
+    "design_id": "1708e8ef923289179ebe5eb8da8ff3dd",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 10
+   }
+  ],
+  "navycherry": [
+   {
+    "slot": 1,
+    "alt": "Navy Cherry Colour Block Halter Bra Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/77_292c954f-452e-4750-b33c-20c41e819df7.jpg?v=1797114684",
+    "design_id": "751786ffc70e23b02a7c0372061d3af0",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 15
+   },
+   {
+    "slot": 2,
+    "alt": "Navy Cherry Colour Block Halter Bra Set, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/78_71064f35-8d89-4a80-bdaf-3877276a6fa8.jpg?v=1797114684",
+    "design_id": "1378687dea7939e4291e6028ae525a62",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 16
+   },
+   {
+    "slot": 3,
+    "alt": "Navy Cherry Colour Block Halter Bra Set, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/80_7a7de3de-11ee-48a2-8840-48a250b3cf7f.jpg?v=1797114684",
+    "design_id": "8d64a09d744db78797f086dbddbdbc4b",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 17
+   },
+   {
+    "slot": 4,
+    "alt": "Navy Cherry Colour Block Halter Bra Set, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/79_ee866394-ada2-46db-a8ea-6370b05c8185.jpg?v=1797114684",
+    "design_id": "c41c063fa6f5ae27ee8ee1dca346cc3c",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 18
+   }
+  ],
+  "navybutter": [
+   {
+    "slot": 1,
+    "alt": "Navy Butter Colour Block Halter Bra Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/85_4af11007-6070-4a8f-87ef-22e2c9efbf38.jpg?v=1797114684",
+    "design_id": "6671bc4a480e2fdd9f23059f2032f03c",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 11
+   },
+   {
+    "slot": 2,
+    "alt": "Navy Butter Colour Block Halter Bra Set, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/86_e6fad663-2e60-4b26-b037-d4bb94238fa6.jpg?v=1797114684",
+    "design_id": "0e5d62eb8b63c553e1a0c47451b93c22",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 12
+   },
+   {
+    "slot": 3,
+    "alt": "Navy Butter Colour Block Halter Bra Set, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/87_782d26dc-5810-49ff-85fd-0484149ac6e1.jpg?v=1797114684",
+    "design_id": "ced52385f914f7c3654f4cb87a251c25",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 13
+   },
+   {
+    "slot": 4,
+    "alt": "Navy Butter Colour Block Halter Bra Set, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/88_18055230-ecd8-4f2a-8692-01811553283a.jpg?v=1797114684",
+    "design_id": "e5d243733640ceac5f3c82cc9bc727fa",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 14
+   }
+  ],
+  "icebutter": [
+   {
+    "slot": 1,
+    "alt": "Ice Butter Colour Block Halter Bra Set, full-length front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/69_d6500075-8c1e-4554-af24-0c4c555dd8f7.jpg?v=1797114684",
+    "design_id": "daa5c0c3e3d89e474668c4497f715461",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 23
+   },
+   {
+    "slot": 2,
+    "alt": "Ice Butter Colour Block Halter Bra Set, full-length back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/72_cf8526ed-9eae-4c2e-a3d6-756946e048b2.jpg?v=1797114684",
+    "design_id": "027e7ede0cb3bd45110f529a5cc2737f",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 24
+   },
+   {
+    "slot": 3,
+    "alt": "Ice Butter Colour Block Halter Bra Set, halter bra detail",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/71_759b8ee9-ec09-4ab4-9689-7cb60a8f234b.jpg?v=1797114684",
+    "design_id": "bf67a906c5d8b18f7c00273108e9c49a",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 25
+   },
+   {
+    "slot": 4,
+    "alt": "Ice Butter fold-over waistband and wide-leg bottoms, front",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/70_ae7458ff-3971-449a-8130-97a7c0123e80.jpg?v=1797114684",
+    "design_id": "6bc2004ad831dae874b16f9ad0af623e",
+    "shopify_product": "tessa-layered-sports-bra-foldover-wide-leg-workout-set",
+    "shopify_media_position": 26
+   }
+  ]
+ },
+ "StraplessSet": {
+  "navy": [
+   {
+    "slot": 1,
+    "alt": "Haiti Strapless Fold-Over Flare Set, full-length front view",
+    "file": "assets/383ee1e5cf686d6c1e11bd09c6c53fe3.jpg",
+    "design_id": "383ee1e5cf686d6c1e11bd09c6c53fe3",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Haiti Strapless Fold-Over Flare Set, full-length back view",
+    "file": "assets/d815dceb7706c7e5e84874a48d876614.jpg",
+    "design_id": "d815dceb7706c7e5e84874a48d876614",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Haiti Strapless Fold-Over Flare Set, strapless bra, front detail",
+    "file": "assets/dcade0291c5f6c959ac6645d98929357.jpg",
+    "design_id": "dcade0291c5f6c959ac6645d98929357",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Haiti Strapless Fold-Over Flare Set, fold-over waistband detail",
+    "file": "assets/0e230d696f1df4bca91aa55e8d2c1b4d.jpg",
+    "design_id": "0e230d696f1df4bca91aa55e8d2c1b4d",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Haiti Strapless Fold-Over Flare Set, flared leg, side view",
+    "file": "assets/32de11fdc299b89b2e62cf4bb3451602.jpg",
+    "design_id": "32de11fdc299b89b2e62cf4bb3451602",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 6,
+    "alt": "Haiti Strapless Fold-Over Flare Set, flared leg, back view",
+    "file": "assets/41587ed3cb1ab7afe101da595fb34d49.jpg",
+    "design_id": "41587ed3cb1ab7afe101da595fb34d49",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 7,
+    "alt": "Haiti Strapless Fold-Over Flare Set, flared leg, full length",
+    "file": "assets/989935edda8356d6dd78de86b90f3a9a.jpg",
+    "design_id": "989935edda8356d6dd78de86b90f3a9a",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "black": [
+   {
+    "slot": 1,
+    "alt": "Black Strapless Fold-Over Flare Set, full-length front view",
+    "file": "assets/86caa222b71bbd7c438312f6cb8a15a6.jpg",
+    "design_id": "86caa222b71bbd7c438312f6cb8a15a6",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Black Strapless Fold-Over Flare Set, full-length back view",
+    "file": "assets/cc71a5a7bc11b33be9b85faebf183091.jpg",
+    "design_id": "cc71a5a7bc11b33be9b85faebf183091",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Black Strapless Fold-Over Flare Set, strapless bra, front detail",
+    "file": "assets/da513ce38110b8b8e76c0496010d9f31.jpg",
+    "design_id": "da513ce38110b8b8e76c0496010d9f31",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Black Strapless Fold-Over Flare Set, fold-over waistband detail",
+    "file": "assets/41828e5e33c74a0ada99d487b8c763be.jpg",
+    "design_id": "41828e5e33c74a0ada99d487b8c763be",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Black Strapless Fold-Over Flare Set, flared leg, side view",
+    "file": "assets/c7c1b3912c05d021cb58be45ae20ea05.jpg",
+    "design_id": "c7c1b3912c05d021cb58be45ae20ea05",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 6,
+    "alt": "Black Strapless Fold-Over Flare Set, flared leg, back view",
+    "file": "assets/782ebed16db0185b92013e7b6b4fa4a1.jpg",
+    "design_id": "782ebed16db0185b92013e7b6b4fa4a1",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 7,
+    "alt": "Black Strapless Fold-Over Flare Set, flared leg, full length",
+    "file": "assets/88063158a39b3b4892d57738ece06c15.jpg",
+    "design_id": "88063158a39b3b4892d57738ece06c15",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "taupe": [
+   {
+    "slot": 1,
+    "alt": "Taupe Strapless Fold-Over Flare Set, full-length front view",
+    "file": "assets/b2508c17d09c15cc22432db5415c4322.jpg",
+    "design_id": "b2508c17d09c15cc22432db5415c4322",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Taupe Strapless Fold-Over Flare Set, full-length back view",
+    "file": "assets/fdd2bcd584fd297293301ba6af5bf3e4.jpg",
+    "design_id": "fdd2bcd584fd297293301ba6af5bf3e4",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Taupe Strapless Fold-Over Flare Set, strapless bra, front detail",
+    "file": "assets/a36f7c7238c23b6785d73eaeaf9e2559.jpg",
+    "design_id": "a36f7c7238c23b6785d73eaeaf9e2559",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Taupe Strapless Fold-Over Flare Set, fold-over waistband detail",
+    "file": "assets/ea5babc9bdefc71393c10dac992a8211.jpg",
+    "design_id": "ea5babc9bdefc71393c10dac992a8211",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Taupe Strapless Fold-Over Flare Set, flared leg, side view",
+    "file": "assets/80f24be2b38e168af82e406bedae6a33.jpg",
+    "design_id": "80f24be2b38e168af82e406bedae6a33",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 6,
+    "alt": "Taupe Strapless Fold-Over Flare Set, flared leg, back view",
+    "file": "assets/05dd6df799e24afa2a31c4bc2d06c762.jpg",
+    "design_id": "05dd6df799e24afa2a31c4bc2d06c762",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 7,
+    "alt": "Taupe Strapless Fold-Over Flare Set, flared leg, full length",
+    "file": "assets/309a370ed303e7a60221dfcc633b059e.jpg",
+    "design_id": "309a370ed303e7a60221dfcc633b059e",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "grey": [
+   {
+    "slot": 1,
+    "alt": "Davy Grey Strapless Fold-Over Flare Set, full-length front view",
+    "file": "assets/1cdd95986ec1eee4cb71d509ae514eff.jpg",
+    "design_id": "1cdd95986ec1eee4cb71d509ae514eff",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Davy Grey Strapless Fold-Over Flare Set, full-length back view",
+    "file": "assets/2a4237256eb32698a5123dedc7e2ab0a.jpg",
+    "design_id": "2a4237256eb32698a5123dedc7e2ab0a",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Davy Grey Strapless Fold-Over Flare Set, strapless bra, front detail",
+    "file": "assets/7485264d79b47db126f8abef5c154bff.jpg",
+    "design_id": "7485264d79b47db126f8abef5c154bff",
+    "shopify_product": "strapless-colour-block-set",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Davy Grey Strapless Fold-Over Flare Set, fold-over waistband detail",
+    "file": "assets/f83ccccf4e66810c5e5064f8d9f02672.jpg",
+    "design_id": "f83ccccf4e66810c5e5064f8d9f02672",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Davy Grey Strapless Fold-Over Flare Set, flared leg, side view",
+    "file": "assets/25d3fd63af0555420f4b8d13454c8efa.jpg",
+    "design_id": "25d3fd63af0555420f4b8d13454c8efa",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 6,
+    "alt": "Davy Grey Strapless Fold-Over Flare Set, flared leg, back view",
+    "file": "assets/8c7d19a460904c9bfafb13ac6c96012b.jpg",
+    "design_id": "8c7d19a460904c9bfafb13ac6c96012b",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 7,
+    "alt": "Davy Grey Strapless Fold-Over Flare Set, flared leg, full length",
+    "file": "assets/23a3db51e9555508fdbebbb42d22ee42.jpg",
+    "design_id": "23a3db51e9555508fdbebbb42d22ee42",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ]
+ },
+ "Capri": {
+  "olive": [
+   {
+    "slot": 1,
+    "alt": "Olive Boat Neck Capri Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/39_19e204af-9543-4019-bd3f-737e47fa440f.jpg?v=1797114708",
+    "design_id": "bc1d080181ece083a737be3304c3c786",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 1
+   },
+   {
+    "slot": 2,
+    "alt": "Olive Boat Neck Capri Set, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/42_f6e74882-b423-4230-89ff-9c9b0e65df08.jpg?v=1797114708",
+    "design_id": "97161d69c4a9a0bd166fe4ec66b1468f",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 2
+   },
+   {
+    "slot": 3,
+    "alt": "Olive Boat Neck Capri Set, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/40_4588bcde-79ba-4097-a22f-03bd1d72bce6.jpg?v=1797114708",
+    "design_id": "ea0497a3db005c8629c4f2cd0f6799a0",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 3
+   },
+   {
+    "slot": 4,
+    "alt": "Olive Boat Neck Capri Set, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/41_0e15b20f-fbf6-4026-9256-ded0ad9fc611.jpg?v=1797114708",
+    "design_id": "96ee36b27ed86ac45dc4e764f52e482c",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 4
+   }
+  ],
+  "bone": [
+   {
+    "slot": 1,
+    "alt": "Bone Boat Neck Capri Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/43_13a20b28-32e7-46ed-9614-0cca5012cb92.jpg?v=1797114708",
+    "design_id": "cb1c941bdae20b707a654423f176cb30",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 5
+   },
+   {
+    "slot": 2,
+    "alt": "Bone Boat Neck Capri Set, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/46_4f27e9f4-8cf2-4e0b-8b2d-561c22a59e95.jpg?v=1797114708",
+    "design_id": "e4eb7d9f15484b3274a7b36fbd368eaf",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 6
+   },
+   {
+    "slot": 3,
+    "alt": "Bone Boat Neck Capri Set, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/45_be3447f1-1dbe-4f44-b352-537c2b739180.jpg?v=1797114708",
+    "design_id": "15cb76368c9b6e367e5b6426f55d5168",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 7
+   },
+   {
+    "slot": 4,
+    "alt": "Bone Boat Neck Capri Set, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/44_305743ea-8c08-48d7-a5ae-0c68a6b20149.jpg?v=1797114708",
+    "design_id": "2d65078768d06e9eaab51b47209106e5",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 8
+   }
+  ],
+  "espresso": [
+   {
+    "slot": 1,
+    "alt": "Espresso Boat Neck Capri Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/47_4fc661db-1a6d-4c9d-919f-a57b63ef9dea.jpg?v=1797114708",
+    "design_id": "68c1c9d382f25cc7933458694b87c4cf",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 9
+   },
+   {
+    "slot": 2,
+    "alt": "Espresso Boat Neck Capri Set, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/50_a6eee408-b8be-4100-ad9a-f395766fb7b4.jpg?v=1797114708",
+    "design_id": "58c017c21b73d2d2aee8c26ad475c7ca",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 10
+   },
+   {
+    "slot": 3,
+    "alt": "Espresso Boat Neck Capri Set, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/49_6998f3ca-f26e-4dfc-9b89-dc2c5637718b.jpg?v=1797114708",
+    "design_id": "01c78ce3643ef453dc4d3b2eddd0bb1f",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 11
+   },
+   {
+    "slot": 4,
+    "alt": "Espresso Boat Neck Capri Set, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/48_105c4c50-672d-4695-a4be-dd0e06e23eb6.jpg?v=1797114708",
+    "design_id": "92c006c67827d5a4962633abb4e8df96",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 12
+   }
+  ],
+  "black": [
+   {
+    "slot": 1,
+    "alt": "Black Boat Neck Capri Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/53_ad82d433-5fe0-4443-9133-c6862690f7d4.jpg?v=1797114708",
+    "design_id": "b84bdbaff095b7ec8ba4ae5256341123",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 13
+   }
+  ],
+  "slate": [
+   {
+    "slot": 1,
+    "alt": "Slate Boat Neck Capri Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/57_54021db5-d655-4c4a-b392-970b504ff822.jpg?v=1797114708",
+    "design_id": "2a32540eddb15ec8df061558ecf21f52",
+    "shopify_product": "taylor-boat-neck-high-waisted-capri-workout-set",
+    "shopify_media_position": 17
+   }
+  ]
+ },
+ "Culotte": {
+  "black": [
+   {
+    "slot": 1,
+    "alt": "Black Boat Neck Culotte Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/15_3ce96f59-0c3b-4cba-8e4c-6b4b7a8793c5.jpg?v=1797114724",
+    "design_id": "169befefe36bb54071546e9550e40d3c",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 15
+   },
+   {
+    "slot": 2,
+    "alt": "Black Boat Neck Culotte Set, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/16_002f5d75-34b5-41df-aab7-d37e4a9b1f7c.jpg?v=1797114724",
+    "design_id": "37258598c0383f00cedae1f56e7071ab",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 16
+   },
+   {
+    "slot": 3,
+    "alt": "Black Boat Neck Culotte Set, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/17_0c3588ea-4ee3-4511-b85b-d4542e38a685.jpg?v=1797114724",
+    "design_id": "1f6d215eee643931f7f702eae0a7d494",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 17
+   },
+   {
+    "slot": 4,
+    "alt": "Black Boat Neck Culotte Set, back view",
+    "file": "assets/7d4ad18d3d302908cb00257ca1e5219e.jpg",
+    "design_id": "7d4ad18d3d302908cb00257ca1e5219e",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "navy": [
+   {
+    "slot": 1,
+    "alt": "Navy Boat Neck Culotte Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/11_652c5b03-2c75-41bd-9b23-71b6a8d26ac5.jpg?v=1797114724",
+    "design_id": "1a03b1779a5ec26b96c79b84545e6c70",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 11
+   },
+   {
+    "slot": 2,
+    "alt": "Navy Boat Neck Culotte Set, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/12_93a8e7ed-998a-4c35-98b7-2701501a34b4.jpg?v=1797114724",
+    "design_id": "a7513b7f90a365d4cd56f41aad817ee0",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 12
+   },
+   {
+    "slot": 3,
+    "alt": "Navy Boat Neck Culotte Set, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/13_d0490403-77bf-4206-8ebc-490a9e69e17a.jpg?v=1797114724",
+    "design_id": "08d2cbc8122e42e76e98ef80bae6c112",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 13
+   },
+   {
+    "slot": 4,
+    "alt": "Navy Boat Neck Culotte Set, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/14_56dafc34-e632-4ffa-99d9-dda9abb8893d.jpg?v=1797114724",
+    "design_id": "bf347e7d53a31982f4182d5b63fbec35",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 14
+   }
+  ],
+  "plum": [
+   {
+    "slot": 1,
+    "alt": "Plum Boat Neck Culotte Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/5_55109f9c-b04a-4c93-9731-1af8cc0bea84.jpg?v=1797114724",
+    "design_id": "9370a6dc27507237226ada30684d1878",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 5
+   },
+   {
+    "slot": 2,
+    "alt": "Plum Boat Neck Culotte Set, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/6_37beaa0e-284a-46f0-9755-270704eee4f5.jpg?v=1797114724",
+    "design_id": "e3b338c4833943340ad066925a4fdc9e",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 6
+   },
+   {
+    "slot": 3,
+    "alt": "Plum Boat Neck Culotte Set, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/7_78cd632e-b235-41aa-bc35-eaf23438f129.jpg?v=1797114724",
+    "design_id": "7edcb7a02f6079773569b43cf5c4c14b",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 7
+   },
+   {
+    "slot": 4,
+    "alt": "Plum Boat Neck Culotte Set, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/8_9ff53ba0-1a10-44d4-b656-bbc12dc7780a.jpg?v=1797114724",
+    "design_id": "9e0b7a5a34540d75fea0bb1468b0d3b4",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 8
+   },
+   {
+    "slot": 5,
+    "alt": "Plum Boat Neck Culotte Set, top detail",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/10_b72a04bf-c63d-4239-b8cc-74e31fd3688d.jpg?v=1797114724",
+    "design_id": "084813bc538a2e90924b06f019d83364",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 9
+   },
+   {
+    "slot": 6,
+    "alt": "Plum Boat Neck Culotte Set, waistband detail",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/9_4639c7d9-ddd6-44ac-a1dd-486381d3cd31.jpg?v=1797114724",
+    "design_id": "16a811ef11da3b57723ebba695afc5be",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 10
+   }
+  ],
+  "wine": [
+   {
+    "slot": 1,
+    "alt": "Wine Boat Neck Culotte Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/1_ce29ea20-7c97-4fe2-8381-6f3f3f3854bc.jpg?v=1797114724",
+    "design_id": "90f296888337a9f47adb5af83cc3bf49",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 1
+   },
+   {
+    "slot": 2,
+    "alt": "Wine Boat Neck Culotte Set, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/2_6540dc99-138a-4c1d-84af-d56600488e97.jpg?v=1797114724",
+    "design_id": "c78129f849d134343734e86362135c1a",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 2
+   },
+   {
+    "slot": 3,
+    "alt": "Wine Boat Neck Culotte Set, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/3_f2d27f3f-77fa-49b4-87f1-edd637b7bee9.jpg?v=1797114724",
+    "design_id": "655adc47c08f2f7173ae4284e62fd166",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 3
+   },
+   {
+    "slot": 4,
+    "alt": "Wine Boat Neck Culotte Set, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/4_bf0959b6-bc02-475d-911c-ba7ab97ff57c.jpg?v=1797114724",
+    "design_id": "673809e241a7c93bcab59ef60025fc24",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 4
+   }
+  ],
+  "espresso": [
+   {
+    "slot": 1,
+    "alt": "Espresso Boat Neck Culotte Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/18_179c8908-f94a-4971-9f0e-049021b230e4.jpg?v=1797114724",
+    "design_id": "88294dcdea83f36f4715caac937cd4aa",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 18
+   },
+   {
+    "slot": 2,
+    "alt": "Espresso Boat Neck Culotte Set, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/23_18a7ac12-b22a-4add-8c12-b0d4c4fd099e.jpg?v=1797114724",
+    "design_id": "abc9747fa9f201f204502c23004f5b1c",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 19
+   },
+   {
+    "slot": 3,
+    "alt": "Espresso Boat Neck Culotte Set, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/24_b86422cc-8f5f-41b5-9b6c-036e94b5357a.jpg?v=1797114724",
+    "design_id": "67758f1b8baff57c43608af876d4fcbd",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 20
+   },
+   {
+    "slot": 4,
+    "alt": "Espresso Boat Neck Culotte Set, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/25_a8ad2dc2-d94a-4cf6-baa4-8d78aec6b35b.jpg?v=1797114724",
+    "design_id": "38f93c2eb7dfc59c9e9253850327cd03",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 21
+   }
+  ],
+  "pink": [
+   {
+    "slot": 1,
+    "alt": "Pink Boat Neck Culotte Set, front view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/19_b967b461-5ca2-4795-8a6f-3f91fcd3ac05.jpg?v=1797114724",
+    "design_id": "74e14cbf5da2163bab7a757b851bd806",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 23
+   },
+   {
+    "slot": 2,
+    "alt": "Pink Boat Neck Culotte Set, front view, alternate",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/20_3311ef3e-d3ba-416a-b037-19e5da1ed818.jpg?v=1797114724",
+    "design_id": "54ff7b33601083bb8de034d9a9d2766b",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 24
+   },
+   {
+    "slot": 3,
+    "alt": "Pink Boat Neck Culotte Set, side view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/21_6b1c1d0b-f373-4264-b9b4-f80223d64fd8.jpg?v=1797114724",
+    "design_id": "0b725241ffbcfebdc6de80d249776669",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 25
+   },
+   {
+    "slot": 4,
+    "alt": "Pink Boat Neck Culotte Set, back view",
+    "file": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/22_cf53ea5d-65ac-4b86-89f3-a15c4e618fa0.jpg?v=1797114724",
+    "design_id": "d04aaf7a46eb33d217d1f97c259ca8c3",
+    "shopify_product": "alexandra-3-4-sleeve-wide-leg-capri-workout-set",
+    "shopify_media_position": 26
+   }
+  ]
+ },
+ "Legging": {
+  "black": [
+   {
+    "slot": 1,
+    "alt": "Black Seamless High-Rise Legging, front view",
+    "file": "assets/f42b4f8a6ae28a01b2ac72b8c2efdf62.jpg",
+    "design_id": "f42b4f8a6ae28a01b2ac72b8c2efdf62",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Black Seamless High-Rise Legging, side view",
+    "file": "assets/049eec45283e35c68a31e04cf06d1977.jpg",
+    "design_id": "049eec45283e35c68a31e04cf06d1977",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Black Seamless High-Rise Legging, back view",
+    "file": "assets/8bef555f37d95fba42bfe7ffedf3ad60.jpg",
+    "design_id": "8bef555f37d95fba42bfe7ffedf3ad60",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Black Seamless High-Rise Legging, close-up of the leg",
+    "file": "assets/092090e3faa865c10bb21a4ffe3b15b6.jpg",
+    "design_id": "092090e3faa865c10bb21a4ffe3b15b6",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ]
+ },
+ "Jug": {
+  "olive": [
+   {
+    "slot": 1,
+    "alt": "Olive Matte Water Jug, front view",
+    "file": "assets/4cd46db604263055d237e6c98341124b.jpg",
+    "design_id": "4cd46db604263055d237e6c98341124b",
+    "shopify_product": "kovah-water-jug",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Olive Matte Water Jug with the carry strap",
+    "file": "assets/63bfdca034aa096948a2cfbe853a955a.jpg",
+    "design_id": "63bfdca034aa096948a2cfbe853a955a",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Olive Matte Water Jug on a studio background",
+    "file": "assets/3bdeb14c1deff359415648c0c2eb141a.jpg",
+    "design_id": "3bdeb14c1deff359415648c0c2eb141a",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Olive Matte Water Jug, side view",
+    "file": "assets/abe7658bfb70eaec78378ec9fdc69ccf.jpg",
+    "design_id": "abe7658bfb70eaec78378ec9fdc69ccf",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Olive Matte Water Jug, close-up of the handle",
+    "file": "assets/f0b628a1ca90f70c8c80913958b5b770.jpg",
+    "design_id": "f0b628a1ca90f70c8c80913958b5b770",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 6,
+    "alt": "Olive Matte Water Jug, close-up of the cap",
+    "file": "assets/0d28d2801c6e7f0b99e79c09806f857e.jpg",
+    "design_id": "0d28d2801c6e7f0b99e79c09806f857e",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 7,
+    "alt": "Olive Matte Water Jug with the cap and strap",
+    "file": "assets/1d11ad1950a7a68db5129f13b212a2d3.jpg",
+    "design_id": "1d11ad1950a7a68db5129f13b212a2d3",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "black": [
+   {
+    "slot": 1,
+    "alt": "Black Matte Water Jug, front view",
+    "file": "assets/a648c5f166e7dc1f1e45ca30f99bb766.jpg",
+    "design_id": "a648c5f166e7dc1f1e45ca30f99bb766",
+    "shopify_product": "kovah-water-jug",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Black Matte Water Jug, side view",
+    "file": "assets/a0341ef2f3cb212b14af1396ba5ae114.jpg",
+    "design_id": "a0341ef2f3cb212b14af1396ba5ae114",
+    "shopify_product": "kovah-water-jug",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Black Matte Water Jug on a white background",
+    "file": "assets/8bd3e3d1ac8b7252ada72e6953a1131e.jpg",
+    "design_id": "8bd3e3d1ac8b7252ada72e6953a1131e",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Black Matte Water Jug, studio view",
+    "file": "assets/8a1f150594355a691d562f55a9bccea5.jpg",
+    "design_id": "8a1f150594355a691d562f55a9bccea5",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Black Matte Water Jug showing the handle cut-out",
+    "file": "assets/c02fc3a7b8365dc61fff4bf435027dcf.jpg",
+    "design_id": "c02fc3a7b8365dc61fff4bf435027dcf",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 6,
+    "alt": "Black and olive Matte Water Jugs side by side",
+    "file": "assets/337030ec7dc05850e4b61c8ae979abca.jpg",
+    "design_id": "337030ec7dc05850e4b61c8ae979abca",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 7,
+    "alt": "Black and pink Matte Water Jugs",
+    "file": "assets/88c03abe67d5641be7bcdd815569d3eb.jpg",
+    "design_id": "88c03abe67d5641be7bcdd815569d3eb",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "pink": [
+   {
+    "slot": 1,
+    "alt": "Pink Matte Water Jug, front view",
+    "file": "assets/f2687836eba46d4dce33c5e29645aeb4.jpg",
+    "design_id": "f2687836eba46d4dce33c5e29645aeb4",
+    "shopify_product": "kovah-water-jug",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Pink Matte Water Jug with the carry strap",
+    "file": "assets/b5423c04432016c4314ca0df72ae7624.jpg",
+    "design_id": "b5423c04432016c4314ca0df72ae7624",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Pink Matte Water Jug on a studio background",
+    "file": "assets/17452b2557f1b46d125f276dece69703.jpg",
+    "design_id": "17452b2557f1b46d125f276dece69703",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Pink Matte Water Jug, side view",
+    "file": "assets/7bb38aadad288a871bac44a7dc558ffa.jpg",
+    "design_id": "7bb38aadad288a871bac44a7dc558ffa",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Pink Matte Water Jug showing the handle cut-out",
+    "file": "assets/8a58977fdde5f3d2cc67a2aea39b843c.jpg",
+    "design_id": "8a58977fdde5f3d2cc67a2aea39b843c",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 6,
+    "alt": "Pink Matte Water Jug, studio view",
+    "file": "assets/816015c081f93bfdbdd7d18c09436558.jpg",
+    "design_id": "816015c081f93bfdbdd7d18c09436558",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 7,
+    "alt": "Pink and black Matte Water Jugs side by side",
+    "file": "assets/06259791700884649db1fed5779acac3.jpg",
+    "design_id": "06259791700884649db1fed5779acac3",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "blue": [
+   {
+    "slot": 1,
+    "alt": "Blue Matte Water Jug, front view",
+    "file": "assets/cbc5871a1be7429dcff13f4497656828.jpg",
+    "design_id": "cbc5871a1be7429dcff13f4497656828",
+    "shopify_product": "kovah-water-jug",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Blue Matte Water Jug on a studio background",
+    "file": "assets/9ba3de082764c9c315dd94539dca9355.jpg",
+    "design_id": "9ba3de082764c9c315dd94539dca9355",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Blue and olive Matte Water Jugs side by side",
+    "file": "assets/72bc7ca2c7b57cd2bf21e0b4eeab2eea.jpg",
+    "design_id": "72bc7ca2c7b57cd2bf21e0b4eeab2eea",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Blue, olive and black Matte Water Jugs",
+    "file": "assets/5c3c73683e66399257e9ecb960b4201c.jpg",
+    "design_id": "5c3c73683e66399257e9ecb960b4201c",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Matte Water Jug in pink, black, olive and blue",
+    "file": "assets/5d2959d58cfca833515bf470c3126197.jpg",
+    "design_id": "5d2959d58cfca833515bf470c3126197",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ]
+ },
+ "Socks": {
+  "lilac": [
+   {
+    "slot": 1,
+    "alt": "Lilac Kovah Grip Sock, model mid-step",
+    "file": "assets/11bc97314be87e2e4b8227089ac101a4.jpg",
+    "design_id": "11bc97314be87e2e4b8227089ac101a4",
+    "shopify_product": "kovah-grip-socks",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Lilac Pilates Grip Socks, model with a pilates ball",
+    "file": "assets/8510b2ae3c38c41dff90c423cfa3f187.jpg",
+    "design_id": "8510b2ae3c38c41dff90c423cfa3f187",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Lilac Kovah Grip Sock, non-slip sole on a pilates ball",
+    "file": "assets/cdaa214fc7e702c3f113ef2394fec80e.jpg",
+    "design_id": "cdaa214fc7e702c3f113ef2394fec80e",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Lilac Pilates Grip Socks, seated pose",
+    "file": "assets/891fa1a256cd4c3e7a7882ce8d0cccd2.jpg",
+    "design_id": "891fa1a256cd4c3e7a7882ce8d0cccd2",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Lilac Pilates Grip Socks, standing on the ball",
+    "file": "assets/945163107f146e676f048285cd542ca5.jpg",
+    "design_id": "945163107f146e676f048285cd542ca5",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 6,
+    "alt": "Lilac Pilates Grip Socks, soles to camera",
+    "file": "assets/0b40f412c4a4430dc8fcbfe2a547b815.jpg",
+    "design_id": "0b40f412c4a4430dc8fcbfe2a547b815",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 7,
+    "alt": "Lilac Pilates Grip Socks laid flat, top and non-slip sole",
+    "file": "assets/6be448b27d93b8ca248eb5f8f44efbbf.jpg",
+    "design_id": "6be448b27d93b8ca248eb5f8f44efbbf",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "white": [
+   {
+    "slot": 1,
+    "alt": "White Pilates Grip Socks, seated pose",
+    "file": "assets/ec9acba39d713459292d1030a7095891.jpg",
+    "design_id": "ec9acba39d713459292d1030a7095891",
+    "shopify_product": "kovah-grip-socks",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "White Pilates Grip Socks on a pilates ball, soles to camera",
+    "file": "assets/93e229835880e2d3f89c519d52f7ce47.jpg",
+    "design_id": "93e229835880e2d3f89c519d52f7ce47",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "White Pilates Grip Socks, crossed legs",
+    "file": "assets/51691a574c78b298e8fb67ab7ad6e6d8.jpg",
+    "design_id": "51691a574c78b298e8fb67ab7ad6e6d8",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "White Pilates Grip Socks, leg raised",
+    "file": "assets/2a880d588755c1e3c2246afd0d0be4b3.jpg",
+    "design_id": "2a880d588755c1e3c2246afd0d0be4b3",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "White Kovah Grip Sock, standing on one leg",
+    "file": "assets/7bbef4a978a5f4f4603f05c5463e2021.jpg",
+    "design_id": "7bbef4a978a5f4f4603f05c5463e2021",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 6,
+    "alt": "White Pilates Grip Socks on a pilates ball",
+    "file": "assets/410e00e7f17176b1c2a4365d5681b89d.jpg",
+    "design_id": "410e00e7f17176b1c2a4365d5681b89d",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 7,
+    "alt": "White Pilates Grip Socks laid flat, top and non-slip sole",
+    "file": "assets/e55a9987192899f03443a174d22c6c8c.jpg",
+    "design_id": "e55a9987192899f03443a174d22c6c8c",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "green": [
+   {
+    "slot": 1,
+    "alt": "Green Pilates Grip Socks, jumping pose",
+    "file": "assets/4fd1ff4b83136cca251b428f520c37f9.jpg",
+    "design_id": "4fd1ff4b83136cca251b428f520c37f9",
+    "shopify_product": "kovah-grip-socks",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Green Pilates Grip Socks, soles to camera",
+    "file": "assets/db4e3ee42e1a4971021141a654ee1a04.jpg",
+    "design_id": "db4e3ee42e1a4971021141a654ee1a04",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Green Pilates Grip Socks, close-up of the grip sole",
+    "file": "assets/ddaebf49af7d101a1e7d72005cc51069.jpg",
+    "design_id": "ddaebf49af7d101a1e7d72005cc51069",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Green Pilates Grip Socks, back view",
+    "file": "assets/05faa2dba622cfe798f5b17e8ec22ab8.jpg",
+    "design_id": "05faa2dba622cfe798f5b17e8ec22ab8",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Green Pilates Grip Socks, seated pose",
+    "file": "assets/4855dad773a6cbba2105b8c39b3339e4.jpg",
+    "design_id": "4855dad773a6cbba2105b8c39b3339e4",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 6,
+    "alt": "Green Pilates Grip Socks laid flat, top and non-slip sole",
+    "file": "assets/63019bb75a7f4a1aab61515f55d0d46c.jpg",
+    "design_id": "63019bb75a7f4a1aab61515f55d0d46c",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "black": [
+   {
+    "slot": 1,
+    "alt": "Black Pilates Grip Socks laid flat, top and non-slip sole",
+    "file": "assets/02b7ab9584c06a099be820cffa8b9c91.jpg",
+    "design_id": "02b7ab9584c06a099be820cffa8b9c91",
+    "shopify_product": "kovah-grip-socks",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Eight pairs of Pilates Grip Socks in a fan, top view",
+    "file": "assets/6d13e904a08ea70d5747c6a79d1f919e.jpg",
+    "design_id": "6d13e904a08ea70d5747c6a79d1f919e",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Stack of folded Pilates Grip Socks in eight colours",
+    "file": "assets/6d370d0492f0e346bec48e31df5122bc.jpg",
+    "design_id": "6d370d0492f0e346bec48e31df5122bc",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Row of Pilates Grip Socks standing side by side",
+    "file": "assets/c841cafbc8b151a2317235b16e6d80df.jpg",
+    "design_id": "c841cafbc8b151a2317235b16e6d80df",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Pilates Grip Socks laid flat, top view",
+    "file": "assets/7a8e6b72c23e3b548f2f72293bce882b.jpg",
+    "design_id": "7a8e6b72c23e3b548f2f72293bce882b",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "grey": [
+   {
+    "slot": 1,
+    "alt": "Grey Pilates Grip Socks laid flat, top and non-slip sole",
+    "file": "assets/643b2221a4637b8c550ffa9715ba844e.jpg",
+    "design_id": "643b2221a4637b8c550ffa9715ba844e",
+    "shopify_product": "kovah-grip-socks",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Eight pairs of Pilates Grip Socks in a fan, top view",
+    "file": "assets/6d13e904a08ea70d5747c6a79d1f919e.jpg",
+    "design_id": "6d13e904a08ea70d5747c6a79d1f919e",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Stack of folded Pilates Grip Socks in eight colours",
+    "file": "assets/6d370d0492f0e346bec48e31df5122bc.jpg",
+    "design_id": "6d370d0492f0e346bec48e31df5122bc",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Row of Pilates Grip Socks standing side by side",
+    "file": "assets/c841cafbc8b151a2317235b16e6d80df.jpg",
+    "design_id": "c841cafbc8b151a2317235b16e6d80df",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Pilates Grip Socks laid flat, top view",
+    "file": "assets/7a8e6b72c23e3b548f2f72293bce882b.jpg",
+    "design_id": "7a8e6b72c23e3b548f2f72293bce882b",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "brown": [
+   {
+    "slot": 1,
+    "alt": "Brown Pilates Grip Socks laid flat, top and non-slip sole",
+    "file": "assets/b84434330defb92d49fbaea091bdf3e8.jpg",
+    "design_id": "b84434330defb92d49fbaea091bdf3e8",
+    "shopify_product": "kovah-grip-socks",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Eight pairs of Pilates Grip Socks in a fan, top view",
+    "file": "assets/6d13e904a08ea70d5747c6a79d1f919e.jpg",
+    "design_id": "6d13e904a08ea70d5747c6a79d1f919e",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Stack of folded Pilates Grip Socks in eight colours",
+    "file": "assets/6d370d0492f0e346bec48e31df5122bc.jpg",
+    "design_id": "6d370d0492f0e346bec48e31df5122bc",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Row of Pilates Grip Socks standing side by side",
+    "file": "assets/c841cafbc8b151a2317235b16e6d80df.jpg",
+    "design_id": "c841cafbc8b151a2317235b16e6d80df",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Pilates Grip Socks laid flat, top view",
+    "file": "assets/7a8e6b72c23e3b548f2f72293bce882b.jpg",
+    "design_id": "7a8e6b72c23e3b548f2f72293bce882b",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "pink": [
+   {
+    "slot": 1,
+    "alt": "Pink Pilates Grip Socks laid flat, top and non-slip sole",
+    "file": "assets/6c5f6a6320901360e00247de1ecd2707.jpg",
+    "design_id": "6c5f6a6320901360e00247de1ecd2707",
+    "shopify_product": "kovah-grip-socks",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Eight pairs of Pilates Grip Socks in a fan, top view",
+    "file": "assets/6d13e904a08ea70d5747c6a79d1f919e.jpg",
+    "design_id": "6d13e904a08ea70d5747c6a79d1f919e",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Stack of folded Pilates Grip Socks in eight colours",
+    "file": "assets/6d370d0492f0e346bec48e31df5122bc.jpg",
+    "design_id": "6d370d0492f0e346bec48e31df5122bc",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Row of Pilates Grip Socks standing side by side",
+    "file": "assets/c841cafbc8b151a2317235b16e6d80df.jpg",
+    "design_id": "c841cafbc8b151a2317235b16e6d80df",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Pilates Grip Socks laid flat, top view",
+    "file": "assets/7a8e6b72c23e3b548f2f72293bce882b.jpg",
+    "design_id": "7a8e6b72c23e3b548f2f72293bce882b",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ],
+  "cream": [
+   {
+    "slot": 1,
+    "alt": "Cream Pilates Grip Socks laid flat, top and non-slip sole",
+    "file": "assets/7049fb810a564232be7b25a8e8fe0c2b.jpg",
+    "design_id": "7049fb810a564232be7b25a8e8fe0c2b",
+    "shopify_product": "kovah-grip-socks",
+    "shopify_media_position": null
+   },
+   {
+    "slot": 2,
+    "alt": "Eight pairs of Pilates Grip Socks in a fan, top view",
+    "file": "assets/6d13e904a08ea70d5747c6a79d1f919e.jpg",
+    "design_id": "6d13e904a08ea70d5747c6a79d1f919e",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 3,
+    "alt": "Stack of folded Pilates Grip Socks in eight colours",
+    "file": "assets/6d370d0492f0e346bec48e31df5122bc.jpg",
+    "design_id": "6d370d0492f0e346bec48e31df5122bc",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 4,
+    "alt": "Row of Pilates Grip Socks standing side by side",
+    "file": "assets/c841cafbc8b151a2317235b16e6d80df.jpg",
+    "design_id": "c841cafbc8b151a2317235b16e6d80df",
+    "shopify_product": null,
+    "shopify_media_position": null
+   },
+   {
+    "slot": 5,
+    "alt": "Pilates Grip Socks laid flat, top view",
+    "file": "assets/7a8e6b72c23e3b548f2f72293bce882b.jpg",
+    "design_id": "7a8e6b72c23e3b548f2f72293bce882b",
+    "shopify_product": null,
+    "shopify_media_position": null
+   }
+  ]
+ }
+}

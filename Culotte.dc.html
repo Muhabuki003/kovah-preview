@@ -160,7 +160,7 @@ button{font-family:inherit;cursor:pointer}
 <div style="font-size: 12px; letter-spacing: 0.12em; color: #4A4A4A">COMPLETE THE LOOK</div>
 <label style="border: 1px solid #E6E6E6; border-radius: 6px; padding: 10px 12px; display: flex; align-items: center; gap: 12px; cursor: pointer">
 <input type="checkbox" checked="{{ socksOn }}" onChange="{{ toggleSocks }}" style="width: 16px; height: 16px; accent-color: #141414; margin: 0">
-<img src="{{ addonImg }}" alt="Eight pairs of grip socks in black, grey, brown, lilac, pink, green, cream and white" style="width: 48px; height: 48px; flex: none; border-radius: 4px; object-fit: cover">
+<img src="assets/e0b7638a605c28811f56592239dcd065.jpg" alt="Eight pairs of grip socks in black, grey, brown, lilac, pink, green, cream and white" style="width: 48px; height: 48px; flex: none; border-radius: 4px; object-fit: cover">
 <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 500">{{ addonName }}</span><span style="font-size: 12px; color: #5C5C5C">{{ addonDesc }}</span></span>
 <span style="font-size: 14px; font-weight: 500">{{ addonPrice }}</span>
 </label>
@@ -276,7 +276,7 @@ button{font-family:inherit;cursor:pointer}
 <div style="background: #141414; color: #ffffff; text-align: center; font-size: 12px; padding: 9px 12px">{{ timerLead }} <strong style="font-variant-numeric: tabular-nums">{{ timer }}</strong> {{ timerTail }}</div>
 </sc-if>
 <div style="flex: 1; overflow-y: auto; padding: 14px 16px; display: flex; flex-direction: column; gap: 16px">
-<img src="{{ heroImg }}" alt="Model lying on a green sofa in the olive plaid set" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; object-fit: cover; display: block; height: 143px; object-position: 50% 0.0984%">
+<img src="assets/634b4d9d05a972f4348dd3193e0d3904.webp" alt="Model lying on a green sofa in the olive plaid set" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; object-fit: cover; display: block; height: 143px; object-position: 50% 0.0984%">
 <sc-if value="{{ hasItem }}" hint-placeholder-val="{{ true }}">
 <div style="display: flex; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid #EBEBEB">
 <img src="{{ cartThumb }}" alt="" data-shopify-image="1" style="width: 56px; height: 74px; border-radius: 4px; object-fit: cover; flex: none">
@@ -297,7 +297,7 @@ button{font-family:inherit;cursor:pointer}
 </sc-if>
 <sc-if value="{{ socksOn }}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid #EBEBEB">
-<img src="{{ addonImg }}" alt="" style="width: 56px; height: 56px; border-radius: 4px; object-fit: cover; flex: none">
+<img src="assets/e0b7638a605c28811f56592239dcd065.jpg" alt="" style="width: 56px; height: 56px; border-radius: 4px; object-fit: cover; flex: none">
 <div style="flex: 1; display: flex; flex-direction: column; gap: 4px">
 <div style="font-size: 14px; font-weight: 500">{{ addonName }}</div>
 <div style="font-size: 13px; font-weight: 600">{{ addonPrice }}</div>
@@ -398,76 +398,44 @@ class Component extends DCLogic {
        ===== END HAND-OFF NOTE ===== */
     const photos = {
       black: [
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/15_3ce96f59-0c3b-4cba-8e4c-6b4b7a8793c5.jpg?v=1797114724', alt: 'Black Boat Neck Culotte Set, front view', shopify: 1 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/16_002f5d75-34b5-41df-aab7-d37e4a9b1f7c.jpg?v=1797114724', alt: 'Black Boat Neck Culotte Set, front view, alternate', shopify: 2 },
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/17_0c3588ea-4ee3-4511-b85b-d4542e38a685.jpg?v=1797114724', alt: 'Black Boat Neck Culotte Set, side view', shopify: 3 }
-
+        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/17_0c3588ea-4ee3-4511-b85b-d4542e38a685.jpg?v=1797114724', alt: 'Black Boat Neck Culotte Set, side view', shopify: 3 },
+        { src: 'assets/7d4ad18d3d302908cb00257ca1e5219e.jpg', alt: 'Black Boat Neck Culotte Set, back view', shopify: 4 }
       ],
       navy: [
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/11_652c5b03-2c75-41bd-9b23-71b6a8d26ac5.jpg?v=1797114724', alt: 'Navy Boat Neck Culotte Set, front view', shopify: 1 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/12_93a8e7ed-998a-4c35-98b7-2701501a34b4.jpg?v=1797114724', alt: 'Navy Boat Neck Culotte Set, front view, alternate', shopify: 2 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/13_d0490403-77bf-4206-8ebc-490a9e69e17a.jpg?v=1797114724', alt: 'Navy Boat Neck Culotte Set, side view', shopify: 3 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/14_56dafc34-e632-4ffa-99d9-dda9abb8893d.jpg?v=1797114724', alt: 'Navy Boat Neck Culotte Set, back view', shopify: 4 }
-
       ],
       plum: [
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/5_55109f9c-b04a-4c93-9731-1af8cc0bea84.jpg?v=1797114724', alt: 'Plum Boat Neck Culotte Set, front view', shopify: 1 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/6_37beaa0e-284a-46f0-9755-270704eee4f5.jpg?v=1797114724', alt: 'Plum Boat Neck Culotte Set, front view, alternate', shopify: 2 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/7_78cd632e-b235-41aa-bc35-eaf23438f129.jpg?v=1797114724', alt: 'Plum Boat Neck Culotte Set, side view', shopify: 3 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/8_9ff53ba0-1a10-44d4-b656-bbc12dc7780a.jpg?v=1797114724', alt: 'Plum Boat Neck Culotte Set, back view', shopify: 4 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/10_b72a04bf-c63d-4239-b8cc-74e31fd3688d.jpg?v=1797114724', alt: 'Plum Boat Neck Culotte Set, top detail', shopify: 5 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/9_4639c7d9-ddd6-44ac-a1dd-486381d3cd31.jpg?v=1797114724', alt: 'Plum Boat Neck Culotte Set, waistband detail', shopify: 6 }
-
       ],
       wine: [
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/1_ce29ea20-7c97-4fe2-8381-6f3f3f3854bc.jpg?v=1797114724', alt: 'Wine Boat Neck Culotte Set, front view', shopify: 1 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/2_6540dc99-138a-4c1d-84af-d56600488e97.jpg?v=1797114724', alt: 'Wine Boat Neck Culotte Set, front view, alternate', shopify: 2 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/3_f2d27f3f-77fa-49b4-87f1-edd637b7bee9.jpg?v=1797114724', alt: 'Wine Boat Neck Culotte Set, side view', shopify: 3 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/4_bf0959b6-bc02-475d-911c-ba7ab97ff57c.jpg?v=1797114724', alt: 'Wine Boat Neck Culotte Set, back view', shopify: 4 }
-
       ],
       espresso: [
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/18_179c8908-f94a-4971-9f0e-049021b230e4.jpg?v=1797114724', alt: 'Espresso Boat Neck Culotte Set, front view', shopify: 1 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/23_18a7ac12-b22a-4add-8c12-b0d4c4fd099e.jpg?v=1797114724', alt: 'Espresso Boat Neck Culotte Set, front view, alternate', shopify: 2 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/24_b86422cc-8f5f-41b5-9b6c-036e94b5357a.jpg?v=1797114724', alt: 'Espresso Boat Neck Culotte Set, side view', shopify: 3 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/25_a8ad2dc2-d94a-4cf6-baa4-8d78aec6b35b.jpg?v=1797114724', alt: 'Espresso Boat Neck Culotte Set, back view', shopify: 4 }
-
       ],
       pink: [
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/19_b967b461-5ca2-4795-8a6f-3f91fcd3ac05.jpg?v=1797114724', alt: 'Pink Boat Neck Culotte Set, front view', shopify: 1 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/20_3311ef3e-d3ba-416a-b037-19e5da1ed818.jpg?v=1797114724', alt: 'Pink Boat Neck Culotte Set, front view, alternate', shopify: 2 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/21_6b1c1d0b-f373-4264-b9b4-f80223d64fd8.jpg?v=1797114724', alt: 'Pink Boat Neck Culotte Set, side view', shopify: 3 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/22_cf53ea5d-65ac-4b86-89f3-a15c4e618fa0.jpg?v=1797114724', alt: 'Pink Boat Neck Culotte Set, back view', shopify: 4 }
-
       ]
     };
-    const addonImgs = {"_default": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f0fcfc64-ccc8-4f14-a642-0a3608109eb3.jpg?v=1797151587", "black": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/34ca6ba0-4109-4c60-8434-14e347b5d0db.jpg?v=1797151587", "navy": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f0fcfc64-ccc8-4f14-a642-0a3608109eb3.jpg?v=1797151587", "plum": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/e0535f1b-7e6f-4a26-adf5-3e33bf006769.jpg?v=1797151587", "wine": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f0fcfc64-ccc8-4f14-a642-0a3608109eb3.jpg?v=1797151587", "espresso": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/63246bc7-a5ca-487c-a961-b414e4878bc2.jpg?v=1797151588", "pink": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/925d0d82-aeec-4037-8b72-ba4653042b0b.jpg?v=1797151587"};
-
     /* Customer clips, swapped with the selected colour (same keys as `photos`).
        Colours with no clips yet show the three empty video slots instead.
        Hermes: UGC videos, not Shopify product media. If they move to Shopify,
@@ -479,7 +447,7 @@ class Component extends DCLogic {
         { v: 'V46baebf02ed9c84132f3af9137c9dda9', p: 'P4f4dc5b43f3c0c41057f8d77e238541e', label: 'Fold-over baggy black culottes' }
       ]
     };
-    const clipList = []; /* UGC clips: canvas videos not available from Shopify */
+    const clipList = clipsByColour[st.colour] || [];
     const list = photos[st.colour] || photos.black;
     const gallery = list.map((p, i) => ({ src: p.src, alt: p.alt, pos: String(p.shopify), label: 'Enlarge photo ' + (i + 1), open: () => this.setState({ zoom: i }), box: 'display: block; width: 100%; padding: 0; border: 0; cursor: zoom-in; background: #F4F4F4; overflow: hidden; aspect-ratio: 76 / 125; ' + (i === 0 || (i === list.length - 1 && (list.length - 1) % 2 === 1) ? 'grid-column: 1 / -1' : '') }));
     const pi = Math.min(st.photo || 0, list.length - 1);
@@ -509,7 +477,7 @@ class Component extends DCLogic {
     const shopify = {
       title: "Boat Neck Culotte Set",
       description: "Boat-neck half-sleeve crop with a matching high-waist wide-leg culotte that falls below the knee.",
-      price: 85.0,
+      price: 85,
       compare: null,
       currency: 'USD',
       locale: 'en-US',
@@ -522,7 +490,7 @@ class Component extends DCLogic {
     ];
     const fmt = (v) => new Intl.NumberFormat(shopify.locale, { style: 'currency', currency: shopify.currency }).format(v);
     const money = (v) => (v === null || v === undefined ? '[PRICE]' : fmt(v));
-    const moneyWas = (v) => (v === null || v === undefined ? '[WAS]' : fmt(v));
+    const moneyWas = (v) => (v === null || v === undefined ? '' : fmt(v));
     const hasCompare = shopify.compare !== null && shopify.compare !== undefined;
     const bundleList = bundleRules.map((r) => {
       const n = shopify.price === null ? null : Math.round(shopify.price * r.qty * (1 - r.off) * 100) / 100;
@@ -573,7 +541,7 @@ class Component extends DCLogic {
       buyRef: this.buyRef,
       hasClips: clipList.length > 0,
       noClips: clipList.length === 0,
-      clips: clipList.map((c) => ({ src: B(c.v.slice(1)), poster: B(c.p.slice(1)), label: c.label })),
+      clips: clipList.map((c) => ({ src: 'assets/' + c.v.slice(1) + '.mp4', poster: 'assets/' + c.p.slice(1) + '.jpg', label: c.label })),
       clipGrid: 'display: grid; grid-template-columns: repeat(' + Math.min(3, Math.max(1, clipList.length)) + ', minmax(0, 1fr)); gap: 8px; padding: 0 30px',
       related,
       productTitle: shopify.title,
@@ -616,8 +584,6 @@ class Component extends DCLogic {
       shipPct: Math.min(100, shipAt > 0 ? (sub / shipAt) * 100 : 100) + '%',
       shipNote: left > 0 ? 'Add ' + money(left) + ' to unlock free shipping' : 'You unlocked free shipping',
       gallery,
-      addonImg: addonImgs[st.colour] || addonImgs._default,
-      heroImg: (list[0] || {}).src || '',
       mainSrc: list[pi].src,
       mainPos: String(list[pi].shopify),
       mainAlt: list[pi].alt,

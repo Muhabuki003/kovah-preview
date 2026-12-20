@@ -160,7 +160,7 @@ button{font-family:inherit;cursor:pointer}
 <div style="font-size: 12px; letter-spacing: 0.12em; color: #4A4A4A">COMPLETE THE LOOK</div>
 <label style="border: 1px solid #E6E6E6; border-radius: 6px; padding: 10px 12px; display: flex; align-items: center; gap: 12px; cursor: pointer">
 <input type="checkbox" checked="{{ socksOn }}" onChange="{{ toggleSocks }}" style="width: 16px; height: 16px; accent-color: #141414; margin: 0">
-<img src="{{ addonImg }}" alt="Eight pairs of grip socks in black, grey, brown, lilac, pink, green, cream and white" style="width: 48px; height: 48px; flex: none; border-radius: 4px; object-fit: cover">
+<img src="assets/e0b7638a605c28811f56592239dcd065.jpg" alt="Eight pairs of grip socks in black, grey, brown, lilac, pink, green, cream and white" style="width: 48px; height: 48px; flex: none; border-radius: 4px; object-fit: cover">
 <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 500">{{ addonName }}</span><span style="font-size: 12px; color: #5C5C5C">{{ addonDesc }}</span></span>
 <span style="font-size: 14px; font-weight: 500">{{ addonPrice }}</span>
 </label>
@@ -274,7 +274,7 @@ button{font-family:inherit;cursor:pointer}
 <div style="background: #141414; color: #ffffff; text-align: center; font-size: 12px; padding: 9px 12px">{{ timerLead }} <strong style="font-variant-numeric: tabular-nums">{{ timer }}</strong> {{ timerTail }}</div>
 </sc-if>
 <div style="flex: 1; overflow-y: auto; padding: 14px 16px; display: flex; flex-direction: column; gap: 16px">
-<img src="{{ heroImg }}" alt="Model lying on a green sofa in the olive plaid set" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; object-fit: cover; display: block; height: 143px; object-position: 50% 0.0984%">
+<img src="assets/634b4d9d05a972f4348dd3193e0d3904.webp" alt="Model lying on a green sofa in the olive plaid set" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; object-fit: cover; display: block; height: 143px; object-position: 50% 0.0984%">
 <sc-if value="{{ hasItem }}" hint-placeholder-val="{{ true }}">
 <div style="display: flex; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid #EBEBEB">
 <img src="{{ cartThumb }}" alt="" data-shopify-image="1" style="width: 56px; height: 74px; border-radius: 4px; object-fit: cover; flex: none">
@@ -295,7 +295,7 @@ button{font-family:inherit;cursor:pointer}
 </sc-if>
 <sc-if value="{{ socksOn }}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid #EBEBEB">
-<img src="{{ addonImg }}" alt="" style="width: 56px; height: 56px; border-radius: 4px; object-fit: cover; flex: none">
+<img src="assets/e0b7638a605c28811f56592239dcd065.jpg" alt="" style="width: 56px; height: 56px; border-radius: 4px; object-fit: cover; flex: none">
 <div style="flex: 1; display: flex; flex-direction: column; gap: 4px">
 <div style="font-size: 14px; font-weight: 500">{{ addonName }}</div>
 <div style="font-size: 13px; font-weight: 600">{{ addonPrice }}</div>
@@ -394,52 +394,30 @@ class Component extends DCLogic {
        ===== END HAND-OFF NOTE ===== */
     const photos = {
       cherryice: [
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/261_f4650012-b5a0-4528-92ef-f31501a60028.jpg?v=1797114698', alt: 'Model wearing the Cherry Ice halter set, front view', shopify: 1 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/262_7a5437ed-2035-465f-98b1-5ec684d99939.jpg?v=1797114698', alt: 'Front view of the Cherry Ice halter set', shopify: 2 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/263_b86b77c2-7b29-4bd1-9a6b-5349ed3481d6.jpg?v=1797114698', alt: 'Side view of the Cherry Ice halter set', shopify: 3 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/264_414c8364-496d-4291-b96f-0a48b191c9c5.jpg?v=1797114698', alt: 'Back view of the Cherry Ice halter set', shopify: 4 }
-
       ],
       blackbutter: [
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/273_08e11e64-768b-4061-bcfc-cd6ddf0ec3b2.jpg?v=1797114698', alt: 'Model wearing the Black Butter halter set, front view', shopify: 1 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/274_fbb63379-2e02-4e71-bae8-6fcb265473c6.jpg?v=1797114698', alt: 'Front view of the Black Butter halter set', shopify: 2 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/275_bb65a229-b5cd-4e01-9901-a45d44d4841a.jpg?v=1797114698', alt: 'Side view of the Black Butter halter set', shopify: 3 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/276_15adb7ff-ccc8-4ece-886b-d857895a2a50.jpg?v=1797114699', alt: 'Back view of the Black Butter halter set', shopify: 4 }
-
       ],
       navycherry: [
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/269_587bddd5-9f83-4eec-8633-a106e36aee22.jpg?v=1797114698', alt: 'Model wearing the Navy Cherry halter set, front view', shopify: 1 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/270_76150a46-dd69-4ee3-a48c-36a13029e0e9.jpg?v=1797114698', alt: 'Front view of the Navy Cherry halter set', shopify: 2 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/271_f34f3077-9045-4d38-ab77-d2728a713d1f.jpg?v=1797114698', alt: 'Side view of the Navy Cherry halter set', shopify: 3 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/272_1bc24fae-742c-4f46-ae3f-675339d3a0b1.jpg?v=1797114698', alt: 'Back view of the Navy Cherry halter set', shopify: 4 }
-
       ],
       navybutter: [
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/265_f9b9ddab-4c8f-405a-8360-6cf6f2d96125.jpg?v=1797114698', alt: 'Model wearing the Navy Butter halter set, front view', shopify: 1 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/266_c7fa0b42-5ea6-42d4-9bfa-36415ded661e.jpg?v=1797114698', alt: 'Front view of the Navy Butter halter set', shopify: 2 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/267_9590cc1f-0984-4139-8b97-4c1086b1dec8.jpg?v=1797114698', alt: 'Side view of the Navy Butter halter set', shopify: 3 },
-
         { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/268_e4fe3768-bbfe-446c-a8b1-53da2c963625.jpg?v=1797114698', alt: 'Back view of the Navy Butter halter set', shopify: 4 }
-
       ]
     };
-    const addonImgs = {"_default": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f0fcfc64-ccc8-4f14-a642-0a3608109eb3.jpg?v=1797151587", "cherryice": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f0fcfc64-ccc8-4f14-a642-0a3608109eb3.jpg?v=1797151587", "blackbutter": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/34ca6ba0-4109-4c60-8434-14e347b5d0db.jpg?v=1797151587", "navycherry": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f0fcfc64-ccc8-4f14-a642-0a3608109eb3.jpg?v=1797151587", "navybutter": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f0fcfc64-ccc8-4f14-a642-0a3608109eb3.jpg?v=1797151587"};
-
     /* Customer clips, swapped with the selected colour (same keys as `photos`).
        Hermes: these are UGC videos, not Shopify product media. If they move to
        Shopify, map them per colour variant in this same order. */
@@ -495,7 +473,7 @@ class Component extends DCLogic {
     const shopify = {
       title: "Long Sleeve Halter Set",
       description: "Long-sleeve scoop crop with a built-in contrast halter, plus a wide-leg pant with a fold-over contrast waistband.",
-      price: 124.0,
+      price: 124,
       compare: null,
       currency: 'USD',
       locale: 'en-US',
@@ -508,7 +486,7 @@ class Component extends DCLogic {
     ];
     const fmt = (v) => new Intl.NumberFormat(shopify.locale, { style: 'currency', currency: shopify.currency }).format(v);
     const money = (v) => (v === null || v === undefined ? '[PRICE]' : fmt(v));
-    const moneyWas = (v) => (v === null || v === undefined ? '[WAS]' : fmt(v));
+    const moneyWas = (v) => (v === null || v === undefined ? '' : fmt(v));
     const hasCompare = shopify.compare !== null && shopify.compare !== undefined;
     const bundleList = bundleRules.map((r) => {
       const n = shopify.price === null ? null : Math.round(shopify.price * r.qty * (1 - r.off) * 100) / 100;
@@ -598,9 +576,7 @@ class Component extends DCLogic {
       shipPct: Math.min(100, shipAt > 0 ? (sub / shipAt) * 100 : 100) + '%',
       shipNote: left > 0 ? 'Add ' + money(left) + ' to unlock free shipping' : 'You unlocked free shipping',
       gallery,
-      addonImg: addonImgs[st.colour] || addonImgs._default,
-      heroImg: (list[0] || {}).src || '',
-      clips: clipList.map((c) => ({ src: B(c.v.slice(1)), poster: B(c.p.slice(1)), label: c.label })),
+      clips: clipList.map((c) => ({ src: 'assets/' + c.v.slice(1) + '.mp4', poster: 'assets/' + c.p.slice(1) + '.jpg', label: c.label })),
       clipGrid: 'display: grid; grid-template-columns: repeat(' + Math.min(3, clipList.length) + ', minmax(0, 1fr)); gap: 8px; padding: 0 ' + (clipList.length < 3 ? '110px' : '30px') + '',
       mainSrc: list[pi].src,
       mainPos: String(list[pi].shopify),

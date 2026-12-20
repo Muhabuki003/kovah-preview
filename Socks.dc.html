@@ -152,7 +152,7 @@ button{font-family:inherit;cursor:pointer}
 <div style="font-size: 12px; letter-spacing: 0.12em; color: #4A4A4A">COMPLETE THE LOOK</div>
 <label style="border: 1px solid #E6E6E6; border-radius: 6px; padding: 10px 12px; display: flex; align-items: center; gap: 12px; cursor: pointer">
 <input type="checkbox" checked="{{ socksOn }}" onChange="{{ toggleSocks }}" style="width: 16px; height: 16px; accent-color: #141414; margin: 0">
-<img src="{{ addonImg }}" alt="Olive Matte Water Jug" style="width: 48px; height: 48px; flex: none; border-radius: 4px; object-fit: cover">
+<img src="assets/4cd46db604263055d237e6c98341124b.jpg" alt="Olive Matte Water Jug" style="width: 48px; height: 48px; flex: none; border-radius: 4px; object-fit: cover">
 <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 500">{{ addonName }}</span><span style="font-size: 12px; color: #5C5C5C">{{ addonDesc }}</span></span>
 <span style="font-size: 14px; font-weight: 500">{{ addonPrice }}</span>
 </label>
@@ -261,7 +261,7 @@ button{font-family:inherit;cursor:pointer}
 <div style="background: #141414; color: #ffffff; text-align: center; font-size: 12px; padding: 9px 12px">{{ timerLead }} <strong style="font-variant-numeric: tabular-nums">{{ timer }}</strong> {{ timerTail }}</div>
 </sc-if>
 <div style="flex: 1; overflow-y: auto; padding: 14px 16px; display: flex; flex-direction: column; gap: 16px">
-<img src="{{ heroImg }}" alt="Model lying on a green sofa in the olive plaid set" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; object-fit: cover; display: block; height: 143px; object-position: 50% 0.0984%">
+<img src="assets/634b4d9d05a972f4348dd3193e0d3904.webp" alt="Model lying on a green sofa in the olive plaid set" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; object-fit: cover; display: block; height: 143px; object-position: 50% 0.0984%">
 <sc-if value="{{ hasItem }}" hint-placeholder-val="{{ true }}">
 <div style="display: flex; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid #EBEBEB">
 <img src="{{ cartThumb }}" alt="" data-shopify-image="1" style="width: 56px; height: 74px; border-radius: 4px; object-fit: cover; flex: none">
@@ -282,7 +282,7 @@ button{font-family:inherit;cursor:pointer}
 </sc-if>
 <sc-if value="{{ socksOn }}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid #EBEBEB">
-<img src="{{ addonImg }}" alt="" style="width: 56px; height: 56px; border-radius: 4px; object-fit: cover; flex: none">
+<img src="assets/4cd46db604263055d237e6c98341124b.jpg" alt="" style="width: 56px; height: 56px; border-radius: 4px; object-fit: cover; flex: none">
 <div style="flex: 1; display: flex; flex-direction: column; gap: 4px">
 <div style="font-size: 14px; font-weight: 500">{{ addonName }}</div>
 <div style="font-size: 13px; font-weight: 600">{{ addonPrice }}</div>
@@ -390,54 +390,73 @@ class Component extends DCLogic {
        ===== END HAND-OFF NOTE ===== */
     const photos = {
       lilac: [
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/e0535f1b-7e6f-4a26-adf5-3e33bf006769.jpg?v=1797151587', alt: 'Lilac Kovah Grip Sock, model mid-step', shopify: 1 }
-
+        { src: 'assets/11bc97314be87e2e4b8227089ac101a4.jpg', alt: 'Lilac Kovah Grip Sock, model mid-step', shopify: 1 },
+        { src: 'assets/8510b2ae3c38c41dff90c423cfa3f187.jpg', alt: 'Lilac Pilates Grip Socks, model with a pilates ball', shopify: 2 },
+        { src: 'assets/cdaa214fc7e702c3f113ef2394fec80e.jpg', alt: 'Lilac Kovah Grip Sock, non-slip sole on a pilates ball', shopify: 3 },
+        { src: 'assets/891fa1a256cd4c3e7a7882ce8d0cccd2.jpg', alt: 'Lilac Pilates Grip Socks, seated pose', shopify: 4 },
+        { src: 'assets/945163107f146e676f048285cd542ca5.jpg', alt: 'Lilac Pilates Grip Socks, standing on the ball', shopify: 5 },
+        { src: 'assets/0b40f412c4a4430dc8fcbfe2a547b815.jpg', alt: 'Lilac Pilates Grip Socks, soles to camera', shopify: 6 },
+        { src: 'assets/6be448b27d93b8ca248eb5f8f44efbbf.jpg', alt: 'Lilac Pilates Grip Socks laid flat, top and non-slip sole', shopify: 7 }
       ],
       white: [
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/93d3de09-02c7-470f-9ac5-8633745c5cf6.jpg?v=1797151587', alt: 'White Pilates Grip Socks, seated pose', shopify: 1 }
-
+        { src: 'assets/ec9acba39d713459292d1030a7095891.jpg', alt: 'White Pilates Grip Socks, seated pose', shopify: 1 },
+        { src: 'assets/93e229835880e2d3f89c519d52f7ce47.jpg', alt: 'White Pilates Grip Socks on a pilates ball, soles to camera', shopify: 2 },
+        { src: 'assets/51691a574c78b298e8fb67ab7ad6e6d8.jpg', alt: 'White Pilates Grip Socks, crossed legs', shopify: 3 },
+        { src: 'assets/2a880d588755c1e3c2246afd0d0be4b3.jpg', alt: 'White Pilates Grip Socks, leg raised', shopify: 4 },
+        { src: 'assets/7bbef4a978a5f4f4603f05c5463e2021.jpg', alt: 'White Kovah Grip Sock, standing on one leg', shopify: 5 },
+        { src: 'assets/410e00e7f17176b1c2a4365d5681b89d.jpg', alt: 'White Pilates Grip Socks on a pilates ball', shopify: 6 },
+        { src: 'assets/e55a9987192899f03443a174d22c6c8c.jpg', alt: 'White Pilates Grip Socks laid flat, top and non-slip sole', shopify: 7 }
       ],
       green: [
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/d1dd6c44-d1f5-41ac-ab4e-75087dcf8537.jpg?v=1797151587', alt: 'Green Pilates Grip Socks, jumping pose', shopify: 1 }
-
+        { src: 'assets/4fd1ff4b83136cca251b428f520c37f9.jpg', alt: 'Green Pilates Grip Socks, jumping pose', shopify: 1 },
+        { src: 'assets/db4e3ee42e1a4971021141a654ee1a04.jpg', alt: 'Green Pilates Grip Socks, soles to camera', shopify: 2 },
+        { src: 'assets/ddaebf49af7d101a1e7d72005cc51069.jpg', alt: 'Green Pilates Grip Socks, close-up of the grip sole', shopify: 3 },
+        { src: 'assets/05faa2dba622cfe798f5b17e8ec22ab8.jpg', alt: 'Green Pilates Grip Socks, back view', shopify: 4 },
+        { src: 'assets/4855dad773a6cbba2105b8c39b3339e4.jpg', alt: 'Green Pilates Grip Socks, seated pose', shopify: 5 },
+        { src: 'assets/63019bb75a7f4a1aab61515f55d0d46c.jpg', alt: 'Green Pilates Grip Socks laid flat, top and non-slip sole', shopify: 6 }
       ],
       black: [
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/34ca6ba0-4109-4c60-8434-14e347b5d0db.jpg?v=1797151587', alt: 'Black Pilates Grip Socks laid flat, top and non-slip sole', shopify: 1 }
-
+        { src: 'assets/02b7ab9584c06a099be820cffa8b9c91.jpg', alt: 'Black Pilates Grip Socks laid flat, top and non-slip sole', shopify: 1 },
+        { src: 'assets/6d13e904a08ea70d5747c6a79d1f919e.jpg', alt: 'Eight pairs of Pilates Grip Socks in a fan, top view', shopify: 2 },
+        { src: 'assets/6d370d0492f0e346bec48e31df5122bc.jpg', alt: 'Stack of folded Pilates Grip Socks in eight colours', shopify: 3 },
+        { src: 'assets/c841cafbc8b151a2317235b16e6d80df.jpg', alt: 'Row of Pilates Grip Socks standing side by side', shopify: 4 },
+        { src: 'assets/7a8e6b72c23e3b548f2f72293bce882b.jpg', alt: 'Pilates Grip Socks laid flat, top view', shopify: 5 }
       ],
       grey: [
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/dc61de54-d4bd-447d-9cfd-409dcbaeebce.jpg?v=1797151587', alt: 'Grey Pilates Grip Socks laid flat, top and non-slip sole', shopify: 1 }
-
+        { src: 'assets/643b2221a4637b8c550ffa9715ba844e.jpg', alt: 'Grey Pilates Grip Socks laid flat, top and non-slip sole', shopify: 1 },
+        { src: 'assets/6d13e904a08ea70d5747c6a79d1f919e.jpg', alt: 'Eight pairs of Pilates Grip Socks in a fan, top view', shopify: 2 },
+        { src: 'assets/6d370d0492f0e346bec48e31df5122bc.jpg', alt: 'Stack of folded Pilates Grip Socks in eight colours', shopify: 3 },
+        { src: 'assets/c841cafbc8b151a2317235b16e6d80df.jpg', alt: 'Row of Pilates Grip Socks standing side by side', shopify: 4 },
+        { src: 'assets/7a8e6b72c23e3b548f2f72293bce882b.jpg', alt: 'Pilates Grip Socks laid flat, top view', shopify: 5 }
       ],
       brown: [
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/63246bc7-a5ca-487c-a961-b414e4878bc2.jpg?v=1797151588', alt: 'Brown Pilates Grip Socks laid flat, top and non-slip sole', shopify: 1 }
-
+        { src: 'assets/b84434330defb92d49fbaea091bdf3e8.jpg', alt: 'Brown Pilates Grip Socks laid flat, top and non-slip sole', shopify: 1 },
+        { src: 'assets/6d13e904a08ea70d5747c6a79d1f919e.jpg', alt: 'Eight pairs of Pilates Grip Socks in a fan, top view', shopify: 2 },
+        { src: 'assets/6d370d0492f0e346bec48e31df5122bc.jpg', alt: 'Stack of folded Pilates Grip Socks in eight colours', shopify: 3 },
+        { src: 'assets/c841cafbc8b151a2317235b16e6d80df.jpg', alt: 'Row of Pilates Grip Socks standing side by side', shopify: 4 },
+        { src: 'assets/7a8e6b72c23e3b548f2f72293bce882b.jpg', alt: 'Pilates Grip Socks laid flat, top view', shopify: 5 }
       ],
       pink: [
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/925d0d82-aeec-4037-8b72-ba4653042b0b.jpg?v=1797151587', alt: 'Pink Pilates Grip Socks laid flat, top and non-slip sole', shopify: 1 }
-
+        { src: 'assets/6c5f6a6320901360e00247de1ecd2707.jpg', alt: 'Pink Pilates Grip Socks laid flat, top and non-slip sole', shopify: 1 },
+        { src: 'assets/6d13e904a08ea70d5747c6a79d1f919e.jpg', alt: 'Eight pairs of Pilates Grip Socks in a fan, top view', shopify: 2 },
+        { src: 'assets/6d370d0492f0e346bec48e31df5122bc.jpg', alt: 'Stack of folded Pilates Grip Socks in eight colours', shopify: 3 },
+        { src: 'assets/c841cafbc8b151a2317235b16e6d80df.jpg', alt: 'Row of Pilates Grip Socks standing side by side', shopify: 4 },
+        { src: 'assets/7a8e6b72c23e3b548f2f72293bce882b.jpg', alt: 'Pilates Grip Socks laid flat, top view', shopify: 5 }
       ],
       cream: [
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/b04b9c08-45bc-43eb-92a7-3a634c631b71.jpg?v=1797151588', alt: 'Cream Pilates Grip Socks laid flat, top and non-slip sole', shopify: 1 }
-
+        { src: 'assets/7049fb810a564232be7b25a8e8fe0c2b.jpg', alt: 'Cream Pilates Grip Socks laid flat, top and non-slip sole', shopify: 1 },
+        { src: 'assets/6d13e904a08ea70d5747c6a79d1f919e.jpg', alt: 'Eight pairs of Pilates Grip Socks in a fan, top view', shopify: 2 },
+        { src: 'assets/6d370d0492f0e346bec48e31df5122bc.jpg', alt: 'Stack of folded Pilates Grip Socks in eight colours', shopify: 3 },
+        { src: 'assets/c841cafbc8b151a2317235b16e6d80df.jpg', alt: 'Row of Pilates Grip Socks standing side by side', shopify: 4 },
+        { src: 'assets/7a8e6b72c23e3b548f2f72293bce882b.jpg', alt: 'Pilates Grip Socks laid flat, top view', shopify: 5 }
       ]
     };
-    const addonImgs = {"_default": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/b106359c-c033-4989-9ec0-c5ac1e81bbb4.jpg?v=1797153997", "black": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/6d9d11a8-49cb-40ee-8e57-dbf5b2b74c54.jpg?v=1797153997", "white": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/b106359c-c033-4989-9ec0-c5ac1e81bbb4.jpg?v=1797153997", "grey": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/b106359c-c033-4989-9ec0-c5ac1e81bbb4.jpg?v=1797153997", "brown": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/b106359c-c033-4989-9ec0-c5ac1e81bbb4.jpg?v=1797153997", "lilac": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/b106359c-c033-4989-9ec0-c5ac1e81bbb4.jpg?v=1797153997", "pink": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/043f4ef4-bbe8-4e2b-a95e-cf6014f0a97f.png?v=1797153997", "green": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/dfc51658-a7ad-4b18-a265-311177dc22b1.png?v=1797153997", "cream": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/b106359c-c033-4989-9ec0-c5ac1e81bbb4.jpg?v=1797153997"};
-
     /* Customer clips, swapped with the selected colour (same keys as `photos`).
        Colours with no clips yet show the three empty video slots instead.
        Hermes: UGC videos, not Shopify product media. If they move to Shopify,
        map them per colour variant in this same order. */
     const clipsByColour = {};
-    const clipList = []; /* UGC clips: canvas videos not available from Shopify */
+    const clipList = clipsByColour[st.colour] || [];
     const list = photos[st.colour] || photos.lilac;
     const gallery = list.map((p, i) => ({ src: p.src, alt: p.alt, pos: String(p.shopify), label: 'Enlarge photo ' + (i + 1), open: () => this.setState({ zoom: i }), box: 'display: block; width: 100%; padding: 0; border: 0; cursor: zoom-in; background: #F4F4F4; overflow: hidden; aspect-ratio: 4 / 5; ' + (i === 0 || (i === list.length - 1 && (list.length - 1) % 2 === 1) ? 'grid-column: 1 / -1' : '') }));
     const pi = Math.min(st.photo || 0, list.length - 1);
@@ -480,7 +499,7 @@ class Component extends DCLogic {
     ];
     const fmt = (v) => new Intl.NumberFormat(shopify.locale, { style: 'currency', currency: shopify.currency }).format(v);
     const money = (v) => (v === null || v === undefined ? '[PRICE]' : fmt(v));
-    const moneyWas = (v) => (v === null || v === undefined ? '[WAS]' : fmt(v));
+    const moneyWas = (v) => (v === null || v === undefined ? '' : fmt(v));
     const hasCompare = shopify.compare !== null && shopify.compare !== undefined;
     const bundleList = bundleRules.map((r) => {
       const n = shopify.price === null ? null : Math.round(shopify.price * r.qty * (1 - r.off) * 100) / 100;
@@ -500,9 +519,9 @@ class Component extends DCLogic {
        show, labelled with their own colour, after the matching ones.
        ===== END HAND-OFF NOTE ===== */
     const catalog = [
-      { title: "Matte Water Jug", href: 'Jug.dc.html', price: 26.99, compare: null, def: 'olive', colours: { olive: { name: "Olive", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/dfc51658-a7ad-4b18-a265-311177dc22b1.png?v=1797153997' }, black: { name: "Black", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/6d9d11a8-49cb-40ee-8e57-dbf5b2b74c54.jpg?v=1797153997' }, pink: { name: "Pink", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/043f4ef4-bbe8-4e2b-a95e-cf6014f0a97f.png?v=1797153997' }, blue: { name: "Blue", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/efc69172-7814-4944-aa8a-d4c0860c28da.png?v=1797153997' } } },
+      { title: "Matte Water Jug", href: 'Jug.dc.html', price: 26.99, compare: null, def: 'olive', colours: { olive: { name: "Olive", img: 'assets/4cd46db604263055d237e6c98341124b.jpg' }, black: { name: "Black", img: 'assets/a648c5f166e7dc1f1e45ca30f99bb766.jpg' }, pink: { name: "Pink", img: 'assets/f2687836eba46d4dce33c5e29645aeb4.jpg' }, blue: { name: "Blue", img: 'assets/cbc5871a1be7429dcff13f4497656828.jpg' } } },
       { title: "Boat Neck Capri Set", href: 'Capri.dc.html', price: 99, compare: null, def: 'olive', colours: { olive: { name: "Olive", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/39_19e204af-9543-4019-bd3f-737e47fa440f.jpg?v=1797114708' }, bone: { name: "Bone", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/43_13a20b28-32e7-46ed-9614-0cca5012cb92.jpg?v=1797114708' }, espresso: { name: "Espresso", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/47_4fc661db-1a6d-4c9d-919f-a57b63ef9dea.jpg?v=1797114708' }, black: { name: "Black", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/53_ad82d433-5fe0-4443-9133-c6862690f7d4.jpg?v=1797114708' }, slate: { name: "Slate", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/57_54021db5-d655-4c4a-b392-970b504ff822.jpg?v=1797114708' } } },
-      { title: "Seamless High-Rise Legging", href: 'Legging.dc.html', price: 38, compare: 54, def: 'black', colours: { black: { name: "Black", img: B('f42b4f8a6ae28a01b2ac72b8c2efdf62') } } },
+      { title: "Seamless High-Rise Legging", href: 'Legging.dc.html', price: 38, compare: 54, def: 'black', colours: { black: { name: "Black", img: 'assets/f42b4f8a6ae28a01b2ac72b8c2efdf62.jpg' } } },
       { title: "Boat Neck Culotte Set", href: 'Culotte.dc.html', price: 85, compare: null, def: 'black', colours: { black: { name: "Black", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/15_3ce96f59-0c3b-4cba-8e4c-6b4b7a8793c5.jpg?v=1797114724' }, navy: { name: "Navy", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/11_652c5b03-2c75-41bd-9b23-71b6a8d26ac5.jpg?v=1797114724' }, plum: { name: "Plum", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/5_55109f9c-b04a-4c93-9731-1af8cc0bea84.jpg?v=1797114724' }, wine: { name: "Wine", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/1_ce29ea20-7c97-4fe2-8381-6f3f3f3854bc.jpg?v=1797114724' }, espresso: { name: "Espresso", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/18_179c8908-f94a-4971-9f0e-049021b230e4.jpg?v=1797114724' }, pink: { name: "Pink", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/19_b967b461-5ca2-4795-8a6f-3f91fcd3ac05.jpg?v=1797114724' } } },
       { title: "Long Sleeve Halter Set", href: 'Halter.dc.html', price: 124, compare: null, def: 'cherryice', colours: { cherryice: { name: "Cherry Ice", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/261_f4650012-b5a0-4528-92ef-f31501a60028.jpg?v=1797114698' }, blackbutter: { name: "Black Butter", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/273_08e11e64-768b-4061-bcfc-cd6ddf0ec3b2.jpg?v=1797114698' }, navycherry: { name: "Navy Cherry", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/269_587bddd5-9f83-4eec-8633-a106e36aee22.jpg?v=1797114698' }, navybutter: { name: "Navy Butter", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/265_f9b9ddab-4c8f-405a-8360-6cf6f2d96125.jpg?v=1797114698' } } },
       { title: "Colour Block Halter Cami", href: 'Cami.dc.html', price: 109, compare: null, def: 'cherryice', colours: { cherryice: { name: "Cherry Ice", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/211_affd73ef-71ea-4f45-ac13-05b00c388bef.png?v=1797114672' }, blackbutter: { name: "Black Butter", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/225_43f9e21a-17cc-42c5-88b1-59f0dd1c5b72.jpg?v=1797114672' }, navycherry: { name: "Navy Cherry", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/221_e3afdc23-3776-4737-86d2-86f95f80ef27.jpg?v=1797114672' }, navybutter: { name: "Navy Butter", img: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/215_6bfec54a-5c0e-4d87-9eda-0ba42943d856.jpg?v=1797114672' } } },
@@ -535,7 +554,7 @@ class Component extends DCLogic {
       related,
       hasClips: clipList.length > 0,
       noClips: clipList.length === 0,
-      clips: clipList.map((c) => ({ src: B(c.v.slice(1)), poster: B(c.p.slice(1)), label: c.label })),
+      clips: clipList.map((c) => ({ src: 'assets/' + c.v.slice(1) + '.mp4', poster: 'assets/' + c.p.slice(1) + '.jpg', label: c.label })),
       clipGrid: 'display: grid; grid-template-columns: repeat(' + Math.min(3, Math.max(1, clipList.length)) + ', minmax(0, 1fr)); gap: 8px; padding: 0 30px',
       productTitle: shopify.title,
       productDesc: shopify.description,
@@ -577,8 +596,6 @@ class Component extends DCLogic {
       shipPct: Math.min(100, shipAt > 0 ? (sub / shipAt) * 100 : 100) + '%',
       shipNote: left > 0 ? 'Add ' + money(left) + ' to unlock free shipping' : 'You unlocked free shipping',
       gallery,
-      addonImg: addonImgs[st.colour] || addonImgs._default,
-      heroImg: (list[0] || {}).src || '',
       mainSrc: list[pi].src,
       mainPos: String(list[pi].shopify),
       mainAlt: list[pi].alt,

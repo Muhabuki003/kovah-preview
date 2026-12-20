@@ -160,7 +160,7 @@ button{font-family:inherit;cursor:pointer}
 <div style="font-size: 12px; letter-spacing: 0.12em; color: #4A4A4A">COMPLETE THE LOOK</div>
 <label style="border: 1px solid #E6E6E6; border-radius: 6px; padding: 10px 12px; display: flex; align-items: center; gap: 12px; cursor: pointer">
 <input type="checkbox" checked="{{ socksOn }}" onChange="{{ toggleSocks }}" style="width: 16px; height: 16px; accent-color: #141414; margin: 0">
-<img src="{{ addonImg }}" alt="Eight pairs of grip socks in black, grey, brown, lilac, pink, green, cream and white" style="width: 48px; height: 48px; flex: none; border-radius: 4px; object-fit: cover">
+<img src="assets/e0b7638a605c28811f56592239dcd065.jpg" alt="Eight pairs of grip socks in black, grey, brown, lilac, pink, green, cream and white" style="width: 48px; height: 48px; flex: none; border-radius: 4px; object-fit: cover">
 <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 500">{{ addonName }}</span><span style="font-size: 12px; color: #5C5C5C">{{ addonDesc }}</span></span>
 <span style="font-size: 14px; font-weight: 500">{{ addonPrice }}</span>
 </label>
@@ -269,7 +269,7 @@ button{font-family:inherit;cursor:pointer}
 <div style="background: #141414; color: #ffffff; text-align: center; font-size: 12px; padding: 9px 12px">{{ timerLead }} <strong style="font-variant-numeric: tabular-nums">{{ timer }}</strong> {{ timerTail }}</div>
 </sc-if>
 <div style="flex: 1; overflow-y: auto; padding: 14px 16px; display: flex; flex-direction: column; gap: 16px">
-<img src="{{ heroImg }}" alt="Model lying on a green sofa in the olive plaid set" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; object-fit: cover; display: block; height: 143px; object-position: 50% 0.0984%">
+<img src="assets/634b4d9d05a972f4348dd3193e0d3904.webp" alt="Model lying on a green sofa in the olive plaid set" style="width: 100%; aspect-ratio: 16 / 9; border-radius: 6px; object-fit: cover; display: block; height: 143px; object-position: 50% 0.0984%">
 <sc-if value="{{ hasItem }}" hint-placeholder-val="{{ true }}">
 <div style="display: flex; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid #EBEBEB">
 <img src="{{ cartThumb }}" alt="" data-shopify-image="1" style="width: 56px; height: 74px; border-radius: 4px; object-fit: cover; flex: none">
@@ -290,7 +290,7 @@ button{font-family:inherit;cursor:pointer}
 </sc-if>
 <sc-if value="{{ socksOn }}" hint-placeholder-val="{{ false }}">
 <div style="display: flex; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid #EBEBEB">
-<img src="{{ addonImg }}" alt="" style="width: 56px; height: 56px; border-radius: 4px; object-fit: cover; flex: none">
+<img src="assets/e0b7638a605c28811f56592239dcd065.jpg" alt="" style="width: 56px; height: 56px; border-radius: 4px; object-fit: cover; flex: none">
 <div style="flex: 1; display: flex; flex-direction: column; gap: 4px">
 <div style="font-size: 14px; font-weight: 500">{{ addonName }}</div>
 <div style="font-size: 13px; font-weight: 600">{{ addonPrice }}</div>
@@ -382,54 +382,48 @@ class Component extends DCLogic {
        ===== END HAND-OFF NOTE ===== */
     const photos = {
       navy: [
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/ad035288-d4b1-4403-98fc-2552a75b30f7.jpg?v=1797311368', alt: 'Haiti Strapless Fold-Over Flare Set, full-length front view', shopify: 1 },
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/4663e86f-5938-4408-a1b9-8c56ff45c274.jpg?v=1797311368', alt: 'Haiti Strapless Fold-Over Flare Set, full-length back view', shopify: 2 },
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f5a45c52-156f-44ff-b23f-8b72f613f891.jpg?v=1797311368', alt: 'Haiti Strapless Fold-Over Flare Set, strapless bra, front detail', shopify: 3 }
-
+        { src: 'assets/383ee1e5cf686d6c1e11bd09c6c53fe3.jpg', alt: 'Haiti Strapless Fold-Over Flare Set, full-length front view', shopify: 1 },
+        { src: 'assets/d815dceb7706c7e5e84874a48d876614.jpg', alt: 'Haiti Strapless Fold-Over Flare Set, full-length back view', shopify: 2 },
+        { src: 'assets/dcade0291c5f6c959ac6645d98929357.jpg', alt: 'Haiti Strapless Fold-Over Flare Set, strapless bra, front detail', shopify: 3 },
+        { src: 'assets/0e230d696f1df4bca91aa55e8d2c1b4d.jpg', alt: 'Haiti Strapless Fold-Over Flare Set, fold-over waistband detail', shopify: 4 },
+        { src: 'assets/32de11fdc299b89b2e62cf4bb3451602.jpg', alt: 'Haiti Strapless Fold-Over Flare Set, flared leg, side view', shopify: 5 },
+        { src: 'assets/41587ed3cb1ab7afe101da595fb34d49.jpg', alt: 'Haiti Strapless Fold-Over Flare Set, flared leg, back view', shopify: 6 },
+        { src: 'assets/989935edda8356d6dd78de86b90f3a9a.jpg', alt: 'Haiti Strapless Fold-Over Flare Set, flared leg, full length', shopify: 7 }
       ],
       black: [
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/0365f14d-bc0c-4b01-b620-74a740cfad81.jpg?v=1797311368', alt: 'Black Strapless Fold-Over Flare Set, full-length front view', shopify: 1 },
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/8d815c55-34cf-4606-9463-2eb58c629c91.jpg?v=1797311368', alt: 'Black Strapless Fold-Over Flare Set, full-length back view', shopify: 2 },
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/eeee6279-ca4c-48fb-89d4-9ce861421b5a.jpg?v=1797311368', alt: 'Black Strapless Fold-Over Flare Set, strapless bra, front detail', shopify: 3 },
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/c6cd932f-ad75-4554-a3d2-b457f004eebe.jpg?v=1797311369', alt: 'Black Strapless Fold-Over Flare Set, fold-over waistband detail', shopify: 4 }
-
+        { src: 'assets/86caa222b71bbd7c438312f6cb8a15a6.jpg', alt: 'Black Strapless Fold-Over Flare Set, full-length front view', shopify: 1 },
+        { src: 'assets/cc71a5a7bc11b33be9b85faebf183091.jpg', alt: 'Black Strapless Fold-Over Flare Set, full-length back view', shopify: 2 },
+        { src: 'assets/da513ce38110b8b8e76c0496010d9f31.jpg', alt: 'Black Strapless Fold-Over Flare Set, strapless bra, front detail', shopify: 3 },
+        { src: 'assets/41828e5e33c74a0ada99d487b8c763be.jpg', alt: 'Black Strapless Fold-Over Flare Set, fold-over waistband detail', shopify: 4 },
+        { src: 'assets/c7c1b3912c05d021cb58be45ae20ea05.jpg', alt: 'Black Strapless Fold-Over Flare Set, flared leg, side view', shopify: 5 },
+        { src: 'assets/782ebed16db0185b92013e7b6b4fa4a1.jpg', alt: 'Black Strapless Fold-Over Flare Set, flared leg, back view', shopify: 6 },
+        { src: 'assets/88063158a39b3b4892d57738ece06c15.jpg', alt: 'Black Strapless Fold-Over Flare Set, flared leg, full length', shopify: 7 }
       ],
       taupe: [
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/91a6e000-d027-4de3-afef-4ab2dc18c7ee.jpg?v=1797311368', alt: 'Taupe Strapless Fold-Over Flare Set, full-length front view', shopify: 1 },
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/e239c6a6-0563-4f98-a6ed-3612477fe3e1.jpg?v=1797311368', alt: 'Taupe Strapless Fold-Over Flare Set, full-length back view', shopify: 2 },
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/0c858e7e-2fc5-4b22-9b7f-ec1b00d0a8a0.jpg?v=1797311368', alt: 'Taupe Strapless Fold-Over Flare Set, strapless bra, front detail', shopify: 3 },
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/13634add-41e0-4852-921a-b97782c45854.jpg?v=1797311368', alt: 'Taupe Strapless Fold-Over Flare Set, fold-over waistband detail', shopify: 4 }
-
+        { src: 'assets/b2508c17d09c15cc22432db5415c4322.jpg', alt: 'Taupe Strapless Fold-Over Flare Set, full-length front view', shopify: 1 },
+        { src: 'assets/fdd2bcd584fd297293301ba6af5bf3e4.jpg', alt: 'Taupe Strapless Fold-Over Flare Set, full-length back view', shopify: 2 },
+        { src: 'assets/a36f7c7238c23b6785d73eaeaf9e2559.jpg', alt: 'Taupe Strapless Fold-Over Flare Set, strapless bra, front detail', shopify: 3 },
+        { src: 'assets/ea5babc9bdefc71393c10dac992a8211.jpg', alt: 'Taupe Strapless Fold-Over Flare Set, fold-over waistband detail', shopify: 4 },
+        { src: 'assets/80f24be2b38e168af82e406bedae6a33.jpg', alt: 'Taupe Strapless Fold-Over Flare Set, flared leg, side view', shopify: 5 },
+        { src: 'assets/05dd6df799e24afa2a31c4bc2d06c762.jpg', alt: 'Taupe Strapless Fold-Over Flare Set, flared leg, back view', shopify: 6 },
+        { src: 'assets/309a370ed303e7a60221dfcc633b059e.jpg', alt: 'Taupe Strapless Fold-Over Flare Set, flared leg, full length', shopify: 7 }
       ],
       grey: [
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/ddba126a-a8d7-4c62-a646-2bbb7d61e33b.jpg?v=1797311368', alt: 'Davy Grey Strapless Fold-Over Flare Set, full-length front view', shopify: 1 },
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/2accdaac-b149-4d7d-8f8a-569c193a6836.jpg?v=1797311368', alt: 'Davy Grey Strapless Fold-Over Flare Set, full-length back view', shopify: 2 },
-
-        { src: 'https://cdn.shopify.com/s/files/1/0886/2561/0945/files/4c5aa3fd-8a70-4d7e-b2c1-cb59d716abac.jpg?v=1797311368', alt: 'Davy Grey Strapless Fold-Over Flare Set, strapless bra, front detail', shopify: 3 }
-
+        { src: 'assets/1cdd95986ec1eee4cb71d509ae514eff.jpg', alt: 'Davy Grey Strapless Fold-Over Flare Set, full-length front view', shopify: 1 },
+        { src: 'assets/2a4237256eb32698a5123dedc7e2ab0a.jpg', alt: 'Davy Grey Strapless Fold-Over Flare Set, full-length back view', shopify: 2 },
+        { src: 'assets/7485264d79b47db126f8abef5c154bff.jpg', alt: 'Davy Grey Strapless Fold-Over Flare Set, strapless bra, front detail', shopify: 3 },
+        { src: 'assets/f83ccccf4e66810c5e5064f8d9f02672.jpg', alt: 'Davy Grey Strapless Fold-Over Flare Set, fold-over waistband detail', shopify: 4 },
+        { src: 'assets/25d3fd63af0555420f4b8d13454c8efa.jpg', alt: 'Davy Grey Strapless Fold-Over Flare Set, flared leg, side view', shopify: 5 },
+        { src: 'assets/8c7d19a460904c9bfafb13ac6c96012b.jpg', alt: 'Davy Grey Strapless Fold-Over Flare Set, flared leg, back view', shopify: 6 },
+        { src: 'assets/23a3db51e9555508fdbebbb42d22ee42.jpg', alt: 'Davy Grey Strapless Fold-Over Flare Set, flared leg, full length', shopify: 7 }
       ]
     };
-    const addonImgs = {"_default": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f0fcfc64-ccc8-4f14-a642-0a3608109eb3.jpg?v=1797151587", "navy": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/f0fcfc64-ccc8-4f14-a642-0a3608109eb3.jpg?v=1797151587", "black": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/34ca6ba0-4109-4c60-8434-14e347b5d0db.jpg?v=1797151587", "taupe": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/63246bc7-a5ca-487c-a961-b414e4878bc2.jpg?v=1797151588", "grey": "https://cdn.shopify.com/s/files/1/0886/2561/0945/files/dc61de54-d4bd-447d-9cfd-409dcbaeebce.jpg?v=1797151587"};
-
     /* Customer clips, swapped with the selected colour (same keys as `photos`).
        Colours with no clips yet show the three empty video slots instead.
        Hermes: UGC videos, not Shopify product media. If they move to Shopify,
        map them per colour variant in this same order. */
     const clipsByColour = {};
-    const clipList = []; /* UGC clips: canvas videos not available from Shopify */
+    const clipList = clipsByColour[st.colour] || [];
     const list = photos[st.colour] || photos.black;
     const gallery = list.map((p, i) => ({ src: p.src, alt: p.alt, pos: String(p.shopify), label: 'Enlarge photo ' + (i + 1), open: () => this.setState({ zoom: i }), box: 'display: block; width: 100%; padding: 0; border: 0; cursor: zoom-in; background: #F4F4F4; overflow: hidden; aspect-ratio: 2 / 3; ' + (i === 0 || (i === list.length - 1 && (list.length - 1) % 2 === 1) ? 'grid-column: 1 / -1' : '') }));
     const pi = Math.min(st.photo || 0, list.length - 1);
@@ -472,7 +466,7 @@ class Component extends DCLogic {
     ];
     const fmt = (v) => new Intl.NumberFormat(shopify.locale, { style: 'currency', currency: shopify.currency }).format(v);
     const money = (v) => (v === null || v === undefined ? '[PRICE]' : fmt(v));
-    const moneyWas = (v) => (v === null || v === undefined ? '[WAS]' : fmt(v));
+    const moneyWas = (v) => (v === null || v === undefined ? '' : fmt(v));
     const hasCompare = shopify.compare !== null && shopify.compare !== undefined;
     const bundleList = bundleRules.map((r) => {
       const n = shopify.price === null ? null : Math.round(shopify.price * r.qty * (1 - r.off) * 100) / 100;
@@ -525,7 +519,7 @@ class Component extends DCLogic {
       related,
       hasClips: clipList.length > 0,
       noClips: clipList.length === 0,
-      clips: clipList.map((c) => ({ src: B(c.v.slice(1)), poster: B(c.p.slice(1)), label: c.label })),
+      clips: clipList.map((c) => ({ src: 'assets/' + c.v.slice(1) + '.mp4', poster: 'assets/' + c.p.slice(1) + '.jpg', label: c.label })),
       clipGrid: 'display: grid; grid-template-columns: repeat(' + Math.min(3, Math.max(1, clipList.length)) + ', minmax(0, 1fr)); gap: 8px; padding: 0 30px',
       productTitle: shopify.title,
       productDesc: shopify.description,
@@ -567,8 +561,6 @@ class Component extends DCLogic {
       shipPct: Math.min(100, shipAt > 0 ? (sub / shipAt) * 100 : 100) + '%',
       shipNote: left > 0 ? 'Add ' + money(left) + ' to unlock free shipping' : 'You unlocked free shipping',
       gallery,
-      addonImg: addonImgs[st.colour] || addonImgs._default,
-      heroImg: (list[0] || {}).src || '',
       mainSrc: list[pi].src,
       mainPos: String(list[pi].shopify),
       mainAlt: list[pi].alt,
