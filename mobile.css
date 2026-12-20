@@ -1,0 +1,50 @@
+/* Phone and tablet layout for every Kovah page. Desktop (over 900px) is untouched apart from the first rules. */
+.kv-menu{display:none}
+.kv-pop-strip{display:none}
+.kv-pop-art{position:relative;container-type:inline-size}
+.k-dark a.k-btn2{color:#141414}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+
+@media (max-width:900px){
+  html,body{overflow-x:clip;max-width:100%}
+  img,video{max-width:100%}
+  input,select,textarea{font-size:16px !important} /* under 16px, iPhones zoom the page in on tap */
+
+  .kv-menu{display:block;justify-self:start}
+  .kv-menu>summary{list-style:none;width:44px;height:44px;margin-left:-12px;display:flex;align-items:center;justify-content:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .kv-menu>summary::-webkit-details-marker{display:none}
+  .kv-menu .kv-x{display:none}
+  .kv-menu[open] .kv-x{display:block}
+  .kv-menu[open] .kv-bars{display:none}
+  .kv-menu-panel{position:absolute;top:100%;left:0;right:0;box-sizing:border-box;padding:4px 20px 20px;background:#ffffff;border-top:1px solid #EEEEEE;border-bottom:1px solid #EEEEEE;box-shadow:0 16px 30px rgba(0,0,0,.1);max-height:calc(100vh - 130px);overflow-y:auto}
+  .kv-menu-panel a{display:flex;align-items:center;min-height:48px;border-bottom:1px solid #F0F0F0;font-size:16px;font-weight:600;color:#111111}
+  .kv-menu-panel a:last-child{border-bottom:0}
+
+  .k-h1-xl{font-size:min(17vw,112px) !important}
+  .k-stack{grid-template-columns:minmax(0,1fr) !important}
+  .kv-also{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:24px 16px !important}
+  .kv-wrap{flex-wrap:wrap}
+  .kv-value svg{flex:none}
+}
+
+@media (max-width:560px){
+  .k-h1-md{font-size:44px !important}
+  .k-g2{gap:32px !important}
+  .k-thumbs{grid-template-columns:repeat(3,minmax(0,1fr)) !important;gap:8px !important}
+  .k-g4>.k-card{grid-column:1 / -1}
+  .k-sec{padding:48px 0}
+  .kv-all{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:28px 12px !important}
+  .kv-foot{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:28px 20px !important}
+  .kv-foot>:first-child{grid-column:1 / -1}
+  .kv-cta{width:100%}
+  .kv-cta>a{flex:1 1 100%;justify-content:center;box-sizing:border-box}
+  .k-tbl th,.k-tbl td{padding-left:8px !important;padding-right:8px !important}
+  .k-tbl th{letter-spacing:.08em}
+
+  /* Sign-up popup: model on top, the offer at a readable size underneath */
+  .kv-pop-card{max-width:340px !important}
+  .kv-pop-strip{display:block;width:100%;height:170px;background-image:url(assets/f97995a0105d0ab61c612cec13a8752b.webp);background-size:230.4% auto;background-position:0 2%;background-repeat:no-repeat}
+  .kv-pop-clip{overflow:hidden}
+  .kv-pop-art{width:176.68%;margin-left:-76.68%}
+}
+@media (max-width:560px) and (max-height:660px){.kv-pop-strip{display:none}}
