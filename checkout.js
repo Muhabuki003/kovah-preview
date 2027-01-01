@@ -15,47 +15,168 @@
   function getCode() { try { return localStorage.getItem('kvCode') || ''; } catch (e) { return ''; } }
   function setCode(c) { try { c ? localStorage.setItem('kvCode', c) : localStorage.removeItem('kvCode'); } catch (e) {} }
 
-  function note(btn, text) {
-    var box = btn.parentNode, n = box.querySelector('.kv-co-note');
-    if (!n) { n = document.createElement('div'); n.className = 'kv-co-note'; n.setAttribute('role', 'status');
-      n.style.cssText = 'font-size:12px;line-height:1.4;color:#8E2029;text-align:center;margin-top:6px';
-      btn.insertAdjacentElement('afterend', n); }
-    n.textContent = text;
+  /* ---------- Shared bag: one cart for every page, kept in localStorage ---------- */
+  var BAG_KEY = 'kvBag', RES_KEY = 'kvBagUntil';
+  function readBag() { try { var b = JSON.parse(localStorage.getItem(BAG_KEY) || '[]'); return Array.isArray(b) ? b : []; } catch (e) { return []; } }
+  function writeBag(b) { try { localStorage.setItem(BAG_KEY, JSON.stringify(b)); } catch (e) {} paintBadges(); if (drawerOpen()) renderDrawer(); }
+  function count(b) { return b.reduce(function (n, l) { return n + l.qty; }, 0); }
+  function subtotal(b) { return b.reduce(function (n, l) { return n + (l.price || 0) * l.qty; }, 0); }
+  function money(n) { n = Math.round(n * 100) / 100; return '$' + (n % 1 ? n.toFixed(2) : String(n)); }
+  function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function shipAt() { return 100; }
+
+  function addLine(line) {
+    var b = readBag(), hit = null;
+    for (var i = 0; i < b.length; i++) if (b[i].key === line.key) hit = b[i];
+    if (hit) hit.qty += line.qty; else b.push(line);
+    try { localStorage.setItem(RES_KEY, String(Date.now() + 300000)); } catch (e) {}
+    writeBag(b);
   }
 
+  /* After a product page's ADD TO CART runs, copy what it added into the shared bag. */
+  function captureAdd() {
+    var c = window.kvCart || {}, key = pageKey(), l = c.line;
+    if (!l) return;
+    var byColour = (VARIANTS[key] || {})[l.colour] || {};
+    var id = byColour[l.size] || byColour['*'] || '';
+    var h1 = document.querySelector('h1');
+    var title = h1 ? h1.textContent.trim() : key;
+    var sized = !byColour['*'];
+    addLine({ key: key + '|' + l.colour + '|' + (sized ? l.size : '') + '|' + l.bundle, page: key, id: id,
+      units: bundleQty(l.bundle), title: title,
+      variant: [l.colourName, sized ? l.size : '', l.bundle && !/^one|single/i.test(l.bundle) ? l.bundle : ''].filter(Boolean).join(' / '),
+      price: l.n || 0, was: l.w || null, thumb: l.thumb || '', href: location.pathname.split('/').pop(), qty: 1 });
+    if (c.socks > 0) addLine({ key: 'Socks|addon', page: 'Socks', id: SOCKS_ADDON, units: 1, title: 'Pilates Grip Socks', variant: 'Black',
+      price: 24.99, was: null, thumb: 'assets/e0b7638a605c28811f56592239dcd065.jpg', href: 'Socks.dc.html', qty: c.socks });
+    openDrawer();
+  }
+
+  /* ---------- Drawer ---------- */
+  var css = document.createElement('style');
+  css.textContent =
+    'div:has(> aside[aria-label="Cart"]:not(#kvb-aside)){display:none !important}' +
+    '#kvb{position:fixed;inset:0;z-index:70;display:none;font-family:Inter,system-ui,sans-serif;color:#141414}' +
+    '#kvb.on{display:block}' +
+    '#kvb .kvb-dim{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;background:rgba(20,20,20,.45);cursor:default}' +
+    '#kvb-aside{position:absolute;top:0;right:0;bottom:0;width:100%;max-width:380px;background:#fff;display:flex;flex-direction:column;box-shadow:-8px 0 30px rgba(0,0,0,.12)}' +
+    '#kvb .kvb-top{display:flex;align-items:center;gap:10px;padding:10px 14px 10px 16px;border-bottom:1px solid #EBEBEB;font-size:14px;font-weight:600;letter-spacing:.06em}' +
+    '#kvb .kvb-top span{flex:1}' +
+    '#kvb button{font-family:inherit;cursor:pointer}' +
+    '#kvb .kvb-x{width:44px;height:44px;border:0;background:transparent;display:flex;align-items:center;justify-content:center}' +
+    '#kvb .kvb-timer{background:#141414;color:#fff;text-align:center;font-size:12px;padding:9px 12px}' +
+    '#kvb .kvb-body{flex:1;overflow-y:auto;padding:14px 16px;display:flex;flex-direction:column;gap:16px}' +
+    '#kvb .kvb-line{display:flex;gap:12px;padding-bottom:14px;border-bottom:1px solid #EBEBEB}' +
+    '#kvb .kvb-line img{width:56px;height:74px;border-radius:4px;object-fit:cover;flex:none;background:#f2f2f2}' +
+    '#kvb .kvb-info{flex:1;display:flex;flex-direction:column;gap:4px;min-width:0}' +
+    '#kvb .kvb-t{font-size:14px;font-weight:500;color:#141414}' +
+    '#kvb .kvb-v{font-size:12px;color:#5C5C5C}' +
+    '#kvb .kvb-p{font-size:13px;font-weight:600}#kvb .kvb-p s{font-size:11px;color:#6B6B6B;font-weight:400;margin-left:6px}' +
+    '#kvb .kvb-row{display:flex;align-items:center;justify-content:space-between;margin-top:4px}' +
+    '#kvb .kvb-q{display:flex;align-items:center;border:1px solid #D6D6D6;border-radius:999px}' +
+    '#kvb .kvb-q button{width:32px;height:32px;border:0;background:transparent;font-size:16px}' +
+    '#kvb .kvb-q span{min-width:20px;text-align:center;font-size:13px}' +
+    '#kvb .kvb-rm{width:36px;height:36px;border:0;background:transparent;display:flex;align-items:center;justify-content:center}' +
+    '#kvb .kvb-empty{text-align:center;padding:24px 0;font-size:14px;color:#5C5C5C}' +
+    '#kvb .kvb-ship{display:flex;flex-direction:column;gap:8px;font-size:12px}' +
+    '#kvb .kvb-bar{height:6px;border-radius:3px;background:#EBEBEB;overflow:hidden}#kvb .kvb-bar i{display:block;height:100%;background:#141414}' +
+    '#kvb .kvb-foot{border-top:1px solid #EBEBEB;padding:14px 16px 16px;display:flex;flex-direction:column;gap:12px}' +
+    '#kvb label{display:flex;flex-direction:column;gap:6px;font-size:12px;color:#4A4A4A}' +
+    '#kvb label span.kvb-codebox{display:flex;gap:8px}' +
+    '#kvb input{flex:1;min-width:0;height:40px;border:1px solid #D6D6D6;border-radius:4px;padding:0 10px;font-family:inherit;font-size:16px}' +
+    '#kvb .kvb-apply{height:40px;padding:0 16px;border:0;border-radius:4px;background:#141414;color:#fff;font-size:13px;font-weight:600}' +
+    '#kvb .kvb-sub{display:flex;justify-content:space-between;font-size:14px}' +
+    '#kvb .kvb-go{width:100%;height:48px;border:0;border-radius:5px;background:#141414;color:#fff;font-size:13px;font-weight:700;letter-spacing:.16em}' +
+    '#kvb .kvb-note{font-size:12px;color:#8E2029;text-align:center}' +
+    '#kvb .kvb-small{text-align:center;font-size:11px;color:#6B6B6B}';
+  document.head.appendChild(css);
+
+  var root = null, timerId = null;
+  function drawerOpen() { return root && root.classList.contains('on'); }
+  function ensureRoot() {
+    if (root) return root;
+    root = document.createElement('div'); root.id = 'kvb';
+    document.body.appendChild(root);
+    root.addEventListener('click', onDrawerClick);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && drawerOpen()) closeDrawer(); });
+    return root;
+  }
+  function openDrawer() { ensureRoot(); renderDrawer(); root.classList.add('on'); clearInterval(timerId); timerId = setInterval(tick, 1000);
+    var x = root.querySelector('.kvb-x'); if (x) x.focus(); }
+  function closeDrawer() { if (root) root.classList.remove('on'); clearInterval(timerId); }
+  function timerText() {
+    var until = 0; try { until = +localStorage.getItem(RES_KEY) || 0; } catch (e) {}
+    var ms = until - Date.now(); if (ms <= 0) return 'Your cart reservation has expired';
+    var t = Math.ceil(ms / 1000); return 'Your cart is reserved for <strong style="font-variant-numeric:tabular-nums">' + String(Math.floor(t / 60)).padStart(2, '0') + ':' + String(t % 60).padStart(2, '0') + '</strong> minutes';
+  }
+  function tick() { var el = root && root.querySelector('.kvb-timer'); if (el) el.innerHTML = timerText(); }
+  function renderDrawer() {
+    ensureRoot();
+    var b = readBag(), sub = subtotal(b), at = shipAt(), left = Math.max(0, at - sub), code = getCode();
+    var lines = b.map(function (l, i) {
+      return '<div class="kvb-line"><a href="' + esc(l.href) + '"><img src="' + esc(l.thumb) + '" alt=""></a><div class="kvb-info">' +
+        '<a class="kvb-t" href="' + esc(l.href) + '">' + esc(l.title) + '</a>' +
+        (l.variant ? '<div class="kvb-v">' + esc(l.variant) + '</div>' : '') +
+        '<div class="kvb-p">' + money(l.price) + (l.was ? '<s>' + money(l.was) + '</s>' : '') + '</div>' +
+        '<div class="kvb-row"><div class="kvb-q"><button data-act="dec" data-i="' + i + '" aria-label="Decrease quantity">−</button><span>' + l.qty + '</span><button data-act="inc" data-i="' + i + '" aria-label="Increase quantity">+</button></div>' +
+        '<button class="kvb-rm" data-act="rm" data-i="' + i + '" aria-label="Remove ' + esc(l.title) + '"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#6B6B6B" stroke-width="1.8"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg></button></div></div></div>';
+    }).join('');
+    root.innerHTML = '<button class="kvb-dim" data-act="close" aria-label="Close cart overlay"></button>' +
+      '<aside id="kvb-aside" aria-label="Cart" role="dialog" aria-modal="true">' +
+      '<div class="kvb-top"><span>YOUR BAG (' + count(b) + ')</span><button class="kvb-x" data-act="close" aria-label="Close cart"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>' +
+      (b.length ? '<div class="kvb-timer">' + timerText() + '</div>' : '') +
+      '<div class="kvb-body">' + (lines || '<div class="kvb-empty">Your cart is empty.</div>') +
+      '<div class="kvb-ship"><div>' + (left > 0 ? 'Add ' + money(left) + ' to unlock free shipping' : 'You unlocked free shipping') + '</div>' +
+      '<div class="kvb-bar"><i style="width:' + Math.min(100, sub / at * 100) + '%"></i></div>' +
+      '<div style="display:flex;justify-content:space-between;font-size:10px;letter-spacing:.1em;color:#6B6B6B"><span>FREE SHIPPING AT $' + at + '</span><span>FREE SHIPPING</span></div></div></div>' +
+      '<div class="kvb-foot"><label>Discount code<span class="kvb-codebox"><input class="kvb-code" type="text" placeholder="Discount code" value="' + esc(code) + '"><button class="kvb-apply" data-act="apply">' + (code ? 'Applied' : 'Apply') + '</button></span>' +
+      (code ? '<span style="font-size:11px">' + esc(code) + ' will be applied at checkout.</span>' : '') + '</label>' +
+      '<div class="kvb-sub"><span>Subtotal</span><strong>' + money(sub) + '</strong></div>' +
+      '<button class="kvb-go" data-act="checkout">CHECKOUT</button><div class="kvb-note" role="status"></div>' +
+      '<div class="kvb-small">Shipping and taxes calculated at checkout.</div></div></aside>';
+  }
+  function onDrawerClick(e) {
+    var t = e.target.closest('[data-act]'); if (!t) return;
+    var act = t.getAttribute('data-act'), b = readBag(), i = +t.getAttribute('data-i');
+    e.preventDefault(); e.stopPropagation();
+    if (act === 'close') return closeDrawer();
+    if (act === 'inc') { b[i].qty++; return writeBag(b); }
+    if (act === 'dec') { b[i].qty = Math.max(1, b[i].qty - 1); return writeBag(b); }
+    if (act === 'rm') { b.splice(i, 1); return writeBag(b); }
+    if (act === 'apply') { var v = (root.querySelector('.kvb-code').value || '').trim().toUpperCase(); setCode(v); return renderDrawer(); }
+    if (act === 'checkout') return checkout(t);
+  }
   function checkout(btn) {
-    var c = window.kvCart || {}, items = [], key = pageKey();
-    if (c.hasItem && c.qty > 0 && c.line) {
-      var byColour = (VARIANTS[key] || {})[c.line.colour] || {};
-      var id = byColour[c.line.size] || byColour['*'];
-      if (!id) { note(btn, (c.line.colourName || 'This colour') + (byColour['*'] === undefined && c.line.size ? ' in ' + c.line.size : '') + " isn't available to order yet. Pick another colour or size."); return; }
-      items.push(id + ':' + c.qty * bundleQty(c.line.bundle));
-    }
-    if (c.socks > 0) items.push(SOCKS_ADDON + ':' + c.socks);
-    if (!items.length) { note(btn, 'Your bag is empty.'); return; }
+    var b = readBag(), note = root.querySelector('.kvb-note');
+    if (!b.length) { note.textContent = 'Your bag is empty.'; return; }
+    var bad = b.filter(function (l) { return !l.id; });
+    if (bad.length) { note.textContent = bad[0].title + ' (' + bad[0].variant + ") isn't available to order yet. Remove it or pick another colour or size."; return; }
+    var qty = {};
+    b.forEach(function (l) { qty[l.id] = (qty[l.id] || 0) + l.qty * (l.units || 1); });
+    var items = Object.keys(qty).map(function (id) { return id + ':' + qty[id]; });
     var code = getCode();
     btn.textContent = 'TAKING YOU TO CHECKOUT…';
     location.href = SHOP + '/cart/' + items.join(',') + (code ? '?discount=' + encodeURIComponent(code) : '');
   }
 
+  /* Header bag counts on every page show the shared bag. */
+  function paintBadges() {
+    var n = String(count(readBag()));
+    document.querySelectorAll('button[aria-label^="Cart"]').forEach(function (btn) {
+      if (btn.closest('#kvb')) return;
+      var s = btn.querySelector('span'); if (s && s.textContent !== n) s.textContent = n;
+      var lab = 'Cart, ' + n + (n === '1' ? ' item' : ' items'); if (btn.getAttribute('aria-label') !== lab) btn.setAttribute('aria-label', lab);
+    });
+  }
+  setInterval(paintBadges, 700);
+  window.addEventListener('storage', function (e) { if (e.key === BAG_KEY) { paintBadges(); if (drawerOpen()) renderDrawer(); } });
+
   document.addEventListener('click', function (e) {
     var b = e.target.closest && e.target.closest('button');
-    if (!b) return;
+    if (!b || b.closest('#kvb')) return;
     var t = (b.textContent || '').trim().toUpperCase();
-    if (t === 'CHECKOUT') { e.preventDefault(); checkout(b); return; }
-    if (t === 'APPLY' || t === 'APPLIED') {
-      var inp = b.parentNode && b.parentNode.querySelector('input');
-      if (!inp || !/discount/i.test(inp.placeholder || '')) return;
-      e.preventDefault();
-      var code = (inp.value || '').trim().toUpperCase();
-      setCode(code);
-      b.textContent = code ? 'APPLIED' : 'APPLY';
-      var lab = b.closest('label') || b.parentNode;
-      var m = lab.querySelector('.kv-code-msg');
-      if (!m) { m = document.createElement('span'); m.className = 'kv-code-msg'; m.style.cssText = 'font-size:11px;color:#4A4A4A'; lab.appendChild(m); }
-      m.textContent = code ? code + ' will be applied at checkout.' : '';
-      return;
-    }
+    if (/^ADD TO CART/.test(t)) { setTimeout(captureAdd, 60); return; }
+    var al = b.getAttribute('aria-label') || '';
+    if (/^Cart\b/.test(al) && !b.closest('aside')) { e.preventDefault(); e.stopPropagation(); openDrawer(); return; }
     if (b.getAttribute('aria-label') === 'Copy discount code') {
       var code2 = (b.textContent || '').replace(/[\[\]\s]/g, '');
       try { navigator.clipboard.writeText(code2); } catch (err) {}
