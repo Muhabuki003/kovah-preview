@@ -571,7 +571,7 @@ class Component extends DCLogic {
       hasClips: clipList.length > 0,
       noClips: clipList.length === 0,
       clips: clipList.map((c) => ({ src: 'assets/' + c.v.slice(1) + '.mp4', poster: 'assets/' + c.p.slice(1) + '.jpg', label: c.label })),
-      clipGrid: 'display: grid; grid-template-columns: repeat(' + Math.min(3, Math.max(1, clipList.length)) + ', minmax(0, 1fr)); gap: 8px; padding: 0 30px',
+      clipGrid: 'display: flex; justify-content: center; gap: 8px; padding: 0 30px',
       productTitle: shopify.title,
       productDesc: shopify.description,
       priceNow: money(shopify.price),

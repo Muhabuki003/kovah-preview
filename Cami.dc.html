@@ -191,7 +191,7 @@ button{font-family:inherit;cursor:pointer}
 <sc-if value="{{ hasClips }}" hint-placeholder-val="true">
 <div style="{{ clipGrid }}">
 <sc-for list="{{ clips }}" as="v" hint-placeholder-count="3">
-<video src="{{ v.src }}" poster="{{ v.poster }}" aria-label="{{ v.label }}" autoplay muted loop playsinline preload="metadata" style="width: 100%; aspect-ratio: 9 / 16; border-radius: 6px; object-fit: cover; display: block; background: #F4F4F4"></video>
+<video src="{{ v.src }}" poster="{{ v.poster }}" aria-label="{{ v.label }}" autoplay muted loop playsinline preload="metadata" style="flex: none; width: calc((100% - 16px) / 3); aspect-ratio: 9 / 16; border-radius: 6px; object-fit: cover; display: block; background: #F4F4F4"></video>
 </sc-for>
 </div>
 </sc-if>
@@ -543,7 +543,7 @@ class Component extends DCLogic {
       hasClips: clipList.length > 0,
       noClips: clipList.length === 0,
       clips: clipList.map((c) => ({ src: 'assets/' + c.v.slice(1) + '.mp4', poster: 'assets/' + c.p.slice(1) + '.jpg', label: c.label })),
-      clipGrid: 'display: grid; grid-template-columns: repeat(' + Math.min(3, Math.max(1, clipList.length)) + ', minmax(0, 1fr)); gap: 8px; padding: 0 ' + (clipList.length < 3 ? '110px' : '30px'),
+      clipGrid: 'display: flex; justify-content: center; gap: 8px; padding: 0 30px',
       related,
       productTitle: shopify.title,
       productDesc: shopify.description,
