@@ -7,12 +7,13 @@
 <link rel="stylesheet" href="./mobile.css">
 <script src="./checkout.js" defer></script>
 <script src="./support.js"></script>
+<script src="./search.js" defer></script>
 </head>
 <body>
 <x-dc>
 <helmet>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Cormorant+Garamond:wght@500;600&amp;family=Oswald:wght@600;700&amp;family=Playfair+Display:wght@400&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Cormorant+Garamond:wght@500;600&amp;family=Oswald:wght@600;700&amp;family=Playfair+Display:ital,wght@0,400;1,500;1,600;1,700;1,900&amp;family=Poppins:wght@700&amp;family=Lora:ital,wght@1,700&amp;family=Italiana&amp;family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&amp;family=Pinyon+Script&amp;family=Bebas+Neue&amp;family=Anton&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;font-family:Inter,system-ui,sans-serif;color:#141414;background:#ffffff}
 a{color:#141414;text-decoration:none}a:hover{color:#555555}
@@ -43,6 +44,8 @@ button{font-family:inherit;cursor:pointer}
 @keyframes kvPillIn{from{opacity:0;transform:scale(0.92)}to{opacity:1;transform:none}}
 .kv-pop-pill{animation:kvPillIn .5s .45s cubic-bezier(.2,.9,.3,1.2) both}
 .kv-pop-email::placeholder{color:rgba(240,236,210,0.75)}
+@media (max-width:700px){.kv-hero-copy{position:static !important;transform:none !important;width:auto !important;padding:28px 20px 36px;background:#F7D8DE}}
+@media (max-width:700px){.kv-hero-stage{aspect-ratio:auto !important}.kv-hero-stage>[role=group]{position:relative !important;inset:auto !important}.kv-hero-stage>[role=group]>img{position:relative !important;height:auto !important;aspect-ratio:16/9}.kv-hero-stage>button[aria-label$="slide"]{top:28vw !important}.kv-hero-stage>div:last-child{bottom:auto !important;top:calc(56.25vw - 50px)}}
 </style>
 </helmet>
 <div style="width: 100%; min-height: 100vh; background: #ffffff">
@@ -83,17 +86,42 @@ button{font-family:inherit;cursor:pointer}
 </div>
 </header>
 
-<section aria-label="Holiday campaign">
-<span style="display: block; width: 100%; aspect-ratio: 1999 / 1545; background: #F4F4F4"><img src="{{ heroImg }}" alt="{{ heroAlt }}" style="width: 100%; height: 100%; object-fit: cover; display: block"></span>
-<div style="max-width: 1240px; margin: 0 auto; padding: 32px 20px 40px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-end; justify-content: space-between">
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
-<span style="font-size: 11px; font-weight: 700; letter-spacing: 0.18em; color: #6B6B6B">{{ heroKicker }}</span>
-<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 46px; font-weight: 600; line-height: 1.05; letter-spacing: -0.01em">{{ heroHeading }}</h1>
-<p style="margin: 0; max-width: 54ch; font-size: 15px; line-height: 1.6; color: #4A4A4A">{{ heroSub }}</p>
+<section aria-label="Valentine's campaign" aria-roledescription="carousel" style="position: relative; background: #F7D8DE">
+<div class="kv-hero-stage" style="position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; background: #F7D8DE">
+<sc-if value="{{ slide1 }}" hint-placeholder-val="{{ true }}">
+<div role="group" aria-roledescription="slide" aria-label="1 of 2" style="position: absolute; inset: 0; background: #F7D8DE">
+<img src="assets/87ca4a670c10ab77b6dbcfdb903b7e7a.jpg" alt="Model in the cherry Colour Block set with plaid fold-over waist, on blush pink" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center; display: block">
+<div class="kv-hero-copy" style="position: absolute; left: 7%; top: 50%; transform: translateY(-50%); width: 44%; display: flex; flex-direction: column; gap: 18px; color: #3A0A14">
+<span style="font-family: {{ kFont }}; font-size: {{ kSize }}; font-weight: {{ kWeight }}; letter-spacing: {{ kSpacing }}; text-transform: {{ kCase }}; line-height: 1; color: #B3122E">early valentine's sale</span>
+<h1 style="margin: 0; font-family: {{ hFont }}; font-size: {{ hSize }}; font-weight: {{ hWeight }}; font-style: {{ hStyle }}; text-transform: {{ hCase }}; line-height: {{ hLine }}; letter-spacing: {{ hSpacing }}; color: #3A0A14">The new Colour Block set.</h1>
+<p style="margin: 0; max-width: 40ch; font-size: clamp(14px, 1.2vw, 17px); line-height: 1.6; color: #5A2A33">Cherry red with the plaid fold-over waist. Up to 28% off select sets while the pre-Valentine's sale lasts.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px">
+<a href="Red.dc.html" style="display: flex; align-items: center; height: 52px; padding: 0 30px; border-radius: 5px; background: #B3122E; color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">SHOP THE SET</a>
+<a href="Categories.dc.html" style="display: flex; align-items: center; height: 52px; padding: 0 30px; border-radius: 5px; background: transparent; color: #3A0A14; border: 1.5px solid #3A0A14; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">SHOP VALENTINE'S</a>
 </div>
-<div class="kv-cta" style="display: flex; flex-wrap: wrap; gap: 10px">
-<a href="{{ heroHref }}" style="display: flex; align-items: center; height: 52px; padding: 0 30px; border-radius: 5px; background: #141414; color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">{{ heroCta }}</a>
-<a href="{{ heroHrefB }}" style="display: flex; align-items: center; height: 52px; padding: 0 30px; border-radius: 5px; background: #ffffff; color: #141414; border: 1px solid #141414; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">{{ heroCtaB }}</a>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ slide2 }}" hint-placeholder-val="{{ false }}">
+<div role="group" aria-roledescription="slide" aria-label="2 of 2" style="position: absolute; inset: 0">
+<img src="assets/148c67e3c4c45e7e581ab0e98df12f12.jpg" alt="Model lying down in the pink long-sleeve top and shorts set" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block">
+<div class="kv-hero-copy" style="position: absolute; left: 7%; top: 9%; width: 42%; display: flex; flex-direction: column; gap: 14px; color: #3A0A14">
+<span style="font-family: {{ kFont }}; font-size: {{ kSize }}; font-weight: {{ kWeight }}; letter-spacing: {{ kSpacing }}; text-transform: {{ kCase }}; line-height: 1; color: #B3122E">made to be adored</span>
+<h2 style="margin: 0; font-family: {{ hFont }}; font-size: {{ hSize }}; font-weight: {{ hWeight }}; font-style: {{ hStyle }}; text-transform: {{ hCase }}; line-height: {{ hLine }}; letter-spacing: {{ hSpacing }}; color: #3A0A14">Pretty in pink.</h2>
+<p style="margin: 0; max-width: 38ch; font-size: clamp(14px, 1.2vw, 17px); line-height: 1.6; color: #5A2A33">Soft, second-skin seamless sets for slow mornings, studio days and every date in between.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 4px">
+<a href="Looks.dc.html" style="display: flex; align-items: center; height: 52px; padding: 0 30px; border-radius: 5px; background: #B3122E; color: #ffffff; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">SHOP THE LOOK</a>
+<a href="Categories.dc.html" style="display: flex; align-items: center; height: 52px; padding: 0 30px; border-radius: 5px; background: transparent; color: #3A0A14; border: 1.5px solid #3A0A14; font-size: 13px; font-weight: 700; letter-spacing: 0.16em">SHOP ALL SETS</a>
+</div>
+</div>
+</div>
+</sc-if>
+<button onClick="{{ prevSlide }}" aria-label="Previous slide" style="position: absolute; left: 16px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 22px; border: 0; background: rgba(255,255,255,0.85); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2"><path d="M15 6l-6 6 6 6"></path></svg></button>
+<button onClick="{{ nextSlide }}" aria-label="Next slide" style="position: absolute; right: 16px; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 22px; border: 0; background: rgba(255,255,255,0.85); display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141414" stroke-width="2"><path d="M9 6l6 6-6 6"></path></svg></button>
+<div style="position: absolute; left: 0; right: 0; bottom: 16px; display: flex; justify-content: center; gap: 4px">
+<sc-for list="{{ dots }}" as="d" hint-placeholder-count="3">
+<button onClick="{{ d.go }}" aria-label="{{ d.label }}" aria-current="{{ d.on }}" style="width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center"><span style="display: block; width: {{ d.w }}; height: 6px; border-radius: 3px; background: {{ d.bg }}"></span></button>
+</sc-for>
 </div>
 </div>
 </section>
@@ -134,10 +162,6 @@ button{font-family:inherit;cursor:pointer}
 </sc-for>
 </div>
 </div>
-</section>
-
-<section aria-label="Holiday campaign, cherry">
-<span style="display: block; width: 100%; aspect-ratio: 1999 / 1545; background: #F4F4F4"><img src="{{ breakImg }}" alt="{{ breakAlt }}" style="width: 100%; height: 100%; object-fit: cover; display: block"></span>
 </section>
 
 <section aria-labelledby="kv-all-h" style="padding: 64px 20px">
@@ -258,16 +282,33 @@ button{font-family:inherit;cursor:pointer}
 </sc-if>
 </div></div>
 <div class="kv-pop-m">
-<img src="assets/kv-pop-mobile.webp" alt="#WeAreKovah. Join the Club. Enter your email for 10% off your first order." style="display: block; width: 100%; height: auto">
-<form onSubmit="{{ submitEmail }}" style="position: absolute; left: 6.5%; top: 63.55%; width: 84%; height: 9.4%; margin: 0; display: flex; align-items: center; gap: 6px; box-sizing: border-box; padding: 0 5px 0 5%">
+<div class="kv-pm">
+<p class="kv-pm-top">Early drops. Members-only pricing. First dibs on every restock.</p>
+<sc-if value="{{ popupForm }}" hint-placeholder-val="{{ true }}">
+<div class="kv-pm-head">
+<p class="kv-pm-tag">#WeAreKovah</p>
+<p class="kv-pm-big">Join the</p>
+<p class="kv-pm-script">Club</p>
+</div>
+<p class="kv-pm-enter">Enter your email</p>
+<form class="kv-pm-pill" onSubmit="{{ submitEmail }}">
 <label for="kv-pop-email-m" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap">Email address</label>
-<input id="kv-pop-email-m" class="kv-pop-email" type="email" name="email" placeholder="you@email.com" autocomplete="email" required style="flex: 1; min-width: 0; height: 100%; border: 0; outline: none; background: transparent; color: #F0ECD2; font-family: inherit; font-size: 16px; letter-spacing: 0.03em">
-<button type="submit" aria-label="Join and get 10% off" style="flex: none; height: 80%; aspect-ratio: 1 / 1; border-radius: 999px; border: 0; background: #EDE9C8; color: #2f3a1f; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></button>
+<input id="kv-pop-email-m" class="kv-pop-email" type="email" name="email" placeholder="you@email.com" autocomplete="email" required>
+<button type="submit" aria-label="Join and get 10% off"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></button>
 </form>
-<sc-if value="{{ popupSent }}" hint-placeholder-val="{{ false }}">
-<img src="assets/kv-pop-mobile-sent.webp" alt="Welcome, stay tuned. Keep an eye on your inbox for Kovah events in your city, community meetups and behind-the-scenes news." style="position: absolute; inset: 0; display: block; width: 100%; height: 100%">
-<div role="status" style="position: absolute; left: 6.5%; top: 63.55%; width: 84%; height: 9.4%; border-radius: 999px; background: rgba(161, 130, 69, 0.5); display: flex; align-items: center; justify-content: center; color: #EBEACA; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; font-size: 5.4cqw; letter-spacing: 0.01em; white-space: nowrap">YOUR CODE WAS SENT!!!</div>
 </sc-if>
+<sc-if value="{{ popupSent }}" hint-placeholder-val="{{ false }}">
+<div class="kv-pm-head">
+<p class="kv-pm-tag">#WeAreKovah</p>
+<p class="kv-pm-big">Welcome</p>
+<p class="kv-pm-script kv-pm-script-sm">Stay Tuned</p>
+</div>
+<p class="kv-pm-body">Keep an eye on your inbox for Kovah events in your city, community meetups and behind-the-scenes news.</p>
+<div class="kv-pm-pill kv-pm-sent" role="status">Your code was sent!!!</div>
+</sc-if>
+<p class="kv-pm-terms">Applies to the first order of new subscribers only. One per customer, can't be combined with other offers. Code expires 30 days after it's sent. Terms at kovahactive.com.</p>
+<div class="kv-pm-off" aria-hidden="true">10%OFF</div>
+</div>
 </div>
 <button onClick="{{ closePopup }}" aria-label="Close" style="position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; border-radius: 999px; border: 0; background: rgba(0,0,0,0.35); color: #F0ECD2; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg></button>
 </div>
@@ -346,17 +387,20 @@ button{font-family:inherit;cursor:pointer}
 
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"showPopup":{"editor":"boolean","default":true},"showCart":{"editor":"boolean","default":false},"freeShipAt":{"editor":"int","default":100,"min":0,"max":500,"unit":"$"},"$preview":{"width":1440,"height":6300}}'>
+<script type="text/x-dc" data-dc-script data-props='{"heroFont":{"editor":"enum","options":["Bebas Neue","Anton","Romantic","Editorial","Bold"],"default":"Bebas Neue","section":"Hero"},"showPopup":{"editor":"boolean","default":true},"showCart":{"editor":"boolean","default":false},"freeShipAt":{"editor":"int","default":100,"min":0,"max":500,"unit":"$"},"$preview":{"width":1440,"height":6300}}'>
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { popup: null, popupSent: false, cartOpen: null, qty: 0, line: null, endAt: null, now: Date.now(), socks: 0 };
+    this.state = { slide: 0, popup: null, popupSent: false, cartOpen: null, qty: 0, line: null, endAt: null, now: Date.now(), socks: 0 };
   }
   componentDidMount() {
+    this.rm = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    this.auto = setInterval(() => { if (!(this.rm && this.rm.matches)) this.setState({ slide: ((this.state.slide || 0) + 1) % 2 }); }, 6000);
     this.tick = setInterval(() => { if (this.state.endAt && (this.state.qty > 0 || this.state.socks > 0)) this.setState({ now: Date.now() }); }, 1000);
   }
   componentWillUnmount() {
     clearInterval(this.tick);
+    clearInterval(this.auto);
   }
   renderVals() {
     const st = this.state;
@@ -373,7 +417,7 @@ class Component extends DCLogic {
          value[]     -> the trust strip under the hero
          sections.*  -> the two section headings and their sub-lines
          edit.*      -> the lifestyle/editorial band
-       hero.img and break.img are FINISHED CAMPAIGN ARTWORK supplied by the brand.
+       HERO is a 16:9 slideshow written in the markup (slide 1 = Valentine's colour block art, slide 2 = pink set). break.img is FINISHED CAMPAIGN ARTWORK supplied by the brand.
        They already carry their own type and colour. Render them whole at their
        natural ratio — do not crop them, do not overlay text on them, and do not
        pull their colours into any button, badge or border. Page chrome stays
@@ -474,7 +518,23 @@ class Component extends DCLogic {
     const shipAt = this.props.freeShipAt ?? 100;
     const left = Math.max(0, shipAt - sub);
     try { window.kvCart = { hasItem, qty, socks, line }; } catch (e) {}
+    const F = {
+      Romantic: { hFont: "'Bodoni Moda', 'Didot', serif", hSize: 'clamp(38px, 5.4vw, 82px)', hWeight: 500, hStyle: 'italic', hCase: 'none', hLine: 0.98, hSpacing: '-0.02em', kFont: "'Pinyon Script', cursive", kSize: 'clamp(26px, 2.6vw, 40px)', kWeight: 400, kSpacing: '0', kCase: 'none' },
+      Editorial: { hFont: "'Playfair Display', serif", hSize: 'clamp(38px, 5.2vw, 80px)', hWeight: 600, hStyle: 'italic', hCase: 'none', hLine: 1, hSpacing: '-0.015em', kFont: 'Inter, sans-serif', kSize: '12px', kWeight: 700, kSpacing: '0.22em', kCase: 'uppercase' },
+      Bold: { hFont: "Oswald, 'Arial Narrow', sans-serif", hSize: 'clamp(40px, 6vw, 92px)', hWeight: 700, hStyle: 'normal', hCase: 'uppercase', hLine: 0.95, hSpacing: '0.01em', kFont: "'Pinyon Script', cursive", kSize: 'clamp(26px, 2.6vw, 40px)', kWeight: 400, kSpacing: '0', kCase: 'none' }
+    };
+    F['Bebas Neue'] = { ...F.Romantic, hFont: "'Bebas Neue', Impact, sans-serif", hSize: 'clamp(48px, 7vw, 112px)', hWeight: 400, hStyle: 'normal', hCase: 'none', hLine: 0.92, hSpacing: '0.01em' };
+    F.Anton = { ...F.Romantic, hFont: "Anton, Impact, sans-serif", hSize: 'clamp(42px, 6vw, 96px)', hWeight: 400, hStyle: 'normal', hCase: 'uppercase', hLine: 0.95, hSpacing: '0.005em' };
+    const hf = F[this.props.heroFont] || F['Bebas Neue'];
+    const sl = st.slide || 0;
+    const goTo = (i) => { clearInterval(this.auto); this.setState({ slide: (i + 2) % 2 }); };
     return {
+      ...hf,
+      slide1: sl === 0,
+      slide2: sl === 1,
+      prevSlide: () => goTo(sl - 1),
+      nextSlide: () => goTo(sl + 1),
+      dots: [0, 1].map((i) => ({ label: 'Go to slide ' + (i + 1), on: i === sl ? 'true' : 'false', w: i === sl ? '28px' : '10px', bg: i === sl ? '#3A0A14' : 'rgba(58,10,20,0.35)', go: () => goTo(i) })),
       announce: shopify.announce,
       heroImg: shopify.hero.img,
       heroAlt: shopify.hero.alt,

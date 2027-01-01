@@ -47,3 +47,23 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
   .kv-pop-clip{display:none}
   .kv-pop-m{display:block}
 }
+
+/* Phone sign-up popup: live text on a grass background */
+.kv-pm{position:relative;aspect-ratio:1000/1276;overflow:hidden;display:flex;flex-direction:column;align-items:center;text-align:center;box-sizing:border-box;padding:4.2cqw 6cqw 0;color:#EDE9C8;background:#3f5a2a url(assets/kv-pop-grass.webp) center/cover no-repeat}
+.kv-pm p{margin:0}
+.kv-pm-top,.kv-pm-terms,.kv-pm-body{font-family:Lora,Georgia,serif;font-style:italic;font-weight:700;text-transform:uppercase;letter-spacing:.01em}
+.kv-pm-top{font-size:2.75cqw;padding:0 8cqw}
+.kv-pm-head{display:flex;flex-direction:column;align-items:center;margin-top:13cqw;line-height:1}
+.kv-pm-tag{font-family:Poppins,Inter,sans-serif;font-weight:700;font-size:8.4cqw;text-transform:uppercase;letter-spacing:.005em}
+.kv-pm-big{font-family:Anton,'Bebas Neue',Impact,sans-serif;font-size:20cqw;line-height:.95;text-transform:uppercase;letter-spacing:-.005em;margin-top:1cqw !important}
+.kv-pm-script{font-family:'Pinyon Script',cursive;font-size:31cqw;line-height:.9;margin:-13cqw 0 0 5cqw !important;-webkit-text-stroke:.8cqw #141414;paint-order:stroke fill;position:relative}
+.kv-pm-script-sm{font-size:17cqw;margin:-8cqw 0 0 !important;white-space:nowrap}
+.kv-pm-enter{font-family:Italiana,'Cormorant Garamond',serif;font-size:8.3cqw;text-transform:uppercase;letter-spacing:.02em;margin-top:6cqw !important}
+.kv-pm-body{font-size:4.2cqw;line-height:1.1;margin-top:8cqw !important;padding:0 4cqw}
+.kv-pm-pill{position:relative;width:100%;height:12cqw;margin:5cqw 0 0;border-radius:999px;background:rgba(215,215,200,.32);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);display:flex;align-items:center;gap:6px;box-sizing:border-box;padding:0 1.4cqw 0 6cqw}
+.kv-pm-pill input{flex:1;min-width:0;height:100%;border:0;outline:none;background:transparent;color:#F0ECD2;font-family:Inter,sans-serif;font-size:16px;letter-spacing:.03em}
+.kv-pm-pill input::placeholder{color:rgba(240,236,210,.7)}
+.kv-pm-pill button{flex:none;height:9.4cqw;aspect-ratio:1/1;border-radius:999px;border:0;background:#EDE9C8;color:#2f3a1f;display:flex;align-items:center;justify-content:center}
+.kv-pm-sent{justify-content:center;padding:0;background:rgba(161,130,69,.5);font-family:'Playfair Display',Georgia,serif;font-size:5.4cqw;text-transform:uppercase;color:#EBEACA;margin-top:7cqw}
+.kv-pm-terms{font-size:2.75cqw;line-height:1.05;margin-top:4cqw !important;padding:0 7cqw}
+.kv-pm-off{position:absolute;left:-3cqw;right:-6cqw;bottom:-8cqw;font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:900;font-size:31cqw;line-height:1;letter-spacing:-.05em;white-space:nowrap;color:rgba(225,225,205,.2);pointer-events:none}
