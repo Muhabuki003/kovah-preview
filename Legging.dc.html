@@ -375,19 +375,29 @@ class Component extends DCLogic {
   renderVals() {
     const st = this.state;
     const colourList = [
-      { id: 'black', name: 'Black', swatch: '#141414' }
+      { id: 'barbiepink', name: 'Barbie Pink', swatch: '#F2C7DE' },
+      { id: 'porcelainpink', name: 'Porcelain Pink', swatch: '#CFBBBC' },
+      { id: 'lightgreen', name: 'Light Green', swatch: '#95B9BB' },
+      { id: 'olivegreen', name: 'Olive Green', swatch: '#596250' },
+      { id: 'black', name: 'Black', swatch: '#27282D' },
+      { id: 'burgundy', name: 'Burgundy', swatch: '#882639' },
+      { id: 'lightgray', name: 'Light Gray', swatch: '#ADADAF' },
+      { id: 'lightblue', name: 'Light Blue', swatch: '#B9E8FE' },
+      { id: 'darkgray', name: 'Dark Gray', swatch: '#72757B' },
+      { id: 'truffle', name: 'Truffle', swatch: '#4F4B5B' },
+      { id: 'wildberry', name: 'Wildberry', swatch: '#882B59' }
     ];
     const B = (id) => '/_blob/' + id;
     /* ===== HERMES / SHOPIFY HAND-OFF: PRODUCT IMAGES =====
        This page = Shopify product "Seamless High-Rise Legging" (WORKING TITLE, named by Claude — confirm with Buki).
        Do not change the layout; only bind the data.
-       ONE Shopify product, currently ONE colour variant (Black) with 4 image slots:
-         1 = front, 2 = side, 3 = back, 4 = close-up of the legging.
+       ONE Shopify product, 11 colour variants (Barbie Pink … Wildberry) with 3 image slots each:
+         1 = back view (hero), 2 = walking view, 3 = close-up of the leg.
        The order of the list below IS the Shopify media order:
          shopify: 1 -> 1st image in Shopify (featured), 2 -> 2nd, and so on.
        Add more colours later by adding a key here AND an entry in colourList above.
-       Variant keys here -> Shopify colour option value:
-         black -> "Black"
+       Variant keys here -> Shopify colour option value (clean name; Shopify holds the raw
+       supplier string, e.g. '6688 trousers-black').
        Where each slot shows on this page:
          Desktop grid: 1 = full-width hero, then the rest pair up left/right in order;
                        if the count after the hero is odd, the last one runs full width.
@@ -401,11 +411,60 @@ class Component extends DCLogic {
        Slot counts differ per product: plaid sets 7, Halter Set 4, Cami 4 or 6, Bra Set 4, this one 4.
        ===== END HAND-OFF NOTE ===== */
     const photos = {
+      barbiepink: [
+        { src: 'assets/f3da5c8512b5d1140c018f46a543f9f1.jpg', alt: 'Barbie Pink Seamless High-Rise Legging, back view', shopify: 1 },
+        { src: 'assets/d4d3903410c8b240c68c1b99df75f976.jpg', alt: 'Barbie Pink Seamless High-Rise Legging, walking view', shopify: 2 },
+        { src: 'assets/8531a8135a703fff2de95cde29632716.jpg', alt: 'Barbie Pink Seamless High-Rise Legging, close-up of the leg', shopify: 3 }
+      ],
+      porcelainpink: [
+        { src: 'assets/8e04a621d819476025c9e83b2089443e.jpg', alt: 'Porcelain Pink Seamless High-Rise Legging, back view', shopify: 1 },
+        { src: 'assets/9ee8345dd66b967255249a732db7f0c8.jpg', alt: 'Porcelain Pink Seamless High-Rise Legging, walking view', shopify: 2 },
+        { src: 'assets/c5d7e4e51ef8902660f3eda7e469c5be.jpg', alt: 'Porcelain Pink Seamless High-Rise Legging, close-up of the leg', shopify: 3 }
+      ],
+      lightgreen: [
+        { src: 'assets/71f1df0cd7f4c43ceaf947a289134b7a.jpg', alt: 'Light Green Seamless High-Rise Legging, back view', shopify: 1 },
+        { src: 'assets/2b4ed94d63b676186a7578446321dfa8.jpg', alt: 'Light Green Seamless High-Rise Legging, walking view', shopify: 2 },
+        { src: 'assets/eead3e7f993b8aaa7baf26483f844197.jpg', alt: 'Light Green Seamless High-Rise Legging, close-up of the leg', shopify: 3 }
+      ],
+      olivegreen: [
+        { src: 'assets/61326045da55e68044153ae9cb2ec5ed.jpg', alt: 'Olive Green Seamless High-Rise Legging, back view', shopify: 1 },
+        { src: 'assets/21bd3d7e04b99f6d79bc1da7ad08950f.jpg', alt: 'Olive Green Seamless High-Rise Legging, walking view', shopify: 2 },
+        { src: 'assets/6bb87834607409cc2d814cc091437a69.jpg', alt: 'Olive Green Seamless High-Rise Legging, close-up of the leg', shopify: 3 }
+      ],
       black: [
-        { src: 'assets/f42b4f8a6ae28a01b2ac72b8c2efdf62.jpg', alt: 'Black Seamless High-Rise Legging, front view', shopify: 1 },
-        { src: 'assets/049eec45283e35c68a31e04cf06d1977.jpg', alt: 'Black Seamless High-Rise Legging, side view', shopify: 2 },
-        { src: 'assets/8bef555f37d95fba42bfe7ffedf3ad60.jpg', alt: 'Black Seamless High-Rise Legging, back view', shopify: 3 },
-        { src: 'assets/092090e3faa865c10bb21a4ffe3b15b6.jpg', alt: 'Black Seamless High-Rise Legging, close-up of the leg', shopify: 4 }
+        { src: 'assets/092b5d1ee8079c23faea3ce225eecb04.jpg', alt: 'Black Seamless High-Rise Legging, back view', shopify: 1 },
+        { src: 'assets/bef6040f62449944e59220de1dde26ac.jpg', alt: 'Black Seamless High-Rise Legging, walking view', shopify: 2 },
+        { src: 'assets/9339ac0746dde01e5a3c6a65c767e77b.jpg', alt: 'Black Seamless High-Rise Legging, close-up of the leg', shopify: 3 }
+      ],
+      burgundy: [
+        { src: 'assets/440a88f4eb85518fa062d1119dfb23b4.jpg', alt: 'Burgundy Seamless High-Rise Legging, back view', shopify: 1 },
+        { src: 'assets/f2c2e66721b4f056ecb81719d85ab6f9.jpg', alt: 'Burgundy Seamless High-Rise Legging, walking view', shopify: 2 },
+        { src: 'assets/445661732c477e08dc348c6864e83543.jpg', alt: 'Burgundy Seamless High-Rise Legging, close-up of the leg', shopify: 3 }
+      ],
+      lightgray: [
+        { src: 'assets/0254f94286d3ad63538028087a48994f.jpg', alt: 'Light Gray Seamless High-Rise Legging, back view', shopify: 1 },
+        { src: 'assets/8eb32db22b58edee4c09d34db571922c.jpg', alt: 'Light Gray Seamless High-Rise Legging, walking view', shopify: 2 },
+        { src: 'assets/203ea86583776284c40e65369fe9ba32.jpg', alt: 'Light Gray Seamless High-Rise Legging, close-up of the leg', shopify: 3 }
+      ],
+      lightblue: [
+        { src: 'assets/c92b426d22e3f8aebbd3576af350fa39.jpg', alt: 'Light Blue Seamless High-Rise Legging, back view', shopify: 1 },
+        { src: 'assets/91688d5afbffe0981acb62340499f866.jpg', alt: 'Light Blue Seamless High-Rise Legging, walking view', shopify: 2 },
+        { src: 'assets/b6ed111ec592da30c294ba62200971a1.jpg', alt: 'Light Blue Seamless High-Rise Legging, close-up of the leg', shopify: 3 }
+      ],
+      darkgray: [
+        { src: 'assets/cdf6433593c8d50c9692d030b0d4450a.jpg', alt: 'Dark Gray Seamless High-Rise Legging, back view', shopify: 1 },
+        { src: 'assets/c7ec0ebd5ea0125cbf0e90c1bd605d9a.jpg', alt: 'Dark Gray Seamless High-Rise Legging, walking view', shopify: 2 },
+        { src: 'assets/881daa4e638676c9e43ba0b6f50cc4d1.jpg', alt: 'Dark Gray Seamless High-Rise Legging, close-up of the leg', shopify: 3 }
+      ],
+      truffle: [
+        { src: 'assets/40a83f2e40e20bb3ced61f067bc2c346.jpg', alt: 'Truffle Seamless High-Rise Legging, back view', shopify: 1 },
+        { src: 'assets/780f0beb37020c4d59469fb3dff8da49.jpg', alt: 'Truffle Seamless High-Rise Legging, walking view', shopify: 2 },
+        { src: 'assets/ff9d52caec9bf64a481427e82110e067.jpg', alt: 'Truffle Seamless High-Rise Legging, close-up of the leg', shopify: 3 }
+      ],
+      wildberry: [
+        { src: 'assets/fd64c1b40c43573ed38aee0262b155c7.jpg', alt: 'Wildberry Seamless High-Rise Legging, back view', shopify: 1 },
+        { src: 'assets/b05ec8848e2528e69b6c250e8953383c.jpg', alt: 'Wildberry Seamless High-Rise Legging, walking view', shopify: 2 },
+        { src: 'assets/e7727a1f0d10efafc6606183cb0ce8ab.jpg', alt: 'Wildberry Seamless High-Rise Legging, close-up of the leg', shopify: 3 }
       ]
     };
     /* Customer clips, swapped with the selected colour (same keys as `photos`).
@@ -421,7 +480,7 @@ class Component extends DCLogic {
     const zi = st.zoom === null || st.zoom === undefined ? -1 : Math.min(st.zoom, list.length - 1);
     const pill = (on) => 'display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 16px; border-radius: 999px; font-size: 13px; ' + (on ? 'background: #141414; color: #ffffff; border: 1px solid #141414' : 'background: #ffffff; color: #141414; border: 1px solid #D6D6D6');
     const colours = colourList.map((c) => ({ ...c, pressed: st.colour === c.id ? 'true' : 'false', style: pill(st.colour === c.id), pick: () => this.setState({ colour: c.id, photo: 0 }) }));
-    const sizes = ['XS', 'S', 'M', 'L', 'XL', 'XXL'].map((s) => ({ name: s, pressed: st.size === s ? 'true' : 'false', style: 'height: 44px; border-radius: 5px; font-size: 13px; font-weight: 500; ' + (st.size === s ? 'background: #141414; color: #ffffff; border: 1px solid #141414' : 'background: #ffffff; color: #141414; border: 1px solid #D6D6D6'), pick: () => this.setState({ size: s }) }));
+    const sizes = ['XS', 'S', 'M', 'L'].map((s) => ({ name: s, pressed: st.size === s ? 'true' : 'false', style: 'height: 44px; border-radius: 5px; font-size: 13px; font-weight: 500; ' + (st.size === s ? 'background: #141414; color: #ffffff; border: 1px solid #141414' : 'background: #ffffff; color: #141414; border: 1px solid #D6D6D6'), pick: () => this.setState({ size: s }) }));
     /* ===== HERMES / SHOPIFY HAND-OFF: PRODUCT DATA =====
        Nothing on this page is a hard-coded title, description or price.
        Bind this one object to Shopify and the whole page follows.
@@ -443,8 +502,8 @@ class Component extends DCLogic {
     const shopify = {
       title: "Seamless High-Rise Legging",
       description: "High-rise full-length legging with contour seams, in a smooth second-skin knit.",
-      price: 38,
-      compare: 54,
+      price: 49.99,
+      compare: null,
       currency: 'USD',
       locale: 'en-US',
       addon: { title: "Pilates Grip Socks", blurb: "Non-slip grip for pilates, yoga and barre", price: 24.99 }
